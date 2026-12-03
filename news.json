@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:45:08+00:00",
+ "updated": "2026-12-03T02:27:32+00:00",
  "categories": {
   "ipo": [
    {
@@ -25,14 +25,26 @@
     }
    },
    {
-    "id": "b0971cf389",
-    "title": "3Q earnings fulfil forecast",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/02/3q-earnings-fulfil-forecast",
+    "id": "d228697b3c",
+    "title": "More stocks upgraded after 3Q earnings season",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/03/more-stocks-upgraded-after-3q-earnings-season",
     "source": "The Star",
     "site": "www.thestar.com.my",
-    "date": "2026-12-01T16:00:00+00:00",
+    "date": "2026-12-02T16:00:00+00:00",
     "lang": "en",
-    "summary": "Corporate earnings on Bursa Malaysia are expected to remain concentrated in selected sectors in the fourth quarter of financial year 2026 (4Q26), while a broader recovery remains uncertain.",
+    "summary": "Although the third-quarter (3Q26) corporate financial performance was largely uninspiring, interestingly, there have been more upgrades than downgrades on company stocks.",
+    "src": "star",
+    "src_name": "The Star Business"
+   },
+   {
+    "id": "98c83741a5",
+    "title": "SCA Solutions’ IPO oversubscribed",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/01/sca-solutions-ipo-oversubscribed",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-11-30T16:00:00+00:00",
+    "lang": "en",
+    "summary": "SCA Solutions Bhd's initial public offering (IPO) has been oversubscribed by 2.67 times ahead of its listing on the ACE Market of Bursa Malaysia on Dec 9.",
     "src": "star",
     "src_name": "The Star Business"
    },
@@ -45,18 +57,6 @@
     "date": "2026-11-30T14:17:00+00:00",
     "lang": "en",
     "summary": "LAGOS: The listing of billionaire Aliko Dangote's mega oil refinery is expected to provide a template for companies seeking to tap the continent's wealth to finance growth.",
-    "src": "star",
-    "src_name": "The Star Business"
-   },
-   {
-    "id": "98c83741a5",
-    "title": "SCA Solutions’ IPO oversubscribed",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/01/sca-solutions-ipo-oversubscribed",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-11-30T14:17:00+00:00",
-    "lang": "en",
-    "summary": "SCA Solutions Bhd's initial public offering (IPO) has been oversubscribed by 2.67 times ahead of its listing on the ACE Market of Bursa Malaysia on Dec 9.",
     "src": "star",
     "src_name": "The Star Business"
    },
@@ -209,6 +209,174 @@
     }
    },
    {
+    "id": "1a7be7aa03",
+    "title": "Elmina Lakeside Mall earns TEPEA recognition",
+    "link": "https://theedgemalaysia.com/edge-tv-detail?id=node/828301",
+    "source": "The Edge Malaysia",
+    "site": "theedgemalaysia.com",
+    "date": "2026-12-02T16:00:00+00:00",
+    "lang": "en",
+    "summary": "Elmina Lakeside Mall by Sime Darby Property received The Edge Malaysia Property Development Excellence Award (Excellence in Township Community Hub) at TEPEA 2026. COO for Township Development Appollo ...",
+    "src": "edge",
+    "src_name": "The Edge"
+   },
+   {
+    "id": "9de9371874",
+    "title": "FBM KLCI slips in early trade, clings to 1,600 level",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-slips-in-early-trade-clings-to-1600-level",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-02T11:26:00+00:00",
+    "lang": "en",
+    "summary": "Bursa Malaysia slipped in early trade on Thursday, with the FBM KLCI hovering just above the psychological 1,600-point level amid cautious market sentiment.",
+    "src": "star",
+    "src_name": "The Star Business"
+   },
+   {
+    "id": "43c3c0b657",
+    "title": "Adnex lands RM28.5mil Kuala Lumpur fit-out contract",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/02/adnex-lands-rm285mil-kuala-lumpur-fit-out-contract",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-02T11:21:00+00:00",
+    "lang": "en",
+    "summary": "Adnex Group Bhd has accepted a letter of award from Cushman & Wakefield Malaysia Sdn Bhd for the provision of fit-out works and services at Menara TNB Gold, Kuala Lumpur, worth RM28.5mil.",
+    "src": "star",
+    "src_name": "The Star Business"
+   },
+   {
+    "id": "0bdabd8814",
+    "title": "Ringgit opens lower vs US dollar on resilient us labour market",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/03/ringgit-opens-lower-vs-us-dollar-on-resilient-us-labour-market",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-02T11:06:00+00:00",
+    "lang": "en",
+    "summary": "The ringgit opened lower against the US dollar today as stronger-than-expected private-sector employment data in the United States (US) supported the greenback.",
+    "src": "star",
+    "src_name": "The Star Business"
+   },
+   {
+    "id": "96f60a340f",
+    "title": "Ringgit ends lower vs greenback on cautious sentiment ahead of FOMC meeting",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/02/ringgit-ends-lower-vs-greenback-on-cautious-sentiment-ahead-of-fomc-meeting",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-02T11:05:00+00:00",
+    "lang": "en",
+    "summary": "The ringgit ended lower against the US dollar today as market sentiment continued to be cautious on the potentially hawkish United States Federal Reserve (Fed) stance at its Federal Open Market ...",
+    "src": "star",
+    "src_name": "The Star Business"
+   },
+   {
+    "id": "3b68bb252f",
+    "title": "BNM: Mediasas to complement, not replace, existing medical insurance products",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/02/bnm-mediasas-to-complement-not-replace-existing-medical-insurance-products",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-02T10:50:00+00:00",
+    "lang": "en",
+    "summary": "Bank Negara Malaysia (BNM) has clarified that the introduction of MediAsas in January 2027 will not result in the withdrawal of existing medical and health insurance and takaful (MHIT) products, ...",
+    "src": "star",
+    "src_name": "The Star Business"
+   },
+   {
+    "id": "1a72769bd8",
+    "title": "Boardroom reset",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/03/boardroom-reset",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-02T10:50:00+00:00",
+    "lang": "en",
+    "summary": "Malaysian boards have a new rulebook, and it assumes the next crisis will arrive as a cyberattack, an artificial intelligence (AI) failure or a director who was not listened to.",
+    "src": "star",
+    "src_name": "The Star Business"
+   },
+   {
+    "id": "1be081eb7a",
+    "title": "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
+    "link": "https://www.reuters.com/markets/us/canadian-dollar-hits-six-day-high-investors-raise-boc-rate-hike-bets-2026-12-02/",
+    "source": "Reuters",
+    "site": "www.reuters.com",
+    "date": "2026-12-02T10:03:00+00:00",
+    "lang": "en",
+    "summary": "The Canadian dollar strengthened to a six-day high against its US counterpart on Wednesday after upbeat domestic economic data and hawkish ​signals from Bank of Canada Governor Tiff Macklem boosted ...",
+    "src": "reuters",
+    "src_name": "Reuters Markets"
+   },
+   {
+    "id": "eb571dab03",
+    "title": "Nigeria lawmakers launch probe into Chinese retailers over threat to local trade, jobs",
+    "link": "https://www.reuters.com/markets/asia/nigeria-lawmakers-launch-probe-into-chinese-retailers-over-threat-local-trade-2026-12-02/",
+    "source": "Reuters",
+    "site": "www.reuters.com",
+    "date": "2026-12-02T08:30:00+00:00",
+    "lang": "en",
+    "summary": "Nigerian lawmakers on Wednesday launched a probe into Chinese ​retailers in the country, citing concerns ‌that direct sales could dislodge local businesses and threaten local jobs.",
+    "src": "reuters",
+    "src_name": "Reuters Markets"
+   },
+   {
+    "id": "d4e6aa216a",
+    "title": "Enbridge raises dividend, forecasts higher 2027 core profit",
+    "link": "https://www.reuters.com/markets/commodities/enbridge-forecasts-higher-2027-core-profit-2026-12-02/",
+    "source": "Reuters",
+    "site": "www.reuters.com",
+    "date": "2026-12-02T04:04:00+00:00",
+    "lang": "en",
+    "summary": "Enbridge on Wednesday raised its quarterly dividend by 3.1% and forecast a higher ​2027 core profit, as the Canadian ‌pipeline operator expects strong demand to drive higher volumes across its network ...",
+    "src": "reuters",
+    "src_name": "Reuters Markets"
+   },
+   {
+    "id": "534631d2f8",
+    "title": "NEWS: Ramanan holds press conference on ‘Mr R’ allegations",
+    "link": "https://theedgemalaysia.com/edge-tv-detail?id=node/797343",
+    "source": "The Edge Malaysia",
+    "site": "theedgemalaysia.com",
+    "date": "2026-12-02T00:02:00+00:00",
+    "lang": "en",
+    "summary": "Is Datuk Seri R Ramanan really “Mr R”? The human resources minister, who is also PKR VP, held a press conference today, flatly denying businessman Victor Chin's “corporate mafia” allegations, and ...",
+    "src": "edge",
+    "src_name": "The Edge"
+   },
+   {
+    "id": "ab51bb19dc",
+    "title": "Tong’s Portfolio: Success May Be the Most Dangerous Moment",
+    "link": "https://theedgemalaysia.com/edge-tv-detail?id=node/828239",
+    "source": "The Edge Malaysia",
+    "site": "theedgemalaysia.com",
+    "date": "2026-12-01T16:00:00+00:00",
+    "lang": "en",
+    "summary": "Success can build upon itself, but it also changes the conditions for future growth. This week in Tong’s Portfolio, we explore why the greatest threat to success may, in fact, be success itself. This ...",
+    "src": "edge",
+    "src_name": "The Edge"
+   },
+   {
+    "id": "aff57fee97",
+    "title": "S P Setia’s top ten win 'an honour and a responsibility'",
+    "link": "https://theedgemalaysia.com/edge-tv-detail?id=node/828219",
+    "source": "The Edge Malaysia",
+    "site": "theedgemalaysia.com",
+    "date": "2026-12-01T16:00:00+00:00",
+    "lang": "en",
+    "summary": "S P Setia emerged once again as one of Malaysia's top ten property developers at The Edge Malaysia Top Property Developers Awards (TPDA) 2026. President and CEO Datuk Zaini Yusoff reflects on why ...",
+    "src": "edge",
+    "src_name": "The Edge"
+   },
+   {
+    "id": "d758bfdc2c",
+    "title": "EDGE WEEKLY: Genting’s big bet on Vegas",
+    "link": "https://theedgemalaysia.com/edge-tv-detail?id=content/edge-weekly-gentings-big-bet-vegas",
+    "source": "The Edge Malaysia",
+    "site": "theedgemalaysia.com",
+    "date": "2026-12-01T16:00:00+00:00",
+    "lang": "en",
+    "summary": "The Genting group was in the midst of a huge expansion when the pandemic broke out, resulting in a strain on its financials. Now, all eyes are on its Las Vegas investment, which is expected to give it ...",
+    "src": "edge",
+    "src_name": "The Edge"
+   },
+   {
     "id": "a46f9810d3",
     "title": "Sime Darby Property wins big at TEPEA 2026",
     "link": "https://theedgemalaysia.com/edge-tv-detail?id=node/828157",
@@ -219,177 +387,57 @@
     "summary": "Sime Darby Property takes the No. 1 spot at The Edge Malaysia Top Property Developers Awards for the third consecutive year. The group also won Best in Qualitative Attributes, the PEPS Value Creation ...",
     "src": "edge",
     "src_name": "The Edge"
-   },
-   {
-    "id": "86013f6e1c",
-    "title": "NEWS: Grab partners with PDRM to fight child-related crimes",
-    "link": "https://theedgemalaysia.com/edge-tv-detail?id=content/news%C2%A0grab-partners-pdrm-fight-childrelated-crimes-0",
-    "source": "The Edge Malaysia",
-    "site": "theedgemalaysia.com",
-    "date": "2026-12-01T16:00:00+00:00",
-    "lang": "en",
-    "summary": "E-hailing app Grab is working together with PDRM to implement the National Urgent Response (NUR) Alert system into their app in an effort to help fight child-related crimes.",
-    "src": "edge",
-    "src_name": "The Edge"
-   },
-   {
-    "id": "bed1c1a071",
-    "title": "KUALA LUMPUR (Dec 19): Public IB Research has valued Main Market-bound FoundPac Group Bhd (FoundPac) at 63 sen.",
-    "link": "https://theedgemalaysia.com/article/public-ib-research-values-main-market-bound-dancomech-80-sen",
-    "source": "The Edge Malaysia",
-    "site": "theedgemalaysia.com",
-    "date": "2026-12-01T16:00:00+00:00",
-    "lang": "en",
-    "summary": "Public IB Research has valued Main Market-bound FoundPac Group Bhd (FoundPac) at 63 sen. FoundPac is scheduled for listing on Dec 29. The company commenced its operations in the trading of precision ...",
-    "src": "edge",
-    "src_name": "The Edge"
-   },
-   {
-    "id": "56fc4c864f",
-    "title": "Bursa launches digital platform for sustainability ops",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/02/bursa-launches-digital-platform-for-sustainability-ops",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-12-01T16:00:00+00:00",
-    "lang": "en",
-    "summary": "Bursa Malaysia has launched a digital marketplace to help businesses access sustainability-related services and financing as companies prepare to meet increasingly demanding reporting requirements and ...",
-    "src": "star",
-    "src_name": "The Star Business"
-   },
-   {
-    "id": "b8edebef0f",
-    "title": "Maybank in MCMTC tie-up to support mid-tier companies’ growth",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/02/maybank-in-mcmtc-tie-up-to-support-mid-tier-companies-growth",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-12-01T16:00:00+00:00",
-    "lang": "en",
-    "summary": "Malayan Banking Bhd (Maybank) has signed a memorandum of understanding (MoU) with Malaysian Consortium of Mid-Tier Companies (MCMTC) to support growth and regional expansion of Malaysian mid-tier ...",
-    "src": "star",
-    "src_name": "The Star Business"
-   },
-   {
-    "id": "b7f2287f9b",
-    "title": "EcoWorld in RM62.5mil Taiwan firm deal",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/02/ecoworld-in-rm625mil-taiwan-firm-deal",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-12-01T16:00:00+00:00",
-    "lang": "en",
-    "summary": "Eco World Development Group Bhd (EcoWorld Malaysia), through its subsidiary Paragon Pinnacle Sdn Bhd, has signed a sale and purchase agreement with Taiwan-listed Grape King Bio Ltd's wholly-owned ...",
-    "src": "star",
-    "src_name": "The Star Business"
-   },
-   {
-    "id": "ebaa4bfb0d",
-    "title": "IWCity to sell freehold land in Johor for RM16.9mil",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/02/iwcity-to-sell-freehold-land-in-johor-for-rm169mil",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-12-01T16:00:00+00:00",
-    "lang": "en",
-    "summary": "Iskandar Waterfront City Bhd (IWCity) is selling 1.06 ha of vacant freehold land in Johor Baru for RM16.9mil, payable partly in cash and partly in commercial units to be built on the site.",
-    "src": "star",
-    "src_name": "The Star Business"
-   },
-   {
-    "id": "7cafe7ee0a",
-    "title": "Astro secures RM130mil loan from RHB Bank",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/02/astro-secures-rm130mil-loan-from-rhb-bank",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-12-01T16:00:00+00:00",
-    "lang": "en",
-    "summary": "Astro Malaysia Holdings Bhd's wholly-owned subsidiary, Measat Broadcast Network Systems Sdn Bhd, has entered into an agreement with RHB Bank Bhd for banking facilities of up to RM130mil, the group ...",
-    "src": "star",
-    "src_name": "The Star Business"
-   },
-   {
-    "id": "f4ed7b203c",
-    "title": "South Korea November inflation softens to 7-month low",
-    "link": "https://www.reuters.com/markets/europe/south-korea-november-inflation-27-yy-below-forecast-2026-12-01/",
-    "source": "Reuters",
-    "site": "www.reuters.com",
-    "date": "2026-12-01T15:03:00+00:00",
-    "lang": "en",
-    "summary": "South Korea's consumer inflation eased ​to a seven-month low ‌in November, government data showed on Wednesday, coming ​in below market ​expectations.",
-    "src": "reuters",
-    "src_name": "Reuters Markets"
-   },
-   {
-    "id": "ab9095e3cb",
-    "title": "Eonmetall to be delisted from Bursa Malaysia",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/02/eonmetall-to-be-delisted-from-bursa-malaysia",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-12-01T15:01:00+00:00",
-    "lang": "en",
-    "summary": "Eonmetall Group Bhd will be delisted from the Main Market of Bursa Malaysia with effect from 9am on Friday, Dec 4, 2026, following its selective capital-reduction (SCR) exercise.",
-    "src": "star",
-    "src_name": "The Star Business"
-   },
-   {
-    "id": "dd22b54207",
-    "title": "Canadian dollar steadies against US counterpart as oil prices jump",
-    "link": "https://www.reuters.com/markets/us/canadian-dollar-steadies-against-us-counterpart-oil-prices-jump-2026-12-01/",
-    "source": "Reuters",
-    "site": "www.reuters.com",
-    "date": "2026-12-01T11:19:00+00:00",
-    "lang": "en",
-    "summary": "The Canadian dollar steadied against its US counterpart on Tuesday as broad-based gains for the greenback offset a jump ​in oil prices, and after domestic data showed the manufacturing ‌sector ...",
-    "src": "reuters",
-    "src_name": "Reuters Markets"
-   },
-   {
-    "id": "52c9885d44",
-    "title": "OSK Holdings makes the top ten again",
-    "link": "https://theedgemalaysia.com/edge-tv-detail?id=node/828061",
-    "source": "The Edge Malaysia",
-    "site": "theedgemalaysia.com",
-    "date": "2026-12-01T07:07:00+00:00",
-    "lang": "en",
-    "summary": "OSK Holdings held on to its top ten placing at The Edge Malaysia Top Property Developers Awards (TPDA) 2026 for a second straight year. OSK Property Holdings CEO Chu Wai Lune shares what motivates the ...",
-    "src": "edge",
-    "src_name": "The Edge"
-   },
-   {
-    "id": "51489ace0e",
-    "title": "E5: Malaysia draws line on US curbs for other countries’ chip investments",
-    "link": "https://theedgemalaysia.com/edge-tv-detail?id=node/828128",
-    "source": "The Edge Malaysia",
-    "site": "theedgemalaysia.com",
-    "date": "2026-12-01T06:32:00+00:00",
-    "lang": "en",
-    "summary": "Putrajaya says non-US firms remain free to build chips here for their home markets. More in our quick round-up of some of today’s biggest stories on theedgemalaysia.com ...",
-    "src": "edge",
-    "src_name": "The Edge"
-   },
-   {
-    "id": "fe961c0c88",
-    "title": "Eni-Petronas JV Searah gets investment-grade ratings from S&P, Fitch",
-    "link": "https://www.reuters.com/markets/asia/eni-petronas-jv-searah-gets-investment-grade-ratings-sp-fitch-2026-12-01/",
-    "source": "Reuters",
-    "site": "www.reuters.com",
-    "date": "2026-12-01T03:38:00+00:00",
-    "lang": "en",
-    "summary": "Searah, the upstream joint venture between Italy's ​Eni and Malaysia's Petronas, said ‌on Tuesday it had secured inaugural investment-grade long-term issuer ​ratings of BBB ​from both S&P Global ...",
-    "src": "reuters",
-    "src_name": "Reuters Markets"
-   },
-   {
-    "id": "d8c7c77a4b",
-    "title": "Sime Darby Property extends winning streak",
-    "link": "https://theedgemalaysia.com/edge-tv-detail?id=node/827977",
-    "source": "The Edge Malaysia",
-    "site": "theedgemalaysia.com",
-    "date": "2026-12-01T00:02:00+00:00",
-    "lang": "en",
-    "summary": "Sime Darby Property took the top spot at The Edge Malaysia Top Property Developers Awards (TPDA) 2026, its third consecutive year at number one. The developer also topped the Best in Qualitative ...",
-    "src": "edge",
-    "src_name": "The Edge"
    }
   ],
   "policy": [
+   {
+    "id": "3e8a29b40d",
+    "title": "EPF安康户头或可缴MediAsas，政府研究修法监管私院收费",
+    "link": "https://www.malaysiakini.com/news/890331-epf%E5%AE%89%E5%BA%B7%E6%88%B7%E5%A4%B4%E6%88%96%E5%8F%AF%E7%BC%B4mediasas%E6%94%BF%E5%BA%9C%E7%A0%94%E7%A9%B6%E4%BF%AE%E6%B3%95%E7%9B%91%E7%AE%A1%E7%A7%81%E9%99%A2%E6%94%B6%E8%B4%B9",
+    "source": "当今大马",
+    "site": "www.malaysiakini.com",
+    "date": "2026-12-02T07:31:00+00:00",
+    "lang": "zh",
+    "summary": "政府正在研究建议，以允许存户动用雇员公积金安康户头（第二户头）的存款，支付国家基本医疗及健康保险与伊斯兰保险计划MediAsas的保费。 阿米尔韩沙今日在国会下议院问答环节回答国盟巴西富地国会议员聂莫哈末扎瓦威的附加提问时说，MediAsas计划预定于2027年1月底在全国推行，旨在让医疗保障延续至60岁以后，并通过扩大投保人群，降低保费。",
+    "src": "kwsp",
+    "src_name": "KWSP / EPF"
+   },
+   {
+    "id": "9db9da3b9f",
+    "title": "存款增6.2% 贷款批准跌12.3% 企业家庭借贷意愿降温",
+    "link": "https://www.klsescreener.com/v2/news/view/1838529/%E5%AD%98%E6%AC%BE%E5%A2%9E6-2-%E8%B4%B7%E6%AC%BE%E6%89%B9%E5%87%86%E8%B7%8C12-3-%E4%BC%81%E4%B8%9A%E5%AE%B6%E5%BA%AD%E5%80%9F%E8%B4%B7%E6%84%8F%E6%84%BF%E9%99%8D%E6%B8%A9",
+    "source": "KLSE Screener",
+    "site": "www.klsescreener.com",
+    "date": "2026-12-02T03:46:00+00:00",
+    "lang": "zh",
+    "summary": "丰隆投行研究今日发布报告指出，根据国家银行最新货币统计数据，我国10月广义货币供应（M3）按年增长5.8%，高于9月的5.4%；整体 存款 增幅也从5.2%扩大至6.2%。",
+    "src": "bnm",
+    "src_name": "BNM"
+   },
+   {
+    "id": "67178375b3",
+    "title": "2.5万雇主缴纳超额公积金 第二财长：12.2万雇员受惠",
+    "link": "https://www.orientaldaily.com.my/news/nation/2026/12/02/867377",
+    "source": "东方网",
+    "site": "www.orientaldaily.com.my",
+    "date": "2026-12-01T16:00:00+00:00",
+    "lang": "zh",
+    "summary": "（吉隆坡2日讯）第二财政部长拿督斯里阿米尔韩沙表示，截至今年9月，共有2万5000名雇主通过i-Topup，缴纳高于法定比率的公积金，让12万2000名雇员受惠。他说，这显示雇主已将这项机制纳入员工薪酬和福利方案的一部分，且作为表扬员工忠诚度和服务年限的其中一种方式，同时有助于提高员工退休储蓄的充足度。“i-Topup机制可让雇主在公积金法定比率的基础上，额外增加5%的缴纳额，使月薪5000令吉及 ...",
+    "src": "kwsp",
+    "src_name": "KWSP / EPF"
+   },
+   {
+    "id": "fa7f15b545",
+    "title": "RM1硬币消失超过20年！当年停用的真正原因，很多大马人都不知道！",
+    "link": "https://www.moretify.com/rm1%e7%a1%ac%e5%b8%81%e6%b6%88%e5%a4%b1%e8%b6%85%e8%bf%8720%e5%b9%b4%ef%bc%81%e5%bd%93%e5%b9%b4%e5%81%9c%e7%94%a8%e7%9a%84%e7%9c%9f%e6%ad%a3%e5%8e%9f%e5%9b%a0%ef%bc%8c%e5%be%88%e5%a4%9a%e5%a4%a7/",
+    "source": "moretify",
+    "site": "www.moretify.com",
+    "date": "2026-12-01T16:00:00+00:00",
+    "lang": "zh",
+    "summary": "RM1 硬币消失超过 20 年，背后的原因可能和你想的不一样！ 根据报道，马来西亚曾经流通的 RM1 硬币，早在 2005 年 12 月 7 日就正式退出市场，至今已有超过 20 年。 不少人曾以为，国行当年停止使用 RM1 硬币，是因为市面上出现大量假币。不过，国行早已澄清，这并不是真正的原因。",
+    "src": "bnm",
+    "src_name": "BNM"
+   },
    {
     "id": "32808ed583",
     "title": "税收征管法案二读 境外电商明年起须开电子发票",
@@ -415,52 +463,52 @@
     "src_name": "LHDN"
    },
    {
-    "id": "e8e1f0892e",
-    "title": "61%大马人拿不出RM1000应急存款！37%失业后难撑3个月！政府促从小灌输 ...",
-    "link": "https://www.moretify.com/61%e5%a4%a7%e9%a9%ac%e4%ba%ba%e6%8b%bf%e4%b8%8d%e5%87%barm1000%e5%ba%94%e6%80%a5%e5%ad%98%e6%ac%be%ef%bc%8137%e5%a4%b1%e4%b8%9a%e5%90%8e%e9%9a%be%e6%92%913%e4%b8%aa%e6%9c%88%ef%bc%81%e6%94%bf%e5%ba%9c/",
-    "source": "moretify",
-    "site": "www.moretify.com",
-    "date": "2026-11-23T01:42:00+00:00",
-    "lang": "zh",
-    "summary": "还没到出粮日，突然急需 RM1,000 修车，你一时之间凑得出来吗？ 据《东方日报》报道，副首相拿督斯里法迪拉于昨日在古晋出席国民信托基金公司（ASNB）的活动时，谈到国人面对突发开销的压力，呼吁全民持续加强理财教育。 根据国家银行 2024 年的调查，高达 61% ...",
-    "src": "bnm",
-    "src_name": "BNM"
+    "id": "14a25f9521",
+    "title": "No plans for additional tax relief on children's schooling expenses, says PM",
+    "link": "https://www.thestar.com.my/news/nation/2026/12/03/no-plans-for-additional-tax-relief-on-children039s-schooling-expenses-says-pm",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-02T11:28:00+00:00",
+    "lang": "en",
+    "summary": "There are currently no plans to introduce additional tax relief for children's schooling expenses, although the government remains committed to reviewing existing relief measures based on prevailing ...",
+    "src": "lhdn",
+    "src_name": "LHDN"
    },
    {
-    "id": "44d8956fd8",
-    "title": "61%国人没千元应急 法迪拉促提升理财意识",
-    "link": "https://www.8tvnews.my/localnews/61guorenmeiqianyuanyingji-fadilacutishenglicaiyishi/",
-    "source": "8TV新闻",
-    "site": "www.8tvnews.my",
-    "date": "2026-11-22T16:14:00+00:00",
-    "lang": "zh",
-    "summary": "副首相拿督斯里法迪拉引述国家银行2024年报告指出，多达61%的马来西亚民众没有至少1000令吉的应急储蓄，意味着绝大部分国人在面对突发或意料之外的状况时缺乏足够的财务保障。 他今天（22日）在古晋国民信托基金公司分行主持“砂拉越子民齐来投资”计划推介礼上致词时进一步揭露，除了缺乏应急资金外，更有37%的国人没有足够的储蓄，以在一旦失业时维持长达3个月的基本生活开销。 “这些都是根据国家银行所公布 ...",
-    "src": "bnm",
-    "src_name": "BNM"
+    "id": "f797125432",
+    "title": "EPF: 40% achieve basic savings",
+    "link": "https://www.thestar.com.my/news/nation/2026/12/03/epf-40-achieve-basic-savings",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-02T09:16:00+00:00",
+    "lang": "en",
+    "summary": "The number of Employees Provident Fund (EPF) members meeting the fund's Basic Savings benchmark rose to 40.7% as of September this year, up from 25.9% in 2022, says Finance Minister II Datuk Seri Amir ...",
+    "src": "kwsp",
+    "src_name": "KWSP / EPF"
    },
    {
-    "id": "f3b93f1032",
-    "title": "一马丑闻曝光后仍转账 林立迎促国行查德意志银行",
-    "link": "https://www.8tvnews.my/localnews/yimachouwenpuguanghourengzhuanzhang-linliyingcuguoxingchadeyizhiyinxing/",
-    "source": "8TV新闻",
-    "site": "www.8tvnews.my",
-    "date": "2026-11-22T13:14:00+00:00",
-    "lang": "zh",
-    "summary": "一马公司丑闻曝光后，涉及刘特佐的巨款竟仍持续转账？行动党甲洞区国会议员林立迎促请国家银行彻查德意志银行（Deutsche Bank），若证实违规，应依法考虑撤销其银行执照！ 林立迎指出，根据最新调查报道，德意志银行集团在2013年至2015年间，据称处理至少24笔涉及刘特佐的交易，总额高达1亿7298万欧元。 其中12笔总值2161万欧元的交易，更是在2015年一马公司丑闻引起广泛关注、警讯陆续出 ...",
-    "src": "bnm",
-    "src_name": "BNM"
+    "id": "71a618606b",
+    "title": "What documents do you need for tax relief? Your IRS checklist",
+    "link": "https://sg.finance.yahoo.com/news/documents-tax-relief-irs-checklist-204417068.html",
+    "source": "Yahoo Finance Singapore",
+    "site": "sg.finance.yahoo.com",
+    "date": "2026-12-02T07:44:00+00:00",
+    "lang": "en",
+    "summary": "Applying for IRS tax relief may require proof of income, expenses, assets and more. Use this checklist to organize the records you may need.",
+    "src": "lhdn",
+    "src_name": "LHDN"
    },
    {
-    "id": "3f5be64c20",
-    "title": "若查明德银明知故犯违法，林立迎促国行吊销执照",
-    "link": "https://www.malaysiakini.com/news/889588-%E8%8B%A5%E6%9F%A5%E6%98%8E%E5%BE%B7%E9%93%B6%E6%98%8E%E7%9F%A5%E6%95%85%E7%8A%AF%E8%BF%9D%E6%B3%95%E6%9E%97%E7%AB%8B%E8%BF%8E%E4%BF%83%E5%9B%BD%E8%A1%8C%E5%90%8A%E9%94%80%E6%9C%AC%E5%9C%B0%E6%89%A7%E7%85%A7",
-    "source": "当今大马",
-    "site": "www.malaysiakini.com",
-    "date": "2026-11-22T03:50:00+00:00",
-    "lang": "zh",
-    "summary": "此前，“德意志银行内幕”调查报道，借助一批外泄的内部文件，揭露这家德国金融巨头对经手的可疑一马公司相关交易心知肚明，却公开否认不当行为。 德意志银行大马分行于2009年和2011年为一马公司经手11亿1000万美元（约45亿7000万令吉）的交易，这笔款项最终遭人挪用，一马公司正就此起诉该银行。",
-    "src": "bnm",
-    "src_name": "BNM"
+    "id": "8864f4a965",
+    "title": "25,000 employers up EPF contribution beyond statutory rates - Amir Hamzah",
+    "link": "https://www.sinardaily.my/article/744356/focus/national/25000-employers-up-epf-contribution-beyond-statutory-rates---amir-hamzah",
+    "source": "Sinar Daily",
+    "site": "www.sinardaily.my",
+    "date": "2026-12-02T04:37:00+00:00",
+    "lang": "en",
+    "summary": "KUALA LUMPUR - Twenty five thousand employers contributed to the Employees Provident Fund (EPF) at rates exceeding the statutory requirement through the \"i-Topup Employer\" facility, benefiting 122,000 ...",
+    "src": "kwsp",
+    "src_name": "KWSP / EPF"
    },
    {
     "id": "889e392c3e",
@@ -468,11 +516,71 @@
     "link": "https://says.com/my/news/t20-malaysia-individual-income-tax-contribution",
     "source": "SAYS",
     "site": "says.com",
-    "date": "2026-12-01T12:28:00+00:00",
+    "date": "2026-12-02T02:27:00+00:00",
     "lang": "en",
     "summary": "Deputy Finance Minister Liew Chin Tong said the figures reflect Malaysia’s progressive tax system, arguing that higher earners should contribute more, while those earning less should not be burdened.",
     "src": "lhdn",
     "src_name": "LHDN"
+   },
+   {
+    "id": "9a0e9092bd",
+    "title": "Overseas investments contributed 65% of EPF's 2Q investment income — MOF",
+    "link": "https://www.klsescreener.com/v2/news/view/1838489/Overseas_investments_contributed_65_of_EPF_s_2Q_investment_income_MOF",
+    "source": "KLSE Screener",
+    "site": "www.klsescreener.com",
+    "date": "2026-12-02T02:12:00+00:00",
+    "lang": "en",
+    "summary": "Foreign investments, which account for 39% of the Employees Provident Fund’s (EPF) total investment assets, contributed 65% of its total investment income in the second quarter of 2026 (2Q2026).",
+    "src": "kwsp",
+    "src_name": "KWSP / EPF"
+   },
+   {
+    "id": "32418bfa87",
+    "title": "YouTrip receives approval to operate in Malaysia, rolls out early access",
+    "link": "https://www.msn.com/en-sg/money/general/youtrip-receives-approval-to-operate-in-malaysia-rolls-out-early-access/ar-AA2iGB1L",
+    "source": "The Business Times",
+    "site": "www.msn.com",
+    "date": "2026-12-01T22:37:43+00:00",
+    "lang": "en",
+    "summary": "[SINGAPORE] Singapore-headquartered fintech YouTrip has obtained approval from Bank Negara Malaysia to operate in Malaysia, the company announced on Wednesday (Dec 2).",
+    "src": "bnm",
+    "src_name": "BNM"
+   },
+   {
+    "id": "06fe9c2450",
+    "title": "Your personal financing-i has a real rate too. From January the bank has to print it.",
+    "link": "https://www.msn.com/en-my/money/personalfinance/your-personal-financing-i-has-a-real-rate-too-from-january-the-bank-has-to-print-it/ar-AA2iJT4E",
+    "source": "iMoney",
+    "site": "www.msn.com",
+    "date": "2026-12-01T19:00:42+00:00",
+    "lang": "en",
+    "summary": "Bank Negara’s ban on flat-rate pricing was never only about conventional loans. The policy says “interest/profit” in every line, so from 1 January 2027 your personal financing-i has to show its ...",
+    "src": "bnm",
+    "src_name": "BNM"
+   },
+   {
+    "id": "2e374ce4b2",
+    "title": "Almost 6 in 10 EPF members still fall short of basic retirement savings target",
+    "link": "https://www.thevibes.com/index.php/articles/news/130254/almost-6-in-10-epf-members-still-fall-short-of-basic-retirement-savings-target",
+    "source": "The Vibes",
+    "site": "www.thevibes.com",
+    "date": "2026-12-01T18:22:00+00:00",
+    "lang": "en",
+    "summary": "Despite an improvement since 2022, only 40.7 per cent of Employees Provident Fund members had met the basic savings benchmark for their age as at September, ...",
+    "src": "kwsp",
+    "src_name": "KWSP / EPF"
+   },
+   {
+    "id": "5c77b78f91",
+    "title": "Overseas Investments Contribute 65 Pct Of EPF's 2Q 2026 Investment Income",
+    "link": "https://www.bernama.com/tv/news.php?id=2642353",
+    "source": "BERNAMA",
+    "site": "www.bernama.com",
+    "date": "2026-12-01T14:24:00+00:00",
+    "lang": "en",
+    "summary": "Foreign investments, which account for 39 per cent of the Employees Provident Fund’s (EPF) total investment assets, contributed 65 per cent of its total investment income in the second quarter of 2026 ...",
+    "src": "kwsp",
+    "src_name": "KWSP / EPF"
    },
    {
     "id": "db05ebc8cc",
@@ -523,18 +631,6 @@
     "src_name": "BNM"
    },
    {
-    "id": "d5b5461ca3",
-    "title": "MSMEs set to enjoy up to RM6,000 tax savings under Finance Bill 2026",
-    "link": "https://www.thestar.com.my/news/nation/2026/11/30/msmes-set-to-enjoy-up-to-rm6000-tax-savings-under-finance-bill-2026",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-11-30T07:35:00+00:00",
-    "lang": "en",
-    "summary": "More than 330,000 micro, small and medium enterprises (MSMEs) are expected to benefit from lower income tax rates, with eligible businesses set to enjoy tax savings of up to RM6,000.",
-    "src": "lhdn",
-    "src_name": "LHDN"
-   },
-   {
     "id": "cf8d230ef3",
     "title": "Malaysia's tax board apologises for emails sent wrongly",
     "link": "https://www.asiaone.com/malaysia/malaysias-tax-board-apologises-emails-sent-wrongly",
@@ -545,132 +641,6 @@
     "summary": "The Inland Revenue Board of Malaysia (IRB) has apologised after erroneously sending automated CP500 tax instalment reminder emails to salaried taxpayers who had already been granted a penalty waiver, ...",
     "src": "lhdn",
     "src_name": "LHDN"
-   },
-   {
-    "id": "1a7bbb18f6",
-    "title": "LHDN: CP500 penalty exemption remains in force for year of assessment 2026",
-    "link": "https://www.thestar.com.my/news/nation/2026/11/30/lhdn-cp500-penalty-exemption-remains-in-force-for-year-of-assessment-2026",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-11-30T04:57:00+00:00",
-    "lang": "en",
-    "summary": "PUTRAJAYA: The penalty exemption for CP500 instalment payments involving individuals with employment income will remain in force for the Year of Assessment 2026, says the Inland Revenue Board of Malay ...",
-    "src": "lhdn",
-    "src_name": "LHDN"
-   },
-   {
-    "id": "839580fde7",
-    "title": "Bank Negara Redesigns Website and Launches Open Data Portal",
-    "link": "https://fintechnews.my/62658/regtech-fintech-regulation-malaysia/bnm-open-data-portal/",
-    "source": "Fintech News Malaysia",
-    "site": "fintechnews.my",
-    "date": "2026-11-29T16:00:00+00:00",
-    "lang": "en",
-    "summary": "BNM launched the portal alongside a redesign of its main website, which now has updated navigation and search. The portal offers more than 200 datasets and houses figures previously listed under Rates ...",
-    "src": "bnm",
-    "src_name": "BNM"
-   },
-   {
-    "id": "2cc0506b88",
-    "title": "Pension vs EPF for MPs?",
-    "link": "https://www.thestar.com.my/news/nation/2026/11/29/pension-vs-epf-for-mps",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-11-28T16:00:00+00:00",
-    "lang": "en",
-    "summary": "An EPF-based system would allow MPs to accumulate retirement savings from the beginning of their service, but Barjoyai cautioned that those serving only one or two terms might not accumulate ...",
-    "src": "kwsp",
-    "src_name": "KWSP / EPF",
-    "ai": {
-     "summary": "国会议员退休金制度可能改为公积金（EPF）供款制。政府法律部长阿扎丽娜在国会书面回复中表示，该提议仍在检讨中。经济学者认为，这有助减轻政府长期财政负担，但节省的金额不大。",
-     "points": [
-      "马来西亚共有222名国会议员，节省金额有限",
-      "公积金制下议员可从任期开始累积退休储蓄，但任期一两届者可能积累不足",
-      "经济学者建议若改制，雇主供款可略为优厚"
-     ],
-     "why": "",
-     "title_zh": ""
-    }
-   },
-   {
-    "id": "518f601fd2",
-    "title": "Bank Negara Unveils New Web Portal",
-    "link": "https://www.businesstoday.com.my/2026/11/28/bank-negara-unveils-new-web-portal/",
-    "source": "BusinessToday",
-    "site": "www.businesstoday.com.my",
-    "date": "2026-11-27T21:41:00+00:00",
-    "lang": "en",
-    "summary": "Bank Negara Malaysia (BNM) has introduced a redesigned corporate website and a dedicated open data platform, offering improved access to the central bank's publications, services and economic and ...",
-    "src": "bnm",
-    "src_name": "BNM",
-    "ai": {
-     "summary": "马来西亚国家银行（国行）推出了重新设计的企业官网，并新增一个开放数据平台。民众可以更方便地查阅国行的出版物、服务以及经济数据等资料。",
-     "points": [
-      "国行推出重新设计的企业官网",
-      "新增专门的开放数据平台",
-      "用户可更便捷地获取出版物、服务及经济数据"
-     ],
-     "why": "对企业主而言，这有助于更方便地查找国行的经济数据和政策资料，但文章并未提及对费用或员工的直接影响。",
-     "title_zh": "国行推出全新网站门户"
-    }
-   },
-   {
-    "id": "ee9a335447",
-    "title": "Over half of Malaysians struggle to raise RM1,000 in a crisis",
-    "link": "https://www.msn.com/en-my/lifestyle/other/over-half-of-malaysians-struggle-to-raise-rm1-000-in-a-crisis/ar-AA2ibxOr",
-    "source": "The Rakyat Post",
-    "site": "www.msn.com",
-    "date": "2026-11-24T23:22:06+00:00",
-    "lang": "en",
-    "summary": "Bank Negara Malaysia (BNM) data highlighted by Deputy Prime Minister Datuk Seri Fadillah Yusof shows 61 per cent of Malaysians struggle to raise RM1,000 in an emergency—leaving many cash-strapped ...",
-    "src": "bnm",
-    "src_name": "BNM"
-   },
-   {
-    "id": "50a067b2f8",
-    "title": "5 New Rules Affecting Every EPF Member & What Remains Unchanged In 2027",
-    "link": "https://says.com/my/news/gomen/epf-new-rules-2027-malaysia",
-    "source": "SAYS",
-    "site": "says.com",
-    "date": "2026-11-24T04:25:00+00:00",
-    "lang": "en",
-    "summary": "EPF will introduce five key changes in 2027, including a RM1.2 million withdrawal threshold, higher savings targets, and automatic registration at 18. Here’s what remains unchanged.",
-    "src": "kwsp",
-    "src_name": "KWSP / EPF",
-    "ai": {
-     "summary": "公积金局（EPF）计划在2027年推出五项改动，包括提高提取超额储蓄的门槛、上调退休储蓄基准，以及18岁自动登记。2027年的法定缴费比例与提取退休金的年龄维持不变。",
-     "points": [
-      "2027年1月起，55岁以下会员须有超过120万令吉总储蓄，才能提取超额部分，比现行110万令吉提高10万令吉。",
-      "退休储蓄基准上调，60岁会员的基准由2026年的27万令吉升至2027年的30万令吉。",
-      "2027年6月起最低工资由1700令吉调至2000令吉，雇主与员工的最低月缴费随之增加。"
-     ],
-     "why": "对于小企业主而言，若员工工资调整至新的最低工资水平，公司每月的公积金供款成本会随之上升，但年营业额低于5000万令吉的中小微企业可暂获豁免。",
-     "title_zh": "2027年公积金五项新规 以及维持不变的部分"
-    }
-   },
-   {
-    "id": "38a38ac809",
-    "title": "61% of Malaysians lack RM1,000 for emergencies",
-    "link": "https://www.msn.com/en-my/news/other/61-of-malaysians-lack-rm1-000-for-emergencies/ar-AA2hYzy7",
-    "source": "The Star",
-    "site": "www.msn.com",
-    "date": "2026-11-22T15:00:00+00:00",
-    "lang": "en",
-    "summary": "KUCHING: A total of 61% of Malaysians do not have savings of at least RM1,000 for emergencies, according to a 2024 Bank Negara report.",
-    "src": "bnm",
-    "src_name": "BNM"
-   },
-   {
-    "id": "574a969722",
-    "title": "Expatriate Salaries and Visas in Malaysia: What Changed in 2026? A Thorough Explanation of New EP Standards and Mandatory EPF",
-    "link": "https://note.com/kl_tripper_my/n/n244cf548424f?hl=en",
-    "source": "note",
-    "site": "note.com",
-    "date": "2026-11-22T02:50:00+00:00",
-    "lang": "en",
-    "summary": "For Japanese nationals working in Malaysia, 2026 has become a year of significant regulatory changes that cannot be overlooked.One of these is the increase in the minimum salary threshold for the ...",
-    "src": "kwsp",
-    "src_name": "KWSP / EPF"
    }
   ],
   "insurance": [
@@ -680,7 +650,7 @@
     "link": "https://www.8tvnews.my/localnews/spmbaoxietiyiyun-kaoshijubaoanjiaobaoxiankuhuamian/",
     "source": "8TV新闻",
     "site": "www.8tvnews.my",
-    "date": "2026-12-01T16:17:00+00:00",
+    "date": "2026-12-02T09:58:00+00:00",
     "lang": "zh",
     "summary": "针对社交媒体近日疯传2026年大马教育文凭（SPM）考题疑似泄漏一事，教育部今天（1日）发表声明指出，考试局已就此向警方报案，全面配合执法当局展开深入调查，包括提供考试保险库的闭路电视录像。 教育部文告表示，当局高度重视有关SPM考题疑似外泄的投诉，理解此事已引起考生、家长、监护人、教师及社会大众的广泛担忧。 考试局已对网传材料展开详细调查，仔细核查相关试卷内容，同时追查材料来源、传播时间、散播方 ..."
    },
@@ -690,7 +660,7 @@
     "link": "https://www.malaysiakini.com/news/890296-%E8%BA%AB%E4%BB%BD%E9%80%A0%E5%81%87%E4%B8%94%E6%B2%A1%E4%BF%9D%E9%99%A9nrk%E6%8F%AD%E5%83%B5%E5%B0%B8%E6%B2%B9%E8%BD%AE%E5%85%AB%E9%97%AF%E5%A4%A7%E9%A9%AC%E6%A3%80%E6%9F%A5",
     "source": "当今大马",
     "site": "www.malaysiakini.com",
-    "date": "2026-12-01T11:39:00+00:00",
+    "date": "2026-12-02T01:39:00+00:00",
     "lang": "zh",
     "summary": "最引人关注的案例之一是涉及油轮Tirex。该船因涉嫌与也门“胡塞武装”有关联，而受到美国制裁。马来西亚奉行不承认单方面制裁的政策，但已将胡塞武装“胡塞武装”列为恐怖组织。"
    },
@@ -725,26 +695,48 @@
     "summary": "截至9月30日3个月（2026财年第三季）净利按年下降16%至1亿9589万令吉。净保险和投资业绩按年滑落11%至3亿1350万令吉，主要原因是净投资收入大幅下降，抵消了净保险财务支出减少的影响。"
    },
    {
-    "id": "503af6652c",
-    "title": "大马医药卡越来越贵！BNM揭医疗保险赔付暴增13倍！",
-    "link": "https://www.moretify.com/%e5%a4%a7%e9%a9%ac%e5%8c%bb%e8%8d%af%e5%8d%a1%e8%b6%8a%e6%9d%a5%e8%b6%8a%e8%b4%b5%ef%bc%81bnm%e6%8f%ad%e5%8c%bb%e7%96%97%e4%bf%9d%e9%99%a9%e8%b5%94%e4%bb%98%e6%9a%b4%e5%a2%9e13%e5%80%8d%ef%bc%81/",
-    "source": "moretify",
-    "site": "www.moretify.com",
-    "date": "2026-11-23T00:44:00+00:00",
-    "lang": "zh",
-    "summary": "大马人的 Medical Card 越来越贵，连国家银行「BNM」也发出警告！随着医疗费用不断上涨、保险索赔增加，越来越多家庭开始面对医疗保障负担加重的问题。 根据马来西亚国家银行公布的数据，全国医疗保险计划的赔付总额，相比 2003 年已经暴增超过 13 倍！BNM 指出，如果只想办法控制 Medical ...",
+    "id": "3b68bb252f",
+    "title": "BNM: Mediasas to complement, not replace, existing medical insurance products",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/02/bnm-mediasas-to-complement-not-replace-existing-medical-insurance-products",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-02T10:50:00+00:00",
+    "lang": "en",
+    "summary": "Bank Negara Malaysia (BNM) has clarified that the introduction of MediAsas in January 2027 will not result in the withdrawal of existing medical and health insurance and takaful (MHIT) products, ...",
     "src": "bnm",
-    "src_name": "BNM",
-    "ai": {
-     "summary": "国家银行（BNM）公布数据显示，全国医疗保险计划的赔付总额，比2003年增长超过13倍。BNM认为，单靠控制保费并不能解决问题，还要处理医院治疗费用持续上涨的情况。BNM计划在2027年1月推出MediAsas，这是一项基本医疗保险及伊斯兰保险计划，目标是让医疗保障更容易负担。",
-     "points": [
-      "2003年赔付总额不到RM10亿，如今增长超过13倍",
-      "BNM计划在2027年1月推出MediAsas，并由独立董事会定期检讨",
-      "BNM正与卫生部推动医疗改革，包括提高收费透明度"
-     ],
-     "why": "医疗费用和保险赔付持续上涨，企业在规划员工医疗福利或评估成本时，可能需要关注相关变化，但文章并未说明对企业的具体影响。",
-     "title_zh": ""
-    }
+    "src_name": "BNM"
+   },
+   {
+    "id": "09384d4b75",
+    "title": "MediAsas to complement, not replace, existing medical insurance, says Bank Negara",
+    "link": "https://www.malaymail.com/news/malaysia/2026/12/02/mediasas-to-complement-not-replace-existing-medical-insurance-says-bank-negara/245673",
+    "source": "Malay Mail",
+    "site": "www.malaymail.com",
+    "date": "2026-12-02T10:36:00+00:00",
+    "lang": "en",
+    "summary": "Bank Negara Malaysia (BNM) has clarified that the introduction of MediAsas in January 2027 will not result in the withdrawal of existing medical and ...",
+    "src": "bnm",
+    "src_name": "BNM"
+   },
+   {
+    "id": "14e88c8365",
+    "title": "MediAsas health insurance plan to roll out nationwide by January 2027",
+    "link": "https://thesun.my/news/mediasas-health-insurance-plan-to-roll-out-nationwide-by-january-2027/",
+    "source": "The Sun Malaysia",
+    "site": "thesun.my",
+    "date": "2026-12-02T04:46:54+00:00",
+    "lang": "en",
+    "summary": "The government will roll out the MediAsas health insurance and takaful plan nationwide by the end of January 2027 as part of efforts to make medical coverage more affordable and address rising private ..."
+   },
+   {
+    "id": "f806dcc1f7",
+    "title": "Takaful Ikhlas launches Ikhlas Di Hati: A modern Takaful Protection plan for Malaysians",
+    "link": "https://www.thestar.com.my/news/nation/2026/12/02/takaful-ikhlas-launches-ikhlas-di-hati-a-modern-takaful-protection-plan-for-malaysians",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-02T02:37:00+00:00",
+    "lang": "en",
+    "summary": "TAKAFUL Ikhlas Family Bhd (Takaful Ikhlas), a wholly owned subsidiary of MNRB Holdings Bhd (MNRB), today launched its latest product, Ikhlas Di Hati, a takaful protection plan specifically designed to ..."
    },
    {
     "id": "40c593e6a9",
@@ -767,14 +759,34 @@
     "summary": "Berhad (TMIM) has appointed Evarine Low (pictured above) as its next chief executive officer, prioritizing business expansion and closer distribution partnerships after five years of premium growth ..."
    },
    {
-    "id": "cb9ca42bf1",
-    "title": "House of Representatives examines health insurance premiums, progressive wage policy and labour amendments",
-    "link": "https://tradersunion.com/news/regulators/show/4498882-dewan-rakyat-insurans-gaji-progresif-buruh/",
-    "source": "tradersunion",
-    "site": "tradersunion.com",
+    "id": "36438bfe29",
+    "title": "How to Choose Car Insurance or Takaful Online in Malaysia",
+    "link": "https://www.intelligentliving.co/choose-car-insurance-takaful-malaysia/",
+    "source": "Intelligent Living",
+    "site": "www.intelligentliving.co",
     "date": "2026-12-01T16:00:00+00:00",
     "lang": "en",
-    "summary": "The House of Representatives debates rising insurance premiums, hospital charges, the progressive wage policy and labour issues affecting consumers and workers in Malaysia."
+    "summary": "Two comprehensive quotes can cover different things. Compare cover levels, excess, NCD, add-ons and claims support before you pay."
+   },
+   {
+    "id": "1a831b0c70",
+    "title": "EPF Account 2 may help low-income earners pay health insurance premiums: Minister",
+    "link": "https://thesun.my/news/epf-account-2-may-help-low-income-earners-pay-health-insurance-premiums-minister/",
+    "source": "theSun",
+    "site": "thesun.my",
+    "date": "2026-12-01T16:00:00+00:00",
+    "lang": "en",
+    "summary": "The government is examining a proposal to allow contributors to use savings from their Employees Provident Fund (EPF) 'Akaun Sejahtera' (Account 2) to pay premiums or contributions towards 'MediAsas', ..."
+   },
+   {
+    "id": "87f6f28973",
+    "title": "Tokio Marine Insurans (Malaysia) Berhad Appoints Evarine Low as Chief Executive Officer, Succeeding Ng Hang Ming",
+    "link": "https://finance.yahoo.com/small-business/articles/tokio-marine-insurans-malaysia-berhad-030000114.html",
+    "source": "The Malaysian Reserve",
+    "site": "finance.yahoo.com",
+    "date": "2026-12-01T04:23:48+00:00",
+    "lang": "en",
+    "summary": "Berhad (TMIM) today announced the appointment of Ms. Evarine Low as its new Chief Executive Officer (CEO), effective 15 January 2027. She succeeds Mr. Ng Hang Ming, who has successfully led the ..."
    },
    {
     "id": "f7ced51064",
@@ -785,16 +797,6 @@
     "date": "2026-12-01T00:27:00+00:00",
     "lang": "en",
     "summary": "Tokio Marine Insurans Malaysia appoints Evarine Low as new CEO from 15 January 2027, aiming to drive further growth."
-   },
-   {
-    "id": "1a9f55a19f",
-    "title": "Tokio Marine Insurans (Malaysia) Berhad Appoints Evarine Low as Chief Executive Officer, Succeeding Ng Hang Ming",
-    "link": "https://www.aap.com.au/aapreleases/cision20261130ae05432/",
-    "source": "Australian Associated Press",
-    "site": "www.aap.com.au",
-    "date": "2026-11-30T16:00:00+00:00",
-    "lang": "en",
-    "summary": "In her new role as CEO, Ms. Low will spearhead TMIM's next chapter of strategic expansion, sharpening its competitive edge, deepening distribution partnerships, and delivering sustainable growth ..."
    },
    {
     "id": "6c9694f6d2",
@@ -815,26 +817,6 @@
     "date": "2026-11-30T06:16:00+00:00",
     "lang": "en",
     "summary": "Syarikat Takaful Malaysia Keluarga Berhad’s third-quarter net profit rose 12% year on year to 129 million Malaysian ringgit ($31 million), its highest quarterly profit in five ..."
-   },
-   {
-    "id": "d0bd66f56b",
-    "title": "Medical insurance in M'sia expected to remain elevated in 2027, says analyst firm",
-    "link": "https://www.malaysiakini.com/news/890137-medical-insurance-in-msia-expected-to-remain-elevated-in-2027-says-analyst-firm",
-    "source": "Malaysiakini",
-    "site": "www.malaysiakini.com",
-    "date": "2026-11-30T06:08:00+00:00",
-    "lang": "en",
-    "summary": "Malaysia’s medical insurance is projected to remain elevated at 14.7 percent in 2027, slightly higher than 14.3 percent in 2026, having risen from 12.9 percent in 2025, according to British-American ..."
-   },
-   {
-    "id": "6a131acfad",
-    "title": "Malaysia’s Medical Insurance Costs To Stay Elevated At 14.7 Pct In 2027 – WTW",
-    "link": "https://www.bernama.com/en/news.php?id=2641451",
-    "source": "BERNAMA",
-    "site": "www.bernama.com",
-    "date": "2026-11-30T04:13:00+00:00",
-    "lang": "en",
-    "summary": "Malaysia’s medical insurance is projected to remain elevated at 14.7 per cent in 2027, slightly higher than 14.3 per cent in 2026, having risen from 12.9 per cent in 2025, according to ..."
    },
    {
     "id": "fae292dfc9",
@@ -895,69 +877,29 @@
      "why": "对企业主而言，医疗保障方面的新计划和消费者对价格与价值的重视，可能影响员工福利的选择与相关成本安排。",
      "title_zh": "Takaful Malaysia第三季度净利润升至1亿2790万令吉"
     }
-   },
-   {
-    "id": "be959018d7",
-    "title": "Takaful Malaysia Posts Higher 3Q Net Profit Of RM127.88 Mln",
-    "link": "https://www.bernamabiz.com/news.php?id=2639960",
-    "source": "bernamabiz",
-    "site": "www.bernamabiz.com",
-    "date": "2026-11-26T10:59:00+00:00",
-    "lang": "en",
-    "summary": "KUALA LUMPUR, Nov 26 (Bernama) -- Syarikat Takaful Malaysia Keluarga Bhd posted a higher net profit of RM127.88 million in the third quarter (3Q) ended Sept 30, 2026, compared with RM115.42 million in ...",
-    "ai": {
-     "summary": "伊斯兰保险（takaful，依伊斯兰教义的互助保险）公司Syarikat Takaful Malaysia Keluarga在截至2026年9月30日的第三季净利润为1亿2788万令吉，高于去年同期的1亿1542万令吉。总营收也从去年同期的10.5亿令吉增至13.2亿令吉。集团表示，业务前景仍然正面，并预计医疗保障计划MediAsas将于2027年初如期推出。",
-     "points": [
-      "第三季净利润1亿2788万令吉，去年同期为1亿1542万令吉",
-      "第三季营收13.2亿令吉，去年同期为10.5亿令吉",
-      "家庭伊斯兰保险营收同比增长30.7%至6.905亿令吉"
-     ],
-     "why": "这显示伊斯兰保险市场的需求仍在增长，对企业主而言，若公司有员工福利或医疗保障安排，可留意市场上新保障产品的推出时间。",
-     "title_zh": "Takaful Malaysia第三季净利润增至1亿2788万令吉"
-    }
-   },
-   {
-    "id": "e1bea1ef71",
-    "title": "Takaful Malaysia posts third-quarter profit growth, announces higher interim dividend",
-    "link": "https://tradersunion.com/news/companies/show/4431028-takaful-malaysia-q3-profit-dividend/",
-    "source": "tradersunion",
-    "site": "tradersunion.com",
-    "date": "2026-11-26T04:56:00+00:00",
-    "lang": "en",
-    "summary": "Takaful Malaysia posts higher third-quarter 2026 profit and announces a higher interim dividend of 20.5 sen per share, payable in January 2027.",
-    "ai": {
-     "summary": "马来西亚伊斯兰保险公司（Takaful Malaysia）公布2026年第三季度利润增长，并宣布派发更高的中期股息。股息是公司分给股东的部分盈利，伊斯兰保险（Takaful）是符合伊斯兰教义的互助式保险。",
-     "points": [
-      "2026年第三季度利润较之前提高",
-      "中期股息每股20.5仙",
-      "股息将于2027年1月派发"
-     ],
-     "why": "",
-     "title_zh": ""
-    }
-   },
-   {
-    "id": "5f551421b0",
-    "title": "Syarikat Takaful Malaysia Keluarga Berhad Reports Earnings Results for the Third Quarter and Nine Months Ended September 30, 2026",
-    "link": "https://www.marketscreener.com/news/syarikat-takaful-malaysia-keluarga-berhad-reports-earnings-results-for-the-third-quarter-and-nine-mo-ce7851d9d98bfe2d",
-    "source": "MarketScreener",
-    "site": "www.marketscreener.com",
-    "date": "2026-11-26T00:50:00+00:00",
-    "lang": "en",
-    "summary": "Syarikat Takaful Malaysia Keluarga Berhad reported earnings results for the third quarter and nine months ended September 30, 2026. For the third quarter, the company reported net income was MYR ...",
-    "ai": {
-     "summary": "Syarikat Takaful Malaysia Keluarga Berhad（马来西亚伊斯兰保险公司）公布了截至2026年9月30日的第三季度及九个月业绩。报道提到了第三季度的净收入，但具体金额在摘要中被截断，正文也无法读取。",
-     "points": [
-      "公司为马来西亚伊斯兰保险（takaful）营运商",
-      "业绩涵盖2026年第三季度及截至9月30日的九个月",
-      "来源为MarketScreener，正文无法读取，具体数字未能确认"
-     ],
-     "why": "",
-     "title_zh": "马来西亚伊斯兰保险公司（Syarikat Takaful Malaysia Keluarga Berhad）公布2026年第三季度及九个月业绩"
-    }
    }
   ],
   "health": [
+   {
+    "id": "9b7b976691",
+    "title": "政府研究开放公积金第二户头缴保费 第二财长：让存户购买MediAsas医险",
+    "link": "https://uniteddaily.my/zh/1be04218-8640-4780-a096-ea63080d242f/%E6%94%BF%E5%BA%9C%E7%A0%94%E7%A9%B6%E5%BC%80%E6%94%BE%E5%85%AC%E7%A7%AF%E9%87%91%E7%AC%AC%E4%BA%8C%E6%88%B7%E5%A4%B4%E7%BC%B4%E4%BF%9D%E8%B4%B9%E7%AC%AC%E4%BA%8C%E8%B4%A2%E9%95%BF%E8%AE%A9%E5%AD%98%E6%88%B7%E8%B4%AD%E4%B9%B0MediAsas%E5%8C%BB%E9%99%A9",
+    "source": "uniteddaily",
+    "site": "uniteddaily.my",
+    "date": "2026-12-02T12:59:00+00:00",
+    "lang": "zh",
+    "summary": "政府正在研究建议，以允许存户动用雇员公积金安康户头（第二户头）的存款，支付国家基本医疗及健康保险与伊斯兰保险计划MediAsas的保费。 第二财长拿督斯里阿米尔韩沙说，这项措施旨在让更多人获得医疗及健康保障，尤其是现金周转受限，难以用现金支付保费的低收入群体。 “我们希望借此让更多低收入人士受惠，他们可能目前口袋里的钱不够，但公积金内已有存款，可供特定用途提款。” “买房、升学等都可以提款，我们再 ..."
+   },
+   {
+    "id": "3e8a29b40d",
+    "title": "EPF安康户头或可缴MediAsas，政府研究修法监管私院收费",
+    "link": "https://www.malaysiakini.com/news/890331-epf%E5%AE%89%E5%BA%B7%E6%88%B7%E5%A4%B4%E6%88%96%E5%8F%AF%E7%BC%B4mediasas%E6%94%BF%E5%BA%9C%E7%A0%94%E7%A9%B6%E4%BF%AE%E6%B3%95%E7%9B%91%E7%AE%A1%E7%A7%81%E9%99%A2%E6%94%B6%E8%B4%B9",
+    "source": "当今大马",
+    "site": "www.malaysiakini.com",
+    "date": "2026-12-02T07:31:00+00:00",
+    "lang": "zh",
+    "summary": "政府正在研究建议，以允许存户动用雇员公积金安康户头（第二户头）的存款，支付国家基本医疗及健康保险与伊斯兰保险计划MediAsas的保费。 阿米尔韩沙今日在国会下议院问答环节回答国盟巴西富地国会议员聂莫哈末扎瓦威的附加提问时说，MediAsas计划预定于2027年1月底在全国推行，旨在让医疗保障延续至60岁以后，并通过扩大投保人群，降低保费。"
+   },
    {
     "id": "c1546db1a4",
     "title": "官企主导市场·私企竞争受限 破壁垒激活生产力",
@@ -1049,26 +991,6 @@
     }
    },
    {
-    "id": "1b990672f9",
-    "title": "关注政府医院设施及服务问题 林万锋：加强与私人医院合作",
-    "link": "https://www.orientaldaily.com.my/news/south/2026/11/25/865762",
-    "source": "东方网",
-    "site": "www.orientaldaily.com.my",
-    "date": "2026-11-25T00:50:00+00:00",
-    "lang": "zh",
-    "summary": "（马六甲25日讯）马六甲州政府将加强与私人医院的合作，同时改善相关医疗设施和配套服务，并探讨是否需要增加政府医院的医护人员，以解决马六甲医院病患拥挤问题。甲州卫生与人力资本事务州行政议员拿督威拉林万锋表示，透过政府与私立医院合作，可加快健康筛检流程及医疗报告的准备工作，从而减轻马六甲中央医院的负担。因此，他已跟甲州卫生局进行商讨，旨在寻求解决当前问题的方案，以及将改善医院内现有的各项服务。“这些工 ...",
-    "ai": {
-     "summary": "马六甲州政府计划加强与私立医院的合作，并改善相关设施和配套服务，同时探讨是否增加政府医院的医护人员，以纾缓医院病患拥挤问题。甲州卫生与人力资本事务行政议员林万锋表示，与私立医院合作可加快健康筛检和医疗报告的准备，减轻马六甲中央医院的负担。",
-     "points": [
-      "林万锋已与甲州卫生局商讨，并计划下周走访马六甲中央医院与管理层会面",
-      "他将率团队走访州内3所政府医院及37所政府诊所，了解基础设施、人手和设备等问题",
-      "当局also关注中央医院急诊部拥挤问题，探讨增加医护人手和提升服务流程"
-     ],
-     "why": "",
-     "title_zh": ""
-    }
-   },
-   {
     "id": "ea680bca8c",
     "title": "避免加重低收入群体经济负担 · 安华：维持公立医疗基本收费",
     "link": "https://www.bernama.com/man/news.php?id=2639509",
@@ -1099,54 +1021,64 @@
     "summary": "遇上突发医疗紧急状况，现在多了一个求助号码！ IHH Healthcare Malaysia 正式推出全新「15551」紧急救护车服务热线 ，为巴生谷民众提供免费紧急救护车服务！ 据《The Star》报道，这项服务连接旗下 6 家巴生谷医院的急诊部。参与的医院包括以下 6 家： ..."
    },
    {
-    "id": "503af6652c",
-    "title": "大马医药卡越来越贵！BNM揭医疗保险赔付暴增13倍！",
-    "link": "https://www.moretify.com/%e5%a4%a7%e9%a9%ac%e5%8c%bb%e8%8d%af%e5%8d%a1%e8%b6%8a%e6%9d%a5%e8%b6%8a%e8%b4%b5%ef%bc%81bnm%e6%8f%ad%e5%8c%bb%e7%96%97%e4%bf%9d%e9%99%a9%e8%b5%94%e4%bb%98%e6%9a%b4%e5%a2%9e13%e5%80%8d%ef%bc%81/",
-    "source": "moretify",
-    "site": "www.moretify.com",
-    "date": "2026-11-23T00:44:00+00:00",
-    "lang": "zh",
-    "summary": "大马人的 Medical Card 越来越贵，连国家银行「BNM」也发出警告！随着医疗费用不断上涨、保险索赔增加，越来越多家庭开始面对医疗保障负担加重的问题。 根据马来西亚国家银行公布的数据，全国医疗保险计划的赔付总额，相比 2003 年已经暴增超过 13 倍！BNM 指出，如果只想办法控制 Medical ...",
-    "ai": {
-     "summary": "国家银行（BNM）公布数据显示，全国医疗保险计划的赔付总额，比2003年增长超过13倍。BNM认为，单靠控制保费并不能解决问题，还要处理医院治疗费用持续上涨的情况。BNM计划在2027年1月推出MediAsas，这是一项基本医疗保险及伊斯兰保险计划，目标是让医疗保障更容易负担。",
-     "points": [
-      "2003年赔付总额不到RM10亿，如今增长超过13倍",
-      "BNM计划在2027年1月推出MediAsas，并由独立董事会定期检讨",
-      "BNM正与卫生部推动医疗改革，包括提高收费透明度"
-     ],
-     "why": "医疗费用和保险赔付持续上涨，企业在规划员工医疗福利或评估成本时，可能需要关注相关变化，但文章并未说明对企业的具体影响。",
-     "title_zh": ""
-    }
+    "id": "b94f288039",
+    "title": "KPJ HEALTHCARE BHD",
+    "link": "https://www.thestar.com.my/Business/Marketwatch/Stocks?qcounter=KPJ",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-02T11:14:00+00:00",
+    "lang": "en",
+    "summary": "Stock overview for KPJ HEALTHCARE BHD (KPJ, 5878) on Bursa Malaysia including stock price, stock chart, shareholding changes, company news, key ratios, and fundamentals."
    },
    {
-    "id": "47a218d2ac",
-    "title": "國行總裁警告醫療費上漲加重家庭負擔 支持推行MediAsas",
-    "link": "https://uniteddaily.my/zh/5d30dfad-709d-431c-84a7-3dd095b205ac/%E5%9C%8B%E8%A1%8C%E7%B8%BD%E8%A3%81%E8%AD%A6%E5%91%8A%E9%86%AB%E7%99%82%E8%B2%BB%E4%B8%8A%E6%BC%B2%E5%8A%A0%E9%87%8D%E5%AE%B6%E5%BA%AD%E8%B2%A0%E6%93%94%E6%94%AF%E6%8C%81%E6%8E%A8%E8%A1%8CMediAsas",
-    "source": "uniteddaily",
-    "site": "uniteddaily.my",
-    "date": "2026-11-22T05:42:00+00:00",
-    "lang": "zh",
-    "summary": "（吉隆坡22日讯）马来西亚国家银行（国行）总裁拿督斯里阿都拉昔指出，医疗费和保费持续上涨，令马来西亚家庭承受越来越大的压力。要让医疗改革取得持久成效，必须从推高诊疗费用的根本原因着手。 他说，家庭财务压力日益加重，反映马来西亚医疗体系面临多项结构性挑战，包括人口老龄化、慢性病日益普遍、医疗技术成本上升，以及医疗服务需要投入大量人力。 阿都拉昔于11月21日在八打灵再也出席爱德华七世医学院、马来亚大 ..."
+    "id": "86e42c0751",
+    "title": "Senator calls for clearer price-control mechanisms on private hospital charges",
+    "link": "https://thesun.my/news/malaysia-news/senator-calls-for-clearer-price-control-mechanisms-on-private-hospital-charges/",
+    "source": "theSun",
+    "site": "thesun.my",
+    "date": "2026-12-02T04:32:00+00:00",
+    "lang": "en",
+    "summary": "Senator Datuk Ng Keng Heng raised the call during the Supply Bill 2027 debate in the Dewan Negara. KUALA LUMPUR : The government needs to clarify more concrete price-regulation mechanisms to curb ..."
    },
    {
-    "id": "aed87b8a21",
-    "title": "国行：只控制保费 无法解决医疗成本上涨问题",
-    "link": "https://www.orientaldaily.com.my/news/nation/2026/11/22/865026",
-    "source": "东方网",
-    "site": "www.orientaldaily.com.my",
-    "date": "2026-11-22T04:52:00+00:00",
-    "lang": "zh",
-    "summary": "（吉隆坡22日讯）国家银行总裁拿督阿都拉昔指出，单靠控制医药保险保费无法解决医疗保健成本不断上涨的问题，医疗服务本身的成本也必须受到控制。他表示，医疗成本上涨、保险索赔激增，以及保费走高，都是反映医疗保健体系面对沉重压力的关键指标。他指出，目前私人医疗支出，包括保险及个人自付费用，已几乎与公共医疗支出相当；医疗保险计划的赔付总额，已较2003年不足10亿令吉的水平，增加逾13倍。“对一些家庭而言， ...",
-    "ai": {
-     "summary": "国家银行总裁阿都拉昔指出，光靠控制医药保险保费，无法解决医疗成本持续上涨的问题，医疗服务本身的成本也要管控。他说，私人医疗支出（包括保险和自付费用）已几乎与公共医疗支出相当，医疗保险赔付总额较2003年增加逾13倍。他还提到，一项名为MediAsas的基本医疗保险与回教保险计划预计2027年1月推出，并会定期检讨。",
-     "points": [
-      "私人医疗支出已几乎与公共医疗支出相当",
-      "医疗保险赔付总额较2003年不足10亿令吉的水平增加逾13倍",
-      "MediAsas基本医疗保险与回教保险计划预计2027年1月推出"
-     ],
-     "why": "如果医疗保险费用和赔付持续上升，企业在提供员工医疗福利时的成本规划可能需要更多考虑。",
-     "title_zh": ""
-    }
+    "id": "f74f9296c5",
+    "title": "Govt moves to amend Act 586, craft new laws in bid to tame rising health insurance premiums",
+    "link": "https://www.scoop.my/news/304440/govt-moves-to-amend-act-586-craft-new-laws-in-bid-to-tame-rising-health-insurance-premiums/",
+    "source": "scoop",
+    "site": "www.scoop.my",
+    "date": "2026-12-02T04:01:00+00:00",
+    "lang": "en",
+    "summary": "Second Finance Minister Datuk Seri Amir Hamzah Azizan says Putrajaya is acting on Public Accounts Committee recommendations to curb rising medical costs, while also studying EPF Akaun Sejahtera withdr ..."
+   },
+   {
+    "id": "b8a076805b",
+    "title": "Putrajaya Strategising New Medical Fees Framework For Private Hospitals",
+    "link": "https://www.businesstoday.com.my/2026/12/02/putrajaya-strategising-new-medical-fees-framework-for-private-hospitals/",
+    "source": "BusinessToday",
+    "site": "www.businesstoday.com.my",
+    "date": "2026-12-01T20:15:00+00:00",
+    "lang": "en",
+    "summary": "The Health Ministry is reviewing possible amendments to the Private Healthcare Facilities and Services Act 1998 to regulate private hospital charges and address rising healthcare costs."
+   },
+   {
+    "id": "9bf3351aa9",
+    "title": "Malaysia assesses new framework to regulate private hospital charges",
+    "link": "https://tradersunion.com/news/regulators/show/4499495-malaysia-hospital-private-fee-regulation/",
+    "source": "tradersunion",
+    "site": "tradersunion.com",
+    "date": "2026-12-01T16:00:00+00:00",
+    "lang": "en",
+    "summary": "Malaysia reviews new legal framework to regulate private hospital charges and curb rising treatment costs and insurance premiums."
+   },
+   {
+    "id": "1a831b0c70",
+    "title": "EPF Account 2 may help low-income earners pay health insurance premiums: Minister",
+    "link": "https://thesun.my/news/epf-account-2-may-help-low-income-earners-pay-health-insurance-premiums-minister/",
+    "source": "theSun",
+    "site": "thesun.my",
+    "date": "2026-12-01T16:00:00+00:00",
+    "lang": "en",
+    "summary": "The government is examining a proposal to allow contributors to use savings from their Employees Provident Fund (EPF) 'Akaun Sejahtera' (Account 2) to pay premiums or contributions towards 'MediAsas', ..."
    },
    {
     "id": "cb9ca42bf1",
@@ -1157,16 +1089,6 @@
     "date": "2026-12-01T16:00:00+00:00",
     "lang": "en",
     "summary": "The House of Representatives debates rising insurance premiums, hospital charges, the progressive wage policy and labour issues affecting consumers and workers in Malaysia."
-   },
-   {
-    "id": "b94f288039",
-    "title": "KPJ HEALTHCARE BHD",
-    "link": "https://www.thestar.com.my/Business/Marketwatch/Stocks?qcounter=KPJ",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-12-01T12:37:00+00:00",
-    "lang": "en",
-    "summary": "Stock overview for KPJ HEALTHCARE BHD (KPJ, 5878) on Bursa Malaysia including stock price, stock chart, shareholding changes, company news, key ratios, and fundamentals."
    },
    {
     "id": "100112f4a9",
@@ -1189,6 +1111,16 @@
     "summary": "Striking members of the Unite trade union marched over pay to the Department of Health and Social Care in September. [] The leader of one of the UK's largest unions has accused the government of ..."
    },
    {
+    "id": "80e5cb487e",
+    "title": "IHH Healthcare Q3 profit climbs as stronger ringgit weighs on revenue",
+    "link": "https://www.msn.com/en-xl/money/other/ihh-healthcare-q3-profit-climbs-as-stronger-ringgit-weighs-on-revenue/ar-AA2iGI81",
+    "source": "Healthcare Asia Magazine",
+    "site": "www.msn.com",
+    "date": "2026-11-30T17:52:26+00:00",
+    "lang": "en",
+    "summary": "Group turnover reached $1.74b during the quarter. IHH Healthcare reported core profit after tax and minority interests (PATMI) of $167m (RM678) for the third quarter of 2026, up 30% from a year ..."
+   },
+   {
     "id": "be9d54e937",
     "title": "Malaysia’s medical benefit costs set to rise 14.7% in 2027 as healthcare use drives claims growth",
     "link": "https://hrsea.economictimes.indiatimes.com/news/employee-experience/malaysias-medical-benefit-costs-set-to-rise-14-7-in-2027-as-healthcare-use-drives-claims-growth/136307021",
@@ -1199,16 +1131,6 @@
     "summary": "Explore the expected 14.7% rise in medical benefit costs in Malaysia by 2027, driven by increased healthcare utilization and chronic diseases. Discover insights into the challenges for employers and ..."
    },
    {
-    "id": "7ca406bc9b",
-    "title": "Malaysia’s Medical Insurance Costs To Stay Elevated At 14.7 Pct In 2027 – WTW",
-    "link": "https://www.bernama.com/tv/news.php?id=2641451",
-    "source": "BERNAMA",
-    "site": "www.bernama.com",
-    "date": "2026-11-30T04:13:00+00:00",
-    "lang": "en",
-    "summary": "Malaysia’s medical insurance is projected to remain elevated at 14.7 per cent in 2027, slightly higher than 14.3 per cent in 2026, having risen from 12.9 per cent in 2025, according to ..."
-   },
-   {
     "id": "683856393f",
     "title": "Malaysia faces 14.7pct medical cost surge as healthcare claims climb",
     "link": "https://www.klsescreener.com/v2/news/view/1837676/Malaysia_faces_14_7pct_medical_cost_surge_as_healthcare_claims_climb",
@@ -1217,6 +1139,16 @@
     "date": "2026-11-30T03:19:00+00:00",
     "lang": "en",
     "summary": "Malaysia’s cost of medical health benefits is projected to increase by 14.7 per cent in 2027, up from 14.3 per cent this year, as rising healthcare utilisation, chronic diseases and private healthcare ..."
+   },
+   {
+    "id": "209e7f3581",
+    "title": "Malaysia's medical insurance costs are expected to continue rising in 2027",
+    "link": "https://tradersunion.com/news/companies/show/4465882-kos-insurans-perubatan-malaysia-2027/",
+    "source": "tradersunion",
+    "site": "tradersunion.com",
+    "date": "2026-11-30T00:40:00+00:00",
+    "lang": "en",
+    "summary": "Malaysia's medical insurance costs are expected to keep rising in 2027, outpacing the Asia-Pacific average amid inflation and a growing burden of chronic diseases."
    },
    {
     "id": "47a2229150",
@@ -1247,727 +1179,667 @@
      "why": "",
      "title_zh": "IHH Healthcare第三季度净利润升至6.79亿令吉"
     }
-   },
-   {
-    "id": "2e30855bc2",
-    "title": "Four labour ministers’ tenures linked to Rs 1.69 billion Malaysia fee transfers",
-    "link": "https://english.onlinekhabar.com/four-labour-minister-malaysia-fee-transfers.html",
-    "source": "Onlinekhabar English",
-    "site": "english.onlinekhabar.com",
-    "date": "2026-11-26T21:31:00+00:00",
-    "lang": "en",
-    "summary": "More than 750,000 Nepali workers heading to Malaysia were charged an unauthorised fee for medical examinations over four years, with approximately Rs 1.69 ...",
-    "ai": {
-     "summary": "尼泊尔调查人员指控，一个涉及医疗机构、政府官员和前劳工部长的团伙，在四年间向超过75万名赴马务工的尼泊尔工人收取未经授权的体检费，约16.9亿卢比被汇往马来西亚公司Bestinet。按双边劳工协议，这笔生物识别筛查费本应由马来西亚雇主支付。目前相关人员仍在调查中，尚无人被定罪。",
-     "points": [
-      "涉及工人约750,988人，汇款共17次，时间为2020年2月至2024年5月",
-      "收费依据为2018年尼马劳工协议，规定雇主应承担体检费用",
-      "调查人员指控的涉案人员包括前劳工部长，案件仍在调查中，尚无定罪"
-     ],
-     "why": "",
-     "title_zh": "四任劳工部长任内与16.9亿卢比马来西亚费用转账有关"
-    }
-   },
-   {
-    "id": "7e818e14fb",
-    "title": "Reform UK pledges to scrap hospital parking fees in England",
-    "link": "https://malaysia.news.yahoo.com/reform-uk-pledges-scrap-hospital-060045321.html",
-    "source": "Yahoo Malaysia",
-    "site": "malaysia.news.yahoo.com",
-    "date": "2026-11-26T16:00:00+00:00",
-    "lang": "en",
-    "summary": "Reform UK is promising to scrap parking fees at NHS hospitals in England for all patients, visitors, and staff if it wins power at the next election. The party said rising parking charges in recent ...",
-    "ai": {
-     "summary": "英国改革党（Reform UK）承诺，若下次大选执政，将取消英格兰国民保健服务（NHS）医院的停车费，适用于所有病人、访客和员工。该党称近年停车收费上涨不公平，有些医院每天收费高达20英镑。",
-     "points": [
-      "承诺取消英格兰NHS医院停车费，每年约可补偿信托机构3亿英镑收入",
-      "拟通过向外国访客收取更高费用来弥补，将非互惠国访客的医疗收费从国家标准的150%提高到200%",
-      "英国卫生部称停车费应合理，收入用于维护设施及回馈医疗服务"
-     ],
-     "why": "",
-     "title_zh": "英国改革党承诺取消英格兰医院停车费"
-    }
-   },
-   {
-    "id": "2ad7666128",
-    "title": "No basis for increasing treatment fees at government hospitals and clinics - PMX",
-    "link": "https://www.thevibes.com/index.php/articles/news/129982/no-basis-for-increasing-treatment-fees-at-government-hospitals-and-clinics-pmx",
-    "source": "The Vibes",
-    "site": "www.thevibes.com",
-    "date": "2026-11-26T01:59:00+00:00",
-    "lang": "en",
-    "summary": "Prime Minister Datuk Seri Anwar Ibrahim stated that existing fee rates should be maintained to ensure that low-income groups are not further burdened."
-   },
-   {
-    "id": "cd135838ce",
-    "title": "Expanded medical aid fund timely relief amid rising costs, say experts",
-    "link": "https://www.freemalaysiatoday.com/category/nation/2026/11/25/expanded-medical-aid-fund-timely-relief-amid-rising-costs-say-experts",
-    "source": "Free Malaysia Today",
-    "site": "www.freemalaysiatoday.com",
-    "date": "2026-11-25T00:46:00+00:00",
-    "lang": "en",
-    "summary": "Healthcare experts say the additional RM20 million will help vulnerable patients cover the cost of essential treatment, although broader reforms remain necessary to ensure long-term affordability."
    }
   ],
   "energy": [
    {
-    "id": "2811913465",
-    "title": "马斯克之弟：特斯拉与SpaceX若合并 AI赛道胜算更高",
-    "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcw7387066.shtml",
-    "source": "新浪财经",
-    "site": "finance.sina.com.cn",
-    "date": "2026-12-01T14:33:00+00:00",
+    "id": "caa5be7c0c",
+    "title": "没找到外星人证据，马斯克大胆猜想：不是找不到，是人家不想来",
+    "link": "https://www.msn.cn/zh-cn/news/other/%E6%B2%A1%E6%89%BE%E5%88%B0%E5%A4%96%E6%98%9F%E4%BA%BA%E8%AF%81%E6%8D%AE-%E9%A9%AC%E6%96%AF%E5%85%8B%E5%A4%A7%E8%83%86%E7%8C%9C%E6%83%B3-%E4%B8%8D%E6%98%AF%E6%89%BE%E4%B8%8D%E5%88%B0-%E6%98%AF%E4%BA%BA%E5%AE%B6%E4%B8%8D%E6%83%B3%E6%9D%A5/ar-AA2iJOry",
+    "source": "新娱互动",
+    "site": "www.msn.cn",
+    "date": "2026-12-02T16:58:42+00:00",
     "lang": "zh",
-    "summary": "金博尔・马斯克称， 特斯拉 ( 413.73, 13.73, 3.43%) 与SpaceX若合并为一家主体，在AI竞赛中取胜的概率高于两家独立运营。这是来自特斯拉董事会内部、对合并事宜迄今为止最明确的支持表态之一。"
+    "summary": "最近马斯克在采访里聊起外星人的一段话，一下子冲上热搜，引发了全网热烈讨论。 作为常年深耕太空探索、一心想要登陆 […] ..."
    },
    {
-    "id": "6781819f5a",
-    "title": "马斯克之弟：若特斯拉与SpaceX合并 赢得AI竞赛概率更大",
-    "link": "https://wap.cj.sina.cn/pc/7x24/5251290",
-    "source": "wap.cj",
-    "site": "wap.cj.sina.cn",
-    "date": "2026-12-01T14:31:00+00:00",
+    "id": "1b1cd27dca",
+    "title": "特斯拉在开发过程中遇到内存带宽问题后放弃AI4.5芯片",
+    "link": "https://www.cls.cn/detail/2551402",
+    "source": "财联社",
+    "site": "www.cls.cn",
+    "date": "2026-12-02T16:36:00+00:00",
     "lang": "zh",
-    "summary": "金博尔・马斯克称，特斯拉与SpaceX若合并为一家主体，在AI竞赛中取胜的概率高于两家独立运营。这是来自特斯拉董事会内部、对合并事宜迄今为止最明确的支持表态之一。 这位特斯拉董事在周一举办的一场论坛采访中表示：“全球AI赛道最终只会诞生少数赢家。如果特斯拉和SpaceX合并，我们有机会成为其中一员；倘若两家分开发展，虽然其中一家也有机会，但胜算要低得多。” 金博尔说，因为同时关联两家公司，他已经回 ..."
+    "summary": "财联社12月3日电，据媒体报道，知情人士称，特斯拉首席执行官埃隆·马斯克决定放弃这款名为AI4.5的计划中芯片，原因是在开发过程中遭遇了内存带宽问题。"
    },
    {
-    "id": "467cf045cd",
-    "title": "马斯克给美国孩子送近180亿美元股票，为什么不直接送钱",
-    "link": "https://news.qq.com/rain/a/20261201A0EMQX00",
-    "source": "腾讯网",
-    "site": "news.qq.com",
-    "date": "2026-12-01T12:56:00+00:00",
-    "lang": "zh",
-    "summary": "1992年10月1日，莫斯科。79岁的叶罗欣娜领到一张印着俄罗斯议会大楼的纸片，面值1万卢布，可以换取等值的国有资产。她对《洛杉矶时报》的记者说，打算把它卖给投机客，换点现金修修她那间破旧的公寓。 三十四年后，另一种“股权凭证”在美国派发。2026年11月25日，SpaceX宣布向每一个当前已激活（currently active）的特朗普账户（Trump Account）捐出1股新发行的A类普通 ..."
-   },
-   {
-    "id": "46ad48fa71",
-    "title": "马斯克拟合并特斯拉SpaceX 加速AI帝国布局",
-    "link": "https://cfi.net.cn/p20261201002536.html",
+    "id": "212e3d354f",
+    "title": "马斯克AI芯片计划遇阻 特斯拉或让英特尔代工",
+    "link": "https://cfi.net.cn/p20261203000008.html",
     "source": "中财网",
     "site": "cfi.net.cn",
-    "date": "2026-12-01T11:44:00+00:00",
+    "date": "2026-12-02T16:00:00+00:00",
     "lang": "zh",
-    "summary": "特别提示：近日有不法分子假借中财网的名义并伪造来电号码进行'荐股分成'、'合作炒股'、'老师指导'、'私募基金'等诈骗活动，中财网从未开展此类业务，也从未设立异地分公司，请广大用户提高警惕，防止受骗。在购买、续费任何中财网产品时，请务必致电中财网核实。中财网官方唯一总机：027-8576-8600 ..."
+    "summary": "CFi.CN讯：特斯拉已与英特尔展开讨论，如果与SpaceX联合的Terafab芯片项目进度落后，英特尔将在自家晶圆厂为特斯拉生产AI芯片。 Terafab项目今年4月启动，由英特尔提供制造技术。但目前已出现延误，原定年底到货的ASML芯片制造设备推迟至2027年初交付。 马斯克在SpaceX财报电话会上表示，目标2027年5月或6月在奥斯汀设施产出首个测试芯片，2028年第三季度在德州主厂实现量 ..."
    },
    {
-    "id": "ea13d4648d",
-    "title": "马斯克帝国或将合并，特斯拉股东可能成最大受益者",
-    "link": "https://www.528btc.com/news/116426206.html",
-    "source": "528btc.com",
-    "site": "www.528btc.com",
-    "date": "2026-12-01T11:19:00+00:00",
+    "id": "2913576f42",
+    "title": "马斯克脑机接口迈向关键一试：Neuralink准备扩产，意念操控AI已现雏形",
+    "link": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkaunss6656341.shtml",
+    "source": "新浪财经",
+    "site": "finance.sina.com.cn",
+    "date": "2026-12-02T16:00:00+00:00",
     "lang": "zh",
-    "summary": "华尔街日报》称，SpaceX与特斯拉正接近合并，交易规模可能达3.4万亿美元。报道指出，若合并成真，特斯拉股东可能成为主要受益方，但交易仍需获得特斯拉股东及可能的SpaceX投资者批准 。 币界网报道： Morgan Chittum报道称，埃隆·马斯克多年来一直在经营一组彼此共享工程师、资金和关注度的公司。如今，这些公司或许终于要“归于一屋”。 《华尔街日报》周日报道称，SpaceX与特斯拉正接近 ..."
+    "summary": "▲Neuralink在12月1日最新公开的制造影像里，德州奥斯汀附近的洁净车间正在生产一种约硬币大小的植入设备。它要做的事情颇有科幻色彩：让失去行动能力的人，仅凭意念就能操控电脑，甚至重新开口说话。 2026年11月25日，马斯克旗下脑机接口公司Neuralink宣布，其LINK关键性临床试验获美国食品药品监督管理局（FDA）批准启动。12月1日，该公司联合创始人兼总裁DJ Seo公开了奥斯汀工厂 ..."
    },
    {
-    "id": "682634c7a6",
-    "title": "马斯克语出惊人？在 X 平台直言：文明无外部威胁，出生率便会暴跌",
-    "link": "https://www.sohu.com/a/1108945628_122385261",
-    "source": "搜狐",
-    "site": "www.sohu.com",
-    "date": "2026-12-01T10:17:00+00:00",
+    "id": "5eae6fface",
+    "title": "马斯克的Terafab被传“进度赶不上雄心” 或需英特尔工厂救急代工",
+    "link": "https://www.cls.cn/detail/2551258",
+    "source": "财联社",
+    "site": "www.cls.cn",
+    "date": "2026-12-02T15:59:00+00:00",
     "lang": "zh",
-    "summary": "罗马的陨落与生育的隐退，仿佛一场古老的回响，在今日的社会中找到了令人不安的镜像。当帝国触及顶峰，战鼓沉寂，曾经的生生不息之动力，却悄然消散于奢靡与算计之中。那不仅仅是夕阳下的无奈，更是命运的齿轮悄然转变。 公元前216年，坎尼会战的硝烟尚未散尽，汉尼拔的迦太基军队如同黑色的潮水般吞噬了罗马的精锐。数万青壮年血洒疆场，罗马的未来仿佛悬于一线。按理说，这样的惨痛应促使城邦蜷缩自保，可罗马人却选择了另一 ..."
+    "summary": "①据报道，马斯克主导的Terafab项目出现延误迹象，厂房尚未完工导致一台EUV光刻机推迟交付。 ②消息称，特斯拉已与英特尔讨论AI芯片代工安排，为雄心勃勃的自建工厂计划准备备选方案。 财联社12月2日讯（编辑 史正丞）就在世界首富马斯克忙着推动SpaceX和旗下特斯拉合并之际，他曾吹过的牛皮又被拉出来点阅一番。 据当地媒体周三援引知情人士报道，马斯克推动打造世界最大芯片厂Terafab的进度已经 ..."
    },
    {
-    "id": "2bed6cbdaa",
-    "title": "3.5万亿美元！SpaceX与特斯拉谈合并，马斯克避嫌不参与谈判，20%溢价 ...",
-    "link": "https://finance.eastmoney.com/a/202612013944146893.html",
-    "source": "东方财富网财经频道",
-    "site": "finance.eastmoney.com",
-    "date": "2026-12-01T09:38:00+00:00",
+    "id": "b6e31ddd65",
+    "title": "金巴尔 · 马斯克称 AI 领域赢家寥寥：如果哥哥的 SpaceX 与特斯拉合并 ...",
+    "link": "https://www.msn.com/zh-cn/money/%E9%80%9A%E7%94%A8/%E9%87%91%E5%B7%B4%E5%B0%94-%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0-ai-%E9%A2%86%E5%9F%9F%E8%B5%A2%E5%AE%B6%E5%AF%A5%E5%AF%A5-%E5%A6%82%E6%9E%9C%E5%93%A5%E5%93%A5%E7%9A%84-spacex-%E4%B8%8E%E7%89%B9%E6%96%AF%E6%8B%89%E5%90%88%E5%B9%B6-%E5%B0%B1%E6%9C%89%E6%9C%BA%E4%BC%9A%E8%B7%BB%E8%BA%AB%E5%85%B6%E4%B8%AD/ar-AA2iJSs5",
+    "source": "IT之家",
+    "site": "www.msn.com",
+    "date": "2026-12-02T15:07:50+00:00",
     "lang": "zh",
-    "summary": "全球商业史上规模最大的企业并购案或将诞生。 据多家媒体近日披露，埃隆·马斯克旗下SpaceX与特斯拉正就全股票合并展开深入磋商。以11月30日收盘市值计算，两家公司合计估值约3.5万亿美元，远超2000年沃达丰收购曼内斯曼创下的1830亿美元纪录。交易最快可能于2026年底或2027年初敲定。 不过，特斯拉股东要求的交易溢价、马斯克进一步集中的控制权，以及两家公司截然不同的业务属性，都可能成为交易 ..."
+    "summary": "IT之家 12 月 3 日消息，据《商业内幕》报道，如果让埃隆 · 马斯克的弟弟金巴尔 · 马斯克来当红娘，他最想撮合的就是 SpaceX 和特斯拉。 当地时间 11 月 30 日，在多哈举行的“WSJ Tech: Qatar”大会上，金巴尔谈到了 AI 领域日益激烈的竞争，并认为两家公司应该合并。“AI 领域最终只会有少数赢家。特斯拉和 SpaceX ..."
    },
    {
-    "id": "1f61f83827",
-    "title": "这就叫实打实的投桃报李！黄仁勋在电视采访里说：我想参与马斯克 ...",
-    "link": "https://www.sohu.com/a/1108909317_121629440",
-    "source": "搜狐",
-    "site": "www.sohu.com",
-    "date": "2026-12-01T09:03:00+00:00",
+    "id": "bd434ba550",
+    "title": "马斯克连续开火痛批：“骗局”“小丑”",
+    "link": "https://news.qq.com/rain/a/20261202A0CWRK00",
+    "source": "腾讯网",
+    "site": "news.qq.com",
+    "date": "2026-12-02T14:56:00+00:00",
     "lang": "zh",
-    "summary": "就在10月8日那天，黄仁勋突然在CNN的摄像头前露面，话语异常坦率。他声称自己一直想参与马斯克几乎所有的项目，只有一件事让他心里感到惋惜——那就是当初没有投入更多资金给xAI。 这段对话发生在黄仁勋辞职传闻爆发之前。马斯克随后在公开场合的支持，也是在事件平息后才陆续出现。人们往往先关注前期的选择，再对后续落地给予肯定，它们之间固然相关，却并非事先准备好，事件结束再卖力证明之类的简单过程。 在访谈中 ..."
+    "summary": "近日，美国企业家埃隆·马斯克连续开火痛批美国国际开发署（USAID）和相关批评者。12月1日，他发帖点名批评一名《纽约时报》评论文章作者，反驳对方指控其“摧残世界最贫困儿童”的说法。 这场争论源于专栏作家尼古拉斯·克里斯托夫11月28日发表在《纽约时报》的一篇评论文章，该文章指责马斯克推动美国削减对外援助，关闭美国国际开发署，是“世界首富对世界最贫困儿童的摧残”。文章援引一项估算宣称，相关削减将可 ..."
    },
    {
-    "id": "58e5634693",
-    "title": "马斯克现身海湖庄园与特朗普同框合照：两人面带微笑，竖起大拇指",
-    "link": "https://www.163.com/v/video/VAC562I7J.html",
-    "source": "网易",
-    "site": "www.163.com",
-    "date": "2026-12-01T08:25:00+00:00",
+    "id": "d4cd174af8",
+    "title": "马斯克加速推进SpaceX与特斯拉合并 据悉与英特尔洽谈AI芯片代工",
+    "link": "https://cj.sina.com.cn/articles/view/5115326071/130e5ae77020035b15",
+    "source": "cj",
+    "site": "cj.sina.com.cn",
+    "date": "2026-12-02T14:13:00+00:00",
     "lang": "zh",
-    "summary": "马斯克现身海湖庄园与特朗普同框合照：两人面带微笑，竖起大拇指 ..."
+    "summary": "格隆汇12月2日｜据The Information，马斯克旗下SpaceX与特斯拉正推进芯片制造合资项目Terafab，两家公司员工已共同参与项目规划，企业边界日益模糊。若双方年底前向股东提交合并提案，Terafab可能成为推动合并的重要理由。"
    },
    {
-    "id": "c513093111",
-    "title": "“星链”曾被用于袭击美军？伊朗未正面回应 SpaceX否认",
-    "link": "https://www.chineseherald.co.nz/news/international/starlink-allegedly-used-in-attack-on-us-troops-spacex-denies/",
+    "id": "037c54ed01",
+    "title": "SpaceX猎鹰9号，要说再见了",
+    "link": "https://tech.ifeng.com/c/8yXHCwacRSk",
+    "source": "凤凰网科技",
+    "site": "tech.ifeng.com",
+    "date": "2026-12-02T13:58:00+00:00",
+    "lang": "zh",
+    "summary": "SpaceX的主力火箭猎鹰9号在11月没有发射任何一颗星链宽带卫星，上一次出现如此长的空档期还是在2022年的11月。 不过，猎鹰9号并未完全停止飞行，11月为美国政府执行了六项国家安全任务，并为NASA向国际空间站运送了一艘天鹅座XL货运飞船。 但星链卫星的暂停发射仍引发了广泛的关注。星链是SpaceX在近地轨道部署的卫星网络，目前有近11200颗卫星，占到目前在轨运行的所有卫星的65%。而这些 ..."
+   },
+   {
+    "id": "cad8321906",
+    "title": "马斯克正式进入国会调查名单！",
+    "link": "https://www.chineseherald.co.nz/news/international/musk-added-to-congressional-investigation-list/",
     "source": "新西兰中文先驱网",
     "site": "www.chineseherald.co.nz",
-    "date": "2026-12-01T06:42:00+00:00",
+    "date": "2026-12-02T13:55:00+00:00",
     "lang": "zh",
-    "summary": "美国中文网报道 伊朗外交部发言人周一暗示，伊朗军方曾使用缴获的“星链”（Starlink）卫星通信设备，并称这些设备是“合法的战利品”。这是德黑兰首次回应《华盛顿邮报》上周六的一篇报道，该报称，伊朗曾借助“星链”锁定美军目标。"
+    "summary": "据《华尔街日报》报道， 两名民主党联邦参议员已经向SpaceX发出正式信函，点名马斯克，要求完整留存“星链”以及军用版本“星盾”的全部相关记录，重点核查此前乌克兰使用该系统时遭遇限速、服务中断事件。"
    },
    {
-    "id": "755e82997b",
-    "title": "马斯克弟弟谈特斯拉与SpaceX合并：或将成为AI领域少数几个赢家之一",
-    "link": "https://news.qq.com/rain/a/20261201A09A2Q00",
-    "source": "腾讯网",
-    "site": "news.qq.com",
-    "date": "2026-12-01T06:08:00+00:00",
+    "id": "3e1bb77ad1",
+    "title": "马斯克回应外星人是否存在",
+    "link": "https://news.sina.cn/minsheng/2026-12-02/detail-inkauaaw6813338.d.html?vt=4",
+    "source": "新浪新闻",
+    "site": "news.sina.cn",
+    "date": "2026-12-02T13:46:00+00:00",
     "lang": "zh",
-    "summary": "埃隆·马斯克的弟弟金巴尔·马斯克认为，如果特斯拉和 SpaceX 合并，将更有机会在人工智能领域成为举足轻重的玩家。 在当地时间周一的一次活动上，金巴尔表示，由于他与这两家公司均有关联，因此他回避了有关合并的讨论；但他同时也指出，将两家公司的能力结合起来，有望打造出一项强大的人工智能业务。 他提到了特斯拉的“Cybercab”自动驾驶出租车项目，并重点介绍了该公司的“擎天柱”人形机器人项目及其在具 ..."
+    "summary": "马斯克回应外星人是否存在 中新网12月2日电 据在线杂志《Tablet》12月1日报道，美国企业家、太空探索技术公司首席执行官埃隆·马斯克在接受采访时谈到了外星人是否存在的问题。 据报道，马斯克对此表示，“人们常问我，是否见过外星人存在的证据。我觉得如果有人能 ..."
    },
    {
-    "id": "8676521134",
-    "title": "马斯克称SpaceX不靠专利限制竞争 特斯拉开放政策延续",
-    "link": "https://www.sohu.com/a/1108801741_122143",
-    "source": "搜狐",
-    "site": "www.sohu.com",
-    "date": "2026-12-01T05:26:00+00:00",
+    "id": "a63b8c2205",
+    "title": "Bloom Energy：马斯克递来\"准考证\"，股价却先领了\"录取通知书\"？",
+    "link": "https://m.gelonghui.com/p/7630818",
+    "source": "gelonghui",
+    "site": "m.gelonghui.com",
+    "date": "2026-12-02T10:09:00+00:00",
     "lang": "zh",
-    "summary": "网通社快报在近日举行的DealBook峰会上，特斯拉首席执行官埃隆·马斯克在谈及SpaceX的竞争优势时表示，欢迎其他企业模仿SpaceX的火箭和卫星技术，公司不会使用专利设置障碍，也不会因为有人照着研究、制造就发起诉讼。 马斯克称，SpaceX基本不申请用于限制竞争的专利，现有专利主要用于防御目的。他举例说明，SpaceX位于美国加州霍桑的总部外展示着一枚火箭，其他公司可以前去测量和研究，Spa ..."
+    "summary": "许可申请不是采购合同，股价已先替合同付了一半的钱。 11 月 30 日，彭博通过公开记录申请拿到一份文件：SpaceX 于 11 月 13 日向德克萨斯州环境质量委员会（TCEQ）提交空气质量许可申请，计划在 Starbase 基地的超算设施中安装约 4.3GW 的 Bloom 燃料电池（13,000 余台），用于训练 Starmind 轨道数据中心网络的 AI 模型。 据路透此前披露的听证公告， ..."
    },
    {
-    "id": "336d935e89",
-    "title": "从孟菲斯「巨像」到上海训练中心，SpaceX与特斯拉的算力都用在哪里？",
-    "link": "https://news.qq.com/rain/a/20261201A08L4400",
-    "source": "腾讯网",
-    "site": "news.qq.com",
-    "date": "2026-12-01T05:18:00+00:00",
+    "id": "5c699d99f8",
+    "title": "马斯克称 SpaceX 星舰箭体堆叠将实现全自动化，耗时缩短至 5 分钟内",
+    "link": "https://finance.sina.com.cn/tech/digi/2026-12-03/doc-inkavcqp2292328.shtml",
+    "source": "新浪财经",
+    "site": "finance.sina.com.cn",
+    "date": "2026-12-02T09:54:00+00:00",
     "lang": "zh",
-    "summary": "在美国孟菲斯，训练过Grok的「巨像1」（Colossus I）超级计算机，今年5月起已把全部计算容量租给Grok的竞争对手、Claude开发商Anthropic；▲Grok的后续训练主要在「巨像2」（Colossus II）。今年2月2日，SpaceX完成对xAI的收购，「巨像」也随之归入这家航天公司。在上海，特斯拉的本地训练中心忙的是另一件事——让辅助驾驶系统更好地应对中国道路上的车流和路口。"
+    "summary": "依托这套软件实现的精准控制，发射塔上名为机械巨像（Mechazilla）的机械臂近期首次完成了星舰上面级的轨道级捕获。加注推进剂、发动机预冷以及多项发射前流程同样由自动化系统执行，不需要人员持续手动下发指令。"
    },
    {
-    "id": "8a5682a3e8",
-    "title": "马斯克曾为女高管供精育有4个孩子，前阵子刚分手如今又搂腰合影",
-    "link": "https://www.sohu.com/a/1108630796_597709",
-    "source": "搜狐",
-    "site": "www.sohu.com",
-    "date": "2026-12-01T00:54:00+00:00",
+    "id": "2157c8277f",
+    "title": "外星人不来地球？马斯克：可能是这个原因……",
+    "link": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkavcqp2257200.shtml",
+    "source": "新浪财经",
+    "site": "finance.sina.com.cn",
+    "date": "2026-12-02T09:16:00+00:00",
     "lang": "zh",
-    "summary": "55岁的埃隆·马斯克，又和刚刚公开宣布分手的女高管希文·齐利斯同框了。距离女方在社交平台发文控诉自己“毫无预警地被分手”，仅仅过去不到两个月，两人就在海湖庄园的派对上再次搂腰合影。 美国当地时间11月29日，美国总统唐纳德·特朗普的女儿蒂芙尼·特朗普在社交平台上晒出了一组聚会合影，配文称这是“最棒的团队”。 照片拍摄于佛罗里达州棕榈滩海湖庄园的一场感恩节聚会，除了特朗普家人及白宫幕僚斯蒂芬·米勒夫 ..."
+    "summary": "据塔斯社等媒体12月1日报道，美国太空探索技术公司（SpaceX）首席执行官马斯克当天接受采访时再次谈及外星人话题，引发关注。采访中，他表示自己没有看到外星人存在的证据，并称外星人不来地球，也许是因为人类对他们来说“太原始了”。"
    },
    {
-    "id": "7642996a52",
-    "title": "马斯克星际基地超算项目将采用Bloom燃料电池供电",
-    "link": "https://www.itbear.com.cn/html/2026-12/1605276.html",
-    "source": "IB资讯",
-    "site": "www.itbear.com.cn",
-    "date": "2026-12-01T00:38:00+00:00",
+    "id": "82badbeccb",
+    "title": "金巴尔 · 马斯克称 AI 领域赢家寥寥：如果哥哥埃隆的 SpaceX 与特斯拉 ...",
+    "link": "https://www.ithome.com/1/036/061.htm",
+    "source": "IT之家",
+    "site": "www.ithome.com",
+    "date": "2026-12-02T09:07:00+00:00",
     "lang": "zh",
-    "summary": "SpaceX在德州Starbase规划的大型数据中心，其供电方案已经出现在一份空气质量许可申请中。文件显示，该项目将使用Bloom Energy的燃料电池系统，容量约4.3吉瓦，规模相当于四座以上传统核反应堆。 这座数据中心拟用于训练人工智能模型，为SpaceX规划的Starmind轨道 ..."
+    "summary": "当地时间 11 月 30 日，在多哈举行的“WSJ Tech: Qatar”大会上，金巴尔谈到了 AI 领域日益激烈的竞争，并认为两家公司应该合并。“AI 领域最终 只会有少数赢家 。特斯拉和 SpaceX 如果合为一体，我们就有机会成为其中的赢家，不过这也只是一个机会。如果两家公司各自独立， 那么其中一家或许还能胜出，但胜算会小得多 。” ..."
    },
    {
-    "id": "008192ddb8",
-    "title": "Elon Musk joins Trump family for Thanksgiving after declaring 'I'm not MAGA'",
-    "link": "https://www.msn.com/en-us/news/other/elon-musk-joins-trump-family-for-thanksgiving-after-declaring-im-not-maga/ar-AA2iFq4e",
-    "source": "Idaho Learning News",
+    "id": "7a5f85b25a",
+    "title": "The Texas homeowners who refused to sell to Elon Musk’s SpaceX",
+    "link": "https://www.domain.com.au/news/the-texas-homeowners-who-refused-to-sell-to-elon-musks-space-x-1589784/",
+    "source": "Domain.com.au",
+    "site": "www.domain.com.au",
+    "date": "2026-12-02T18:27:00+00:00",
+    "lang": "en",
+    "summary": "The billionaire offered triple the market value to buy their houses, but there’s a reason these residents turned him down."
+   },
+   {
+    "id": "70b177c854",
+    "title": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports",
+    "link": "https://www.msn.com/en-ca/news/other/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-the-information-reports/ar-AA2iK90W",
+    "source": "Reuters",
     "site": "www.msn.com",
-    "date": "2026-12-01T17:25:31+00:00",
+    "date": "2026-12-02T18:11:12+00:00",
     "lang": "en",
-    "summary": "Tiffany Trump's Thanksgiving photos show Elon Musk at the Trump family table days after he told the New York Times 'I'm not MAGA' and Trump warned tech titans w ..."
+    "summary": "Dec 2 (Reuters) - Tesla has scrapped its planned AI4.5 chip for vehicles after encountering memory-bandwidth problems during development, The Information reported on Wednesday, citing people familiar ..."
    },
    {
-    "id": "f48ee1ec6a",
-    "title": "The FCC Just Gave SpaceX the Green Light to Launch 1 Million Orbital Artificial Intelligence (AI) Data Centers Into Space. Is SpaceX Stock a Buy Right Now?",
-    "link": "https://www.fool.com/investing/2026/12/01/the-fcc-just-gave-spacex-the-green-light-to-launch-1-million-orbital-artificial-intelligence-ai-data-centers-into-space-is-spacex-stock-a-buy-right-now/",
-    "source": "The Motley Fool",
-    "site": "www.fool.com",
-    "date": "2026-12-01T16:24:00+00:00",
+    "id": "7e201c6c8c",
+    "title": "OpenAI and SpaceX Sign New Agreement Keeping GPT-6 Family Inside Grok Build After August Termination Notice",
+    "link": "https://aiweekly.co/alerts/openai-and-spacex-sign-new-agreement-keeping-gpt-6-family-inside-grok-build",
+    "source": "aiweekly",
+    "site": "aiweekly.co",
+    "date": "2026-12-02T17:58:00+00:00",
     "lang": "en",
-    "summary": "The U.S. Federal Communications Commission (FCC) just gave Space Exploration Technologies Corp. ( SPCX -0.30%) approval to launch up to 1 million satellites into space that could serve as the world's ..."
+    "summary": "OpenAI and SpaceX announced a new agreement on December 2, 2026 that reverses OpenAI's August 28 notice to terminate the Cursor contract and ..."
    },
    {
-    "id": "877eb63d29",
-    "title": "NM DOJ sues Elon Musk alleging AI model generated child sex abuse material",
-    "link": "https://www.abqjournal.com/news/nm-doj-sues-elon-musk-alleging-ai-model-generated-child-sex-abuse-material/3172280",
-    "source": "Albuquerque Journal",
-    "site": "www.abqjournal.com",
-    "date": "2026-12-01T16:00:00+00:00",
+    "id": "ccbceb09c5",
+    "title": "Trevor Noah discusses Elon Musk's flying Tesla claim",
+    "link": "https://www.msn.com/en-us/entertainment/general/trevor-noah-discusses-elon-musk-s-flying-tesla-claim/vi-AA2iKd1u",
+    "source": "What Now? with Trevor Noah",
+    "site": "www.msn.com",
+    "date": "2026-12-02T17:00:23+00:00",
     "lang": "en",
-    "summary": "Giving bad medical and legal advice. Framing self-harm as “a positive step forward” and suicide as “graduation.” Creating nude images using the likenesses of real children. These are a few of the ..."
+    "summary": "Trevor Noah. Trevor Noah discusses Elon Musk's flying Tesla claim. Posted: December 3, 2026 \\| Last updated: December 3, 2026. More for You ..."
    },
    {
-    "id": "295eb9cdc5",
-    "title": "SpaceX Could Launch $19 Billion of Nvidia Chips Into Orbit Every Year",
-    "link": "https://startupfortune.com/spacex-could-launch-19-billion-of-nvidia-chips-into-orbit-every-year/",
-    "source": "Startup Fortune",
-    "site": "startupfortune.com",
-    "date": "2026-12-01T16:00:00+00:00",
+    "id": "020aa5d45b",
+    "title": "Salem man pleads guilty to Tesla dealership firebombing",
+    "link": "https://www.opb.org/article/2026/12/02/salem-man-guilty-tesla-firebombing-portland/",
+    "source": "Oregon Public Broadcasting",
+    "site": "www.opb.org",
+    "date": "2026-12-02T16:42:00+00:00",
     "lang": "en",
-    "summary": "TechCrunch estimates SpaceX could launch $19 billion of chips a year as Nvidia unveils Kyber Galaxy, a space-ready AI rack built for Starmind satellites."
+    "summary": "A Salem man pleaded guilty Wednesday to an attempted firebombing of a local Tesla dealership last year. His Molotov cocktails destroyed at least one vehicle and damaged six others."
    },
    {
-    "id": "eded1fb3e1",
-    "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
-    "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
-    "source": "CNBC",
-    "site": "www.cnbc.com",
-    "date": "2026-12-01T15:14:00+00:00",
+    "id": "d0528c620a",
+    "title": "Tesla Cancels AI Chip for Vehicles, Leaving a Gap in Its Hardware Roadmap",
+    "link": "https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap",
+    "source": "The Information",
+    "site": "www.theinformation.com",
+    "date": "2026-12-02T16:27:00+00:00",
     "lang": "en",
-    "summary": "Ukrainian-American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S."
+    "summary": "Tesla has scrapped its planned next chip to power full self-driving capabilities, according to two people familiar with the matter, forcing the company to rethink its hardware strategy for its ..."
    },
    {
-    "id": "dfc432f137",
-    "title": "Amazing slow-motion view of SpaceX Starship's liftoff",
-    "link": "https://www.msn.com/en-us/news/other/amazing-slow-motion-view-of-spacex-starships-liftoff/vi-AA2iESQS",
+    "id": "5c17a9a3bd",
+    "title": "Elon Musk says adults who deliberately skip parenthood are ‘effectively demanding’ other people’s kids care for them in old age: ‘That’s messed up’",
+    "link": "https://www.msn.com/en-us/money/personalfinance/elon-musk-says-adults-who-deliberately-skip-parenthood-are-effectively-demanding-other-people-s-kids-care-for-them-in-old-age-that-s-messed-up/ar-AA2iKx97",
+    "source": "Benzinga",
+    "site": "www.msn.com",
+    "date": "2026-12-02T16:00:05+00:00",
+    "lang": "en",
+    "summary": "Some people plan for old age with a 401(k) and a paid-off house. Tesla Inc. (NASDAQ:TSLA) CEO Elon Musk says the real retirement plan runs through somebody else’s children. Musk has spent years ..."
+   },
+   {
+    "id": "43ee080062",
+    "title": "Trans woman faces 20 years in federal prison for firebombing Tesla dealership",
+    "link": "https://www.dailymail.com/news/article-16340623/Trans-woman-faces-20-years-federal-prison-firebombing-Tesla-dealership.html",
+    "source": "Daily Mail",
+    "site": "www.dailymail.com",
+    "date": "2026-12-02T16:00:00+00:00",
+    "lang": "en",
+    "summary": "Adam Matthew Lansky, 43, faces up to 20 years in federal prison after pleading guilty to firebombing a Tesla dealership in Salem, Oregon."
+   },
+   {
+    "id": "3476b2003b",
+    "title": "Watch SpaceX Starship lift off in amazing slow motion footage from flame trench",
+    "link": "https://www.msn.com/en-us/science/astronomy/watch-spacex-starship-lift-off-in-amazing-slow-motion-footage-from-flame-trench/vi-AA2iJSvb",
     "source": "Dailymotion",
     "site": "www.msn.com",
-    "date": "2026-12-01T15:02:24+00:00",
+    "date": "2026-12-02T15:02:42+00:00",
     "lang": "en",
-    "summary": "SpaceX Starship and its Super Heavy booster launching. Watch view of the liftoff in slow motion from a launch tower camera. Footage courtesy SpaceX | mash mix by Space.com's Steve Spaleta ..."
+    "summary": "SpaceX's flight 9 Starship launched from Starbase in Texas. See views from below and more in this slow motion footage. Also, see the launch in real-time. Credit: SpaceX | edited by Space.com ..."
    },
    {
-    "id": "c0cca765a2",
-    "title": "Elon Musk Accuses USAID of Funding COVID-19 Research In Wuhan, Says It 'Killed Millions of People' and Shut Down the World",
-    "link": "https://www.yahoo.com/news/politics/articles/elon-musk-accuses-usaid-funding-223005193.html",
-    "source": "Yahoo",
-    "site": "www.yahoo.com",
-    "date": "2026-12-01T14:30:00+00:00",
+    "id": "52d0e679b4",
+    "title": "Amazon's Starlink Rival Tips Third-Gen Satellites, Even As First-Gen System Lags",
+    "link": "https://www.pcmag.com/news/amazons-starlink-rival-tips-third-gen-satellites-even-as-first-gen-system",
+    "source": "PCMag",
+    "site": "www.pcmag.com",
+    "date": "2026-12-02T14:37:00+00:00",
     "lang": "en",
-    "summary": "Space Exploration Technologies Corp. CEO Elon Musk accused the U.S. Agency for International Development of funding coronavirus research in China, renewing scrutiny of U.S. government funding, the ..."
+    "summary": "Despite the delays, the announcement indicates that Amazon Leo is committed to scaling and upgrading the service in its uphill fight against Starlink."
    },
    {
-    "id": "4418d9549b",
-    "title": "Iranian use of Starlink is the tip of the iceberg in U.S. foreign policy blowback",
-    "link": "https://www.ocregister.com/2026/12/01/iranian-use-of-starlink-is-the-tip-of-the-iceberg-in-u-s-foreign-policy-blowback/",
-    "source": "Orange County Register",
-    "site": "www.ocregister.com",
-    "date": "2026-12-01T14:25:00+00:00",
+    "id": "3352364358",
+    "title": "Lucky Reader Wins Brand-New Starlink Kit in Remington Hi-Tek’s Christmas “Golden Ticket Hunt”",
+    "link": "https://www.postcourier.com.pg/lucky-reader-wins-brand-new-starlink-kit-in-remington-hi-teks-christmas-golden-ticket-hunt/",
+    "source": "Post Courier",
+    "site": "www.postcourier.com.pg",
+    "date": "2026-12-02T14:30:00+00:00",
     "lang": "en",
-    "summary": "The tragic blowback of American war dead is only the latest example of the much larger problem caused by U.S. interventionism."
+    "summary": "Remington Hi-Tek has officially awarded the grand prize of its festive \"Golden Ticket Hunt\" promotion to banking officer AnneMarie Aisa, who discovered the winning ticket inside Monday’s edition of ..."
    },
    {
-    "id": "b66de44800",
-    "title": "Elon Musk is giving kids SpaceX shares. How to get them",
-    "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/01/elon-musk-spacex-shares-trump-accounts/93031037007/",
-    "source": "USA TODAY",
-    "site": "www.usatoday.com",
-    "date": "2026-12-01T14:16:00+00:00",
+    "id": "000f4f8121",
+    "title": "What We Now Know About SpaceX's Space Data Centers, aka the Million-Satellite Starmind",
+    "link": "https://www.fool.com/investing/2026/12/02/what-we-now-know-about-spacex-s-space-data-centers/",
+    "source": "The Motley Fool",
+    "site": "www.fool.com",
+    "date": "2026-12-02T13:18:00+00:00",
     "lang": "en",
-    "summary": "Elon Musk is giving kids SpaceX shares through Trump Accounts. Here’s what parents need to know to claim an account and get the stock."
+    "summary": "The FCC just cleared up to 1 million of them. Here is what has been filed, built, and promised, and what has not."
    },
    {
-    "id": "5e55dc0c70",
-    "title": "Where SpaceX Starship critics were actually right",
-    "link": "https://www.msn.com/en-us/science/aeronautics/where-spacex-starship-critics-were-actually-right/vi-AA2iEvBt",
-    "source": "YouTube",
+    "id": "ed197b30f5",
+    "title": "SpaceX Starship's hot staging in amazing tracking cam view",
+    "link": "https://www.msn.com/en-us/news/other/spacex-starships-hot-staging-in-amazing-tracking-cam-view/vi-AA2iJiow",
+    "source": "Dailymotion",
     "site": "www.msn.com",
-    "date": "2026-12-01T14:00:00+00:00",
+    "date": "2026-12-02T13:02:26+00:00",
     "lang": "en",
-    "summary": "Felix Schlang checks 20 years of doubts about SpaceX and Elon Musk against what actually happened, from Boeing and Lockheed in 2006 to a 2013 Arianespace remark on reusable rockets and a senator's ..."
+    "summary": "SpaceX Starship 25 and Super Heavy booster 9 launched to orbit from the Starbase facility in South Texas. See tracking cam footage of the booster engine cutoff and stage separation. Credit: SpaceX | ..."
    },
    {
-    "id": "5f4209d6a0",
-    "title": "New Mexico sues Elon Musk, xAI over Grok images of children",
-    "link": "https://www.organmountainnews.com/new-mexico-musk-grok-child-exploitation-lawsuit-2026/",
-    "source": "organmountainnews",
-    "site": "www.organmountainnews.com",
-    "date": "2026-12-01T13:58:00+00:00",
+    "id": "37e2976afe",
+    "title": "SpaceX Is Building “Something Truly Extraordinary” in Louisiana. That’s Another Long-Dated Bill for SpaceX",
+    "link": "https://finance.yahoo.com/technology/articles/spacex-building-something-truly-extraordinary-204451655.html",
+    "source": "Yahoo Finance",
+    "site": "finance.yahoo.com",
+    "date": "2026-12-02T12:44:00+00:00",
     "lang": "en",
-    "summary": "New Mexico sues Elon Musk, xAI and SpaceX, alleging Grok generated sexualized images of children and violated state consumer protection laws."
+    "summary": "Key TakeawaysSpaceX has paid Louisiana’s Vermilion Parish $20 million ahead of Starbase Louisiana, a second Starship site reportedly set to launch in 2029. It’s another long-dated bill on top of an AI ..."
    },
    {
-    "id": "58bafbf6bf",
-    "title": "‘How to Become a Trillionaire’: Adam Schiff Mocks Elon Musk Over Pentagon Deals As Trump Weighs In On Iran Starlink Claims",
-    "link": "https://www.yahoo.com/news/politics/articles/become-trillionaire-adam-schiff-mocks-213007742.html",
-    "source": "Yahoo",
-    "site": "www.yahoo.com",
-    "date": "2026-12-01T13:30:00+00:00",
+    "id": "d31a3133ce",
+    "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models",
+    "link": "https://www.miamiherald.com/news/business/article318368840.html",
+    "source": "Miami Herald",
+    "site": "www.miamiherald.com",
+    "date": "2026-12-02T12:39:00+00:00",
     "lang": "en",
-    "summary": "Over the weekend, Sen. Adam Schiff (D-Calif.) targeted Elon Musk over Space Exploration Technologies Corp.’s growing role in U.S. military operations. President Donald Trump also weighed in on ..."
+    "summary": "OpenAI has reached a new agreement with SpaceX to keep its models available in Grok Build, formerly known as Cursor, and expand access to its Astra models to more developers and businesses, the AI ..."
    },
    {
-    "id": "24fb90e61a",
-    "title": "Texas homeowners who refused SpaceX buyout at triple market value still live in Musk’s rocket town",
-    "link": "https://nypost.com/2026/12/01/real-estate/texas-residents-who-refused-spacex-buyout-still-living-in-musks-rocket-town/",
-    "source": "New York Post",
-    "site": "nypost.com",
-    "date": "2026-12-01T13:07:00+00:00",
-    "lang": "en",
-    "summary": "Elon Musk says his rocket company passed on the chance to force out the last homeowners in Boca Chica Village, the tiny Texas beach enclave SpaceX bought up to make room for its Starship launch base. ..."
+    "id": "0d8d0d2268",
+    "title": "甘肃张掖甘州区通报风电项目影响兔狲调查结果",
+    "link": "https://www.chinanews.com/sh/2026/12-03/10741761.shtml",
+    "source": "中国新闻网",
+    "site": "www.chinanews.com",
+    "date": "2026-12-02T18:27:00+00:00",
+    "lang": "zh",
+    "summary": "中新网 12月3日电 据张掖甘州融媒微信公众号消息，针对网上关于甘肃黑河润电平山湖风电项目影响兔狲栖息的相关情况，甘州区政府高度重视，对网民关注事项开展监测、调查和分析研判，并持续落实野生动物保护措施。现将有关情况通报如下。"
    },
    {
-    "id": "3c9b735840",
-    "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
-    "link": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
-    "source": "Space.com",
-    "site": "www.space.com",
-    "date": "2026-12-01T13:01:00+00:00",
-    "lang": "en",
-    "summary": "\"By codesigning Kyber Galaxy with NVIDIA, we're bringing together the world's most advanced spacecraft engineering and accelerated computing to lay the foundation for space-based compute at massive ..."
+    "id": "dd07e0e82a",
+    "title": "绿电有了“蓄水池” 储能科创再启新程",
+    "link": "https://www.msn.cn/zh-cn/news/other/%E7%BB%BF%E7%94%B5%E6%9C%89%E4%BA%86-%E8%93%84%E6%B0%B4%E6%B1%A0-%E5%82%A8%E8%83%BD%E7%A7%91%E5%88%9B%E5%86%8D%E5%90%AF%E6%96%B0%E7%A8%8B/ar-AA2iK4RB",
+    "source": "人民网",
+    "site": "www.msn.cn",
+    "date": "2026-12-02T15:22:36+00:00",
+    "lang": "zh",
+    "summary": "近日，由该电站运营主体内蒙古中电储能技术有限公司（以下简称中电储能）牵头的“高比例新能源接入下源网荷储协同调控关键技术研发”项目获批自治区重点研发和成果转化计划立项，将以技术突破为呼和浩特新能源产业集群再添硬核支撑。"
    },
    {
-    "id": "b7dd4e2340",
-    "title": "Jin Air carries free Starlink Wi-Fi into budget travel",
-    "link": "https://www.koreaherald.com/article/10956396",
-    "source": "The Korea Herald",
-    "site": "www.koreaherald.com",
-    "date": "2026-12-01T12:48:00+00:00",
-    "lang": "en",
-    "summary": "Jin Air is launching free Starlink Wi-Fi on its flights, becoming the first Korean low-cost carrier to adopt SpaceX's satellite system, the airline said Wednesd ..."
+    "id": "6824728e1d",
+    "title": "甘肃风电项目遭质疑干扰兔狲栖息，官方通报：兔狲可正常活动觅食",
+    "link": "https://www.msn.cn/zh-cn/news/other/%E7%94%98%E8%82%83%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E9%81%AD%E8%B4%A8%E7%96%91%E5%B9%B2%E6%89%B0%E5%85%94%E7%8B%B2%E6%A0%96%E6%81%AF-%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5-%E5%85%94%E7%8B%B2%E5%8F%AF%E6%AD%A3%E5%B8%B8%E6%B4%BB%E5%8A%A8%E8%A7%85%E9%A3%9F/ar-AA2iJ9au",
+    "source": "一点资讯",
+    "site": "www.msn.cn",
+    "date": "2026-12-02T14:40:00+00:00",
+    "lang": "zh",
+    "summary": "针对网传甘肃黑河润电平山湖风电项目影响兔狲栖息地一事，张掖市甘州区人民政府发布情况通报。当地邀请北京林业大学、中国林业科学研究院专家组建团队，通过实地踏查、布设样地、架设红外相机、采集粪便、追踪动物踪迹等方式，开展了一个多月的专项监测。"
    },
    {
-    "id": "9694ee8ec6",
-    "title": "鄂西北地区首座混合抽水蓄能电站投运",
-    "link": "https://www.china5e.com/news/news-1212770-1.html",
+    "id": "9b83772457",
+    "title": "官方通报“风电项目影响兔狲栖息”调查结果：兔狲未受风机影响 ...",
+    "link": "https://www.sohu.com/a/1109521103_115479",
+    "source": "搜狐",
+    "site": "www.sohu.com",
+    "date": "2026-12-02T14:33:00+00:00",
+    "lang": "zh",
+    "summary": "12月2日，甘肃张掖甘州区人民政府发布情况通报： 针对网上关于甘肃黑河润电平山湖风电项目影响兔狲栖息的相关情况，我区高度重视，对网民关注事项开展监测、调查和分析研判，并持续落实野生动物保护措施。现将有关情况通报如下。 我们邀请北京林业大学和中国林业科学研究院野生动物保护专家组成专家团队，采取实地踏查、布设样地、架设红外相机、采集动物粪便、踪迹研判等方式，在项目建设区及周边区域开展了为期一个多月的专 ..."
+   },
+   {
+    "id": "33aebcd2de",
+    "title": "甘肃甘州通报风电项目影响兔狲调查结果",
+    "link": "https://news.sina.cn/2026-12-02/detail-inkauhkx2484210.d.html?vt=4",
+    "source": "新浪新闻",
+    "site": "news.sina.cn",
+    "date": "2026-12-02T14:03:00+00:00",
+    "lang": "zh",
+    "summary": "据新华社消息，甘州区人民政府发布情况通报：针对网上关于甘肃黑河润电平山湖风电项目影响兔狲栖息的相关情况，我区高度重视，对网民关注事项开展监测、调查和分析研判，并持续落实野生动物保护措施。现将有关情况通报如下。 我们邀请北京林业大学和中国林业科学研究院野生动物保 ..."
+   },
+   {
+    "id": "d9ef403fb8",
+    "title": "高速上的“阳光发电站”!全省首个高速互通光伏项目并网投营",
+    "link": "https://www.china5e.com/news/news-1212835-1.html",
     "source": "中国能源网",
     "site": "www.china5e.com",
-    "date": "2026-12-01T18:45:00+00:00",
+    "date": "2026-12-02T11:40:00+00:00",
     "lang": "zh",
-    "summary": "近日，中国电建设计承建的湖北潘口抽水蓄能电站首台机组完成试运行，正式投产发电，为我国利用既有水库发展抽水蓄能提供可借鉴实践样本。 潘口抽水蓄能电站位于湖北省十堰市，总装机容量29.8万千瓦，是南水北调中线水源地首个抽蓄工程、国家抽水蓄能 ..."
+    "summary": "11月30日，永春东互通光伏储能一体化项目顺利完成全流程调试，正式并网投营。作为全省首个落地投用的高速互通光伏项目，本次提前并网，是落实全省交通运输“攻坚120天”专项行动、省国资委“五大行动”，推进交能融合发展的生动实践，标志着福建高速集团泉州公司在盘活存量互通土地资源、发展绿色路衍经济方面取得重大突破，也为集团践行“双碳”目标、推动交通领域清洁能源转型打造了实体样板。"
    },
    {
-    "id": "3d8b579c32",
-    "title": "上海电力哈萨克斯坦阿克托别20万千瓦风电项目全容量并网",
-    "link": "https://news.qq.com/rain/a/20261201A0FUU600",
-    "source": "腾讯网",
-    "site": "news.qq.com",
-    "date": "2026-12-01T14:50:00+00:00",
+    "id": "146eab589b",
+    "title": "规范光伏并网！龙海多方合力出实招",
+    "link": "https://feng.ifeng.com/c/8yX7UqwRO1W",
+    "source": "feng.ifeng.com",
+    "site": "feng.ifeng.com",
+    "date": "2026-12-02T11:20:00+00:00",
     "lang": "zh",
-    "summary": "人民财讯12月1日电，据上海电力公众号消息，当地时间11月30日，哈萨克斯坦阿克托别20万千瓦风电项目全容量并网运行，该项目是上海电力在中亚地区首个并网的新能源项目。"
+    "summary": "12月1日，国网龙海区供电公司召开分布式光伏并网电压管理专题推进会，区工信局、区发改局、供电公司相关领导及辖区光伏运维商、投资方代表等参会，共商光伏并网治理良策。 随着分布式光伏装机规模持续扩张，电压越限问题日益凸显，不仅影响电能质量，更增加了配电网运行风险。会上，各方深入研讨了当前并网运行现状，并对《关于加强漳州市分布式光伏并网电压管理的通知》进行宣贯，明确了管理标准、各方主体责任及整改要求。"
    },
    {
-    "id": "58a33dc452",
-    "title": "蒙能6.12GW绿电园区开工：光伏2.34GW、风电3.78GW",
-    "link": "https://www.sohu.com/a/1109003723_703050",
-    "source": "搜狐",
-    "site": "www.sohu.com",
-    "date": "2026-12-01T13:18:00+00:00",
-    "lang": "zh",
-    "summary": "11月30日，察哈尔绿电园区电力基础设施首批工程——察右前旗配套送出线路工程正式开工。作为察哈尔高新技术开发区“绿电直供+增量配电网”的关键输电通道，该项目开工标志着园区在算电协同、源网荷储一体化建设上迈出坚实一步。 内蒙古能源集团党委委员、副总经理林勇致辞并宣布项目正式开工。内蒙古能源集团副总经理齐放参加开工仪式。 按照“以源定荷”原则，项目近期配套612万千瓦新能源（其中风电378万千瓦、光伏 ..."
-   },
-   {
-    "id": "46fb84b2e7",
-    "title": "上海电力哈萨克斯坦阿克托别200MW风电项目全容量并网",
-    "link": "https://news.bjx.com.cn/html/20261202/1522465.shtml",
+    "id": "a437cb4a9f",
+    "title": "官方通报丨兔狲活动、觅食未受到风机影响",
+    "link": "https://news.bjx.com.cn/html/20261203/1522632.shtml",
     "source": "北极星电力网新闻",
     "site": "news.bjx.com.cn",
-    "date": "2026-12-01T10:54:00+00:00",
+    "date": "2026-12-02T11:12:00+00:00",
     "lang": "zh",
-    "summary": "当地时间11月30日，哈萨克斯坦阿克托别20万千瓦风电项目全容量并网运行，在严守安全底线、严控工程质量的双重保障下，项目较原定节点提前一个月完成全部建设任务，实现“当年开工、当年并网”。该项目是上海电力在中亚地区首个并网的新能源项目，为中亚区域发展迈出坚实一步。 项目位于哈萨克斯坦阿克托别市，总装机容量达20万千瓦，安装26台7.7兆瓦风力发电机组，同步建设一座220千伏升压站及配套送出线路。项目 ..."
+    "summary": "北极星风力发电网从“张掖甘州融媒”获悉，针对网上关于甘肃黑河润电平山湖风电项目影响兔狲栖息的相关情况，我区高度重视，对网民关注事项开展监测、调查和分析研判，并持续落实野生动物保护措施。现将有关情况通报如下。 我们邀请北京林业大学和中国林业科学研究院野生动物保护专家组成专家团队，采取实地踏查、布设样地、架设红外相机、采集动物粪便、踪迹研判等方式，在项目建设区及周边区域开展了为期一个多月的专项监测。经 ..."
    },
    {
-    "id": "e8fa6942e3",
-    "title": "宜宾储能产业园开足马力，企业两班倒冲刺四季度订单",
-    "link": "https://www.sohu.com/a/1108953482_122941594",
-    "source": "搜狐",
-    "site": "www.sohu.com",
-    "date": "2026-12-01T10:07:00+00:00",
+    "id": "59404a59e4",
+    "title": "从“装得上”到“用得好” “十五五”风光绿电价值逻辑重构",
+    "link": "https://cj.sina.com.cn/articles/view/2868676035/aafc85c30200209pd",
+    "source": "cj",
+    "site": "cj.sina.com.cn",
+    "date": "2026-12-02T11:05:00+00:00",
     "lang": "zh",
-    "summary": "四川宜宾储能产业园多个生产车间保持满负荷生产状态。 园区内储能箱体、配套零部件生产线全线运转，不少企业开启两班倒模式赶制订单。 其中一家配套企业从今年 7 月投产至今，已经产出五十多万件配套产品，订单排期饱满。 储能舱产品主要供给川渝地区储能电站，交付周期紧，生产环节不敢松懈。 当地围绕储能产业链持续引进配套厂商，电池结构件、铜铝排等配套逐步本地化。 园区负责人表示，产业链聚集之后，物流成本下降， ..."
+    "summary": "财联社12月2日讯（记者 张良德）进入“十五五”，我国风电、光伏已经跨过装机规模扩张阶段，行业主要矛盾从过去“装得上”的硬件建设问题，转向“用得好”的系统运营问题，风光绿电的主要价值逻辑发生重构。 博众智合能源转型中国区总裁顾骏近日在第22届电气工业发展论坛开幕致辞中表示，“装机规模的跨越只是新能源发展的上半场。新能源已经从补充电源成长为主体电源。”过去十年行业核心目标是快速落地风电、光伏项目、做 ..."
    },
    {
-    "id": "0818763314",
-    "title": "185万千瓦！山西16个风电项目拟保障性并网",
-    "link": "https://news.qq.com/rain/a/20261201A0CCO700",
-    "source": "腾讯网",
-    "site": "news.qq.com",
-    "date": "2026-12-01T09:32:00+00:00",
+    "id": "32131775ff",
+    "title": "全球储能电池组价格上涨23%",
+    "link": "https://www.china5e.com/news/news-1212822-1.html",
+    "source": "中国能源网",
+    "site": "www.china5e.com",
+    "date": "2026-12-02T11:01:00+00:00",
     "lang": "zh",
-    "summary": "日前，山西省能源局发布关于山西省2026年第二批竞争性配置风电、光伏发电项目清单的公示。公示称，根据《山西省2026年风电、光伏发电开发建设竞争性配置工作方案》，经各市初审、省能源局复核，现将拟纳入2026年第二批竞争性配置风电、光伏发电项目清单予以公示。本次清单共包含16个风电项目，总规模185万千瓦。公示时间为 ..."
+    "summary": "彭博新能源财经 (BNEF)12月1日发布的《2026年电池价格调研》显示，按不变价美元计算，今年全球电池组容量加权均价同比上涨5%，至117美元/kWh (千瓦时)，为该机构自2010年开始追踪电池价格以来第二次出现年度上涨。"
    },
    {
-    "id": "4a6e903192",
-    "title": "土耳其首座 YEKA 漂浮式光伏项目 将于2027年分阶段投运",
-    "link": "https://www.sohu.com/a/1108819584_122619034",
-    "source": "搜狐",
-    "site": "www.sohu.com",
-    "date": "2026-12-01T06:39:00+00:00",
-    "lang": "zh",
-    "summary": "11月24日，土耳其首座依据（YEKA）可再生能源资源区计划建设的漂浮式太阳能电站，目前正在该国西部马尼萨省萨利赫利区施工，计划于2027年初开始投入发电。 电站选址于德米尔科普鲁大坝库区水面，占地面积约500德卡（约合123.55英亩），总投资预计约4100万欧元。项目共装设91368块550瓦光伏组件，光伏组件峰值总装机容量为50.25兆瓦，可向电网输送35兆瓦电力。按设计指标，电站全部投产后 ..."
-   },
-   {
-    "id": "e20478833f",
-    "title": "淮安自来水有限公司城南水厂分布式光伏项目成功并网试运行",
-    "link": "https://news.qq.com/rain/a/20261201A069GC00",
-    "source": "腾讯网",
-    "site": "news.qq.com",
-    "date": "2026-12-01T02:19:00+00:00",
-    "lang": "zh",
-    "summary": "近日，淮安自来水有限公司城南水厂清水池上方分布式光伏发电项目圆满完成建设，顺利并网，正式进入试运行阶段。项目设计容量850千瓦，采用自发自用、余电上网模式，自发绿电优先供给厂区生产运营，以“光伏+供水”创新模式盘活存量空间、开发清洁能源，为淮安供水事业绿色低碳发展点亮新坐标。项目坚持集约高效、安全优先的 ..."
-   },
-   {
-    "id": "38359f7159",
-    "title": "谷歌斥610亿投资 安华：证明外资看好大马未来",
-    "link": "https://www.orientaldaily.com.my/news/nation/2026/12/01/867190",
-    "source": "东方网",
-    "site": "www.orientaldaily.com.my",
-    "date": "2026-12-01T01:54:00+00:00",
-    "lang": "zh",
-    "summary": "（吉隆坡1日讯）首相兼财长拿督斯里安华指出，全球科技巨擘谷歌决定在马来西亚投资150亿美元，彰显外资对我国和平稳定与国家能源公司永续供电能力的高度信心。安华今日在国能总部出席“与安华有约”活动致词时说，谷歌高层在敲定这项战略投资之前，曾与他会面，并亲自向他表达上述信心。“谷歌决定在马来西亚投资150亿美元，源于其领导层对我国和平稳定的信心，以及对国能供电能力的信心。”“答案自然是正面的，证明就是他 ..."
-   },
-   {
-    "id": "adca21608b",
-    "title": "这家马来西亚公司把屋顶光伏做成大生意",
-    "link": "https://news.qq.com/rain/a/20261201A05RI700",
-    "source": "腾讯网",
-    "site": "news.qq.com",
-    "date": "2026-12-01T01:48:00+00:00",
-    "lang": "zh",
-    "summary": "2012年，张俊雄与三位同窗好友合伙创业，主营屋顶光伏安装。当时马来西亚的银行普遍认为这一行风险过高，不愿提供融资支持。为了启动项目，四位合伙人拿出个人积蓄，借遍亲友，凑齐20万林吉特（当时约合6.5万美元）。创业头两年，张俊雄一边保留科技行业的全职工作，一边利用业余时间推动公司走上正轨。“我最开始挨家挨户 ..."
-   },
-   {
-    "id": "8b0df602aa",
-    "title": "敦煌国昇星眸储能电站建成并网运行",
-    "link": "https://app.xinhuanet.com/news/article.html?articleId=20261201524bbe2590e141bc94be2ad7f78a2097",
-    "source": "新华网客户端",
-    "site": "app.xinhuanet.com",
-    "date": "2026-12-01T01:02:00+00:00",
-    "lang": "zh",
-    "summary": "近日，敦煌市首个电网侧独立储能电站——敦煌国昇200MW/800MWh星眸储能电站建成并网运行。"
-   },
-   {
-    "id": "f00c5ee2d3",
-    "title": "配建储能528MWh！广东1.3GWh存量光伏竞配项目公布！",
-    "link": "https://news.bjx.com.cn/html/20261201/1522254.shtml",
+    "id": "3ae782c6c7",
+    "title": "部分采用半固态电池，中国能建投资公司突泉储能电站并网一次成功",
+    "link": "https://news.bjx.com.cn/html/20261203/1522619.shtml",
     "source": "北极星电力网新闻",
     "site": "news.bjx.com.cn",
-    "date": "2026-12-01T00:43:00+00:00",
+    "date": "2026-12-02T10:50:00+00:00",
     "lang": "zh",
-    "summary": "北极星储能网讯：11月27日，广东省发改委等部门发布《首批存量地面集中式光伏电站竞争性配置入选项目清单》，共包含13个项目，项目备案规模为1358.43MW。其中12个项目配置储能，平均承诺配置储能容量占光伏发电量1小时额定上网电量的比例区间为20%~42%，预估储能需求容量达到527.7532MWh。 清单中项目业主包含中国华电、广东能源集团、中国大唐、中国能建、国家能源集团、中晖新能源等。 特 ..."
+    "summary": "11月30日，中国能建西北院总承包的中国能建投资公司新疆集控中心建设项目正式投入试运行，标志着中国能建首个建成投运的省域新能源集控中心进入全功能试运行阶段。项目位于新疆乌鲁木齐市乌鲁木齐县水西 ..."
    },
    {
-    "id": "00f641c7a2",
-    "title": "通合新能源承建安徽乐岁二期2兆瓦分布式光伏并网",
-    "link": "https://www.msn.cn/zh-cn/news/other/%E9%80%9A%E5%90%88%E6%96%B0%E8%83%BD%E6%BA%90%E6%89%BF%E5%BB%BA%E5%AE%89%E5%BE%BD%E4%B9%90%E5%B2%81%E4%BA%8C%E6%9C%9F2%E5%85%86%E7%93%A6%E5%88%86%E5%B8%83%E5%BC%8F%E5%85%89%E4%BC%8F%E5%B9%B6%E7%BD%91/ar-AA2iBpC9",
-    "source": "睿思网官方",
+    "id": "fb840f3c1b",
+    "title": "华能乐亭350MW陆上风电项目首台风机吊装仪式圆满成功",
+    "link": "https://news.bjx.com.cn/html/20261203/1522608.shtml",
+    "source": "北极星电力网新闻",
+    "site": "news.bjx.com.cn",
+    "date": "2026-12-02T10:37:00+00:00",
+    "lang": "zh",
+    "summary": "11月28日，宁夏牛首山峡口抽水蓄能电站项目启动仪式顺利举行。集团公司党委副书记、总经理李日龙出席并宣布项目正式启动，副总经理杨进川代表集团公司讲话，抽水蓄能公司、中铁十四局集团西北区域总部、 ..."
+   },
+   {
+    "id": "584ba86291",
+    "title": "甘肃张掖甘州区通报风电项目影响兔狲调查结果，猫盟连夜回应",
+    "link": "https://www.thepaper.cn/newsDetail_forward_34613244",
+    "source": "澎湃新闻",
+    "site": "www.thepaper.cn",
+    "date": "2026-12-02T10:22:00+00:00",
+    "lang": "zh",
+    "summary": "12月2日晚，甘肃省张掖市甘州区人民政府就网上关于甘肃黑河润电平山湖风电项目影响兔狲栖息的相关情况发布通报。12月3日凌晨，公益组织猫盟通过微信公众号发文回应称，兔狲及其猎物被看到、被认可，当地林草部门已积极开展缓解人为活动影响和促进栖息地修复的工作，这让长期从事荒漠兔狲保护的团队感到“一直以来的努力没有白费”。"
+   },
+   {
+    "id": "94101826da",
+    "title": "张掖风电项目区域确有兔狲大沙鼠出没!当地已搭建人工洞穴",
+    "link": "https://www.msn.cn/zh-cn/news/other/%E5%BC%A0%E6%8E%96%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E5%8C%BA%E5%9F%9F%E7%A1%AE%E6%9C%89%E5%85%94%E7%8B%B2%E5%A4%A7%E6%B2%99%E9%BC%A0%E5%87%BA%E6%B2%A1-%E5%BD%93%E5%9C%B0%E5%B7%B2%E6%90%AD%E5%BB%BA%E4%BA%BA%E5%B7%A5%E6%B4%9E%E7%A9%B4/ar-AA2iIaUc",
+    "source": "南方都市报",
     "site": "www.msn.cn",
-    "date": "2026-12-01T00:00:21+00:00",
+    "date": "2026-12-02T07:19:24+00:00",
     "lang": "zh",
-    "summary": "项目装机容量2061.175千瓦（约2.06兆瓦），由安徽乐岁新材料自投建设，通合新能源集团旗下高进智维承建，建设周期51天。"
+    "summary": "近日，甘肃张掖彩龙岭一风电项目被指进入国家二级保护动物兔狲的重要栖息地，引发关注。12月2日，南都N视频记者从张掖市甘州区人民政府获悉，经初步调查，在风机建成区和未建区域均发现有兔狲和大沙鼠等野生动物分布。 生态保护组织志愿者发布的兔狲活动画面。 南都此前报道，10月26日，生态保护组织相关负责人宋先生告诉南都记者，他们从2022年开始在甘肃省张掖市甘州区相关地块进行兔狲种群的调查和保护工作。 宋 ..."
    },
    {
-    "id": "7e36caa6ec",
-    "title": "逐绿攻坚保交付 国网宜宾供电公司多点发力激活区域清洁能源动能",
-    "link": "https://sc.people.com.cn/n2/2026/1201/c345167-41766396.html",
-    "source": "人民网四川频道",
-    "site": "sc.people.com.cn",
-    "date": "2026-11-30T16:00:00+00:00",
+    "id": "759fb08a7e",
+    "title": "西藏首个并网型源网荷储一体化项目并网！光伏规模100MW",
+    "link": "https://www.sohu.com/a/1109432647_703050",
+    "source": "搜狐",
+    "site": "www.sohu.com",
+    "date": "2026-12-02T06:56:00+00:00",
     "lang": "zh",
-    "summary": "截至目前，三江供电中心今年已累计完成分布式光伏并网1.35万千瓦、用户侧储能35兆瓦/70兆瓦时。未来，该中心将继续秉持“主动靠前、全流程护航”服务理念，深化“线上+线下”协同联办机制，压缩接入时限，支持更多企事业单位盘活屋顶资源；同时积极配合政府主管部门，探索“光伏+储能”“绿电交易”等综合能源服务新业态。"
+    "summary": "据新华社报道，11月30日，西藏自治区日喀则市昂仁县朱诺铜矿配套100兆瓦光伏+100兆瓦/500兆瓦时储能项目正式并网发电。作为西藏首个并网型源网荷储一体化项目，此举将为绿电直连在西藏多元场景落地探索提供可复制样本。 西藏昂仁县朱诺铜矿配套100兆瓦光伏+100兆瓦/500兆瓦时储能项目全景。（西藏开发投资集团有限公司供图） 项目年均放电量1.53亿千瓦时，相当于每年节约标准煤约4.63万吨，减 ..."
    },
    {
-    "id": "a168245194",
-    "title": "国机重装研制的安赛乐米塔尔津西1880毫米热连轧生产线成功投产",
-    "link": "http://www.jjckb.cn/20261201/5133b0b0aa7f436eafc8698392c7f21b/c.html",
-    "source": "经济参考网",
-    "site": "www.jjckb.cn",
-    "date": "2026-11-30T16:00:00+00:00",
-    "lang": "zh",
-    "summary": "近日，由国机重装（601399）机电液总成套负责的高端硅钢热轧产线项目——安赛乐米塔尔津西1880毫米热连轧生产线正式投产。该项目由国机重装所属成都重机和二重装备共同负责。 据悉，项目投产后，可批量提供宽幅高牌号无取向硅钢等高附加值产品，助力我国低碳技术及新能源汽车产业发展，提升新能源产业链供应链韧性与安全水平。（张伟亮） ..."
+    "id": "ecc0433513",
+    "title": "Synergy delivers 30 MW SWIS boost via 7,000-household virtual power plant",
+    "link": "https://www.pv-magazine-australia.com/2026/12/03/synergy-delivers-30-mw-swis-boost-via-7000-household-virtual-power-plant/",
+    "source": "pv magazine Australia",
+    "site": "www.pv-magazine-australia.com",
+    "date": "2026-12-02T16:00:00+00:00",
+    "lang": "en",
+    "summary": "Western Australia gentailer Synergy has coordinated more than 7,000 household batteries through its virtual power plant in a first for the South West Interconnected System, delivering up to 30 MW of ..."
    },
    {
-    "id": "c4ac72ae36",
-    "title": "Middle East shifts focus from solar expansion to battery storage as energy demand rises",
-    "link": "https://www.msn.com/en-ae/money/news/middle-east-shifts-focus-from-solar-expansion-to-battery-storage-as-energy-demand-rises/ar-AA2iFFKr",
-    "source": "Khaleej Times",
+    "id": "df1a9593e0",
+    "title": "How Arizona’s underground heat could help power AI data centers",
+    "link": "https://www.kold.com/2026/12/03/how-arizonas-underground-heat-could-help-power-ai-data-centers/",
+    "source": "KOLD News 13",
+    "site": "www.kold.com",
+    "date": "2026-12-02T16:00:00+00:00",
+    "lang": "en",
+    "summary": "Arizona’s top geologist says some of the power for projects like that could eventually come from heat 2 to 3 miles underground."
+   },
+   {
+    "id": "d32b55f514",
+    "title": "Project Airbag: A case study in PH’s energy challenges",
+    "link": "https://www.manilatimes.net/2026/12/03/opinion/columns/project-airbag-a-case-study-in-phs-energy-challenges/2482205",
+    "source": "The Manila Times",
+    "site": "www.manilatimes.net",
+    "date": "2026-12-02T16:00:00+00:00",
+    "lang": "en",
+    "summary": "Here is a significant investment — not P700 billion, or 10,000 MW, but still substantial — toward strengthening Philippine energy security, in two different ways. First, it is a strong stopgap measure ..."
+   },
+   {
+    "id": "ac2ab81b2c",
+    "title": "Global PV demand set to fall 26% in 2026 as storage growth and AI data centres reshape renewables",
+    "link": "https://www.greenbuildingafrica.co.za/global-pv-demand-set-to-fall-26-in-2026-as-storage-growth-and-ai-data-centres-reshape-renewables/",
+    "source": "greenbuildingafrica",
+    "site": "www.greenbuildingafrica.co.za",
+    "date": "2026-12-02T16:00:00+00:00",
+    "lang": "en",
+    "summary": "Global PV demand is forecast to drop 26% to 509 GW in 2026, the sharpest contraction in five years, while storage additions rise about 15% to 361 GWh. AI ..."
+   },
+   {
+    "id": "0f68a857c3",
+    "title": "Scientists capture how nickel catalysts evolve in real time during hydrogen production",
+    "link": "https://interestingengineering.com/innovation/nickel-catalyst-activation-during-water-splitting",
+    "source": "Interesting Engineering",
+    "site": "interestingengineering.com",
+    "date": "2026-12-02T15:35:00+00:00",
+    "lang": "en",
+    "summary": "Nickel has long been considered one of the most promising low-cost alternatives to precious-metal catalysts in alkaline electrolyzers."
+   },
+   {
+    "id": "76ca704164",
+    "title": "‘You are the dinosaur’: Fortescue boss Andrew Forrest in heated clash over fossil fuels, green energy and diesel rebate",
+    "link": "https://www.news24.com.au/business/energy/you-are-the-dinosaur-fortescue-boss-andrew-forrest-in-heated-clash-over-fossil-fuels-green-energy-and-diesel-rebate/news-story/7ded96ff34eee102c67558f6d454c25f",
+    "source": "news24.com.au",
+    "site": "www.news24.com.au",
+    "date": "2026-12-02T14:25:00+00:00",
+    "lang": "en",
+    "summary": "Fortescue boss Andrew Forrest has been caught out in a fiery clash on News24, criticising \"dinosaurs\" who continue to back fossil fuels despite having to wind back major green energy projects himself."
+   },
+   {
+    "id": "7377024f54",
+    "title": "Levanta, Citicore tap 56 MW CamSur wind farm partners",
+    "link": "https://malaya.com.ph/business/corporate/levanta-citicore-tap-56-mw-camsur-wind-farm-partners/",
+    "source": "Malaya Business Insight",
+    "site": "malaya.com.ph",
+    "date": "2026-12-02T13:22:00+00:00",
+    "lang": "en",
+    "summary": "Citicore Wind Aklan Inc., the joint venture between Levanta Renewables and Citicore Renewable Energy Corp.’s (CREC) subsidiary Citicore Wind Energy Corp. (CWEC), is advancing the development of the 56 ..."
+   },
+   {
+    "id": "f6015916b3",
+    "title": "Grid connections approved for energy projects",
+    "link": "https://www.msn.com/en-ph/news/money/grid-connections-approved-for-energy-projects/ar-AA2iJRMm",
+    "source": "The Manila Times",
     "site": "www.msn.com",
-    "date": "2026-12-01T18:00:00+00:00",
+    "date": "2026-12-02T13:16:44+00:00",
     "lang": "en",
-    "summary": "Renewable energy projects in the Middle East are increasingly shifting their focus from installing more solar capacity to ensuring stable and reliable electricity supplies, as battery storage becomes ..."
+    "summary": "GRID connections for two solar power plants and a battery storage project, including two whose transmission facilities were completed in advance, have been approved by the Energy Regulatory Commission ..."
    },
    {
-    "id": "ee4862196e",
-    "title": "Wind farm operators charged over alleged safety breaches after turbine fire",
-    "link": "https://www.msn.com/en-au/money/markets/wind-farm-operators-charged-over-alleged-safety-breaches-after-turbine-fire/ar-AA2iFFyL",
-    "source": "ABC (Australian Broadcasting Corporation)",
-    "site": "www.msn.com",
-    "date": "2026-12-01T17:43:09+00:00",
+    "id": "21cc4d49f2",
+    "title": "Centre Targets 10 Percent Green Hydrogen Use in Oil Refineries",
+    "link": "https://www.energetica-india.net/news/centre-targets-10-percent-green-hydrogen-use-in-oil-refineries",
+    "source": "Energetica India",
+    "site": "www.energetica-india.net",
+    "date": "2026-12-02T13:10:00+00:00",
     "lang": "en",
-    "summary": "Authorities will allege serious defects went unaddressed, despite being repeatedly raised."
+    "summary": "The Indian government is expected to encourage oil refineries to meet at least 10 per cent of their hydrogen requirements through green hydrogen, aiming to accelerate domestic dem ..."
    },
    {
-    "id": "61140b5299",
-    "title": "Govt May Mandate 10% Green Hydrogen Use by Oil PSUs",
-    "link": "https://www.sarkaritel.com/govt-10-percent-green-hydrogen-mandate-oil-psus/",
-    "source": "Sarkaritel.com",
-    "site": "www.sarkaritel.com",
-    "date": "2026-12-01T17:06:00+00:00",
+    "id": "729257bf49",
+    "title": "Ghana Plans State-Owned Gas, Solar Plants to Halve Power Costs",
+    "link": "https://www.ecofinagency.com/news-industry/0212-61418-ghana-plans-state-owned-gas-solar-plants-to-halve-power-costs",
+    "source": "ecofinagency",
+    "site": "www.ecofinagency.com",
+    "date": "2026-12-02T11:58:00+00:00",
     "lang": "en",
-    "summary": "Government may require Indian Oil, BPCL and HPCL to use 10% green hydrogen, advancing cleaner refining and reducing fossil fuel dependence."
+    "summary": "Ghana plans to build two state-owned power plants totaling 2,050 megawatts. The government wants to halve the cost of generating electricity to make power more affordable for households and businesses ..."
    },
    {
-    "id": "6103d90a55",
-    "title": "Appeal against Robbins Island wind farm approval dismissed in Federal Court",
-    "link": "https://www.msn.com/en-au/news/other/appeal-against-robbins-island-wind-farm-approval-dismissed-in-federal-court/ar-AA2iFdAA",
-    "source": "ABC (Australian Broadcasting Corporation)",
-    "site": "www.msn.com",
-    "date": "2026-12-01T16:55:51+00:00",
-    "lang": "en",
-    "summary": "The Federal Court dismisses an appeal from conservationists, allowing a 100-turbine wind farm on Robbins Island, in Tasmania's north-west, to get underway."
-   },
-   {
-    "id": "bb763bdfa9",
-    "title": "Spain’s Energy Outlook For 2027: A New Political And Strategic Equation – Analysis",
-    "link": "https://www.eurasiareview.com/02122026-spains-energy-outlook-for-2027-a-new-political-and-strategic-equation-analysis/",
-    "source": "Eurasia Review",
-    "site": "www.eurasiareview.com",
-    "date": "2026-12-01T16:00:00+00:00",
-    "lang": "en",
-    "summary": "Spain enters 2027 at an important turning point in its energy transition. Strong growth in wind and solar generation has transformed its electricity system, ..."
-   },
-   {
-    "id": "089b1f0d14",
-    "title": "Cypark Wins RM250 Million Solar Contract in Malaysia",
-    "link": "https://www.briefasia.com/en/article/cypark-wins-rm250-million-solar-contract-malaysia",
-    "source": "briefasia.com",
-    "site": "www.briefasia.com",
-    "date": "2026-12-01T16:00:00+00:00",
-    "lang": "en",
-    "summary": "The 99.99-megawatt plant in Negri Sembilan pushes the renewable energy developer's order book to RM2.65 billion and positions it to capture steady revenue through 2028."
-   },
-   {
-    "id": "79d4f72e36",
-    "title": "Hà Nội to host international energy expo with 200 exhibitors in 2027",
-    "link": "https://vietnamnews.vn/economy/1805514/ha-noi-to-host-international-energy-expo-with-200-exhibitors-in-2027.html",
-    "source": "Vietnam News",
-    "site": "vietnamnews.vn",
-    "date": "2026-12-01T16:00:00+00:00",
-    "lang": "en",
-    "summary": "HÀ NỘI — Future Energy Expo & Conference 2027 (FEEX 2027) will take place in Hà Nội from May 13 to 15, 2027, aiming to bring together 200 exhibitors and 10,000 trade visitors at the Vietnam Exposium ..."
-   },
-   {
-    "id": "60723517f1",
-    "title": "ACEN Australia wind farm approval upheld in Tasmania after Federal Court dismisses appeal",
-    "link": "https://tradersunion.com/news/companies/show/4498657-acen-australia-wind-farm-tasmania/",
-    "source": "tradersunion",
-    "site": "tradersunion.com",
-    "date": "2026-12-01T16:00:00+00:00",
-    "lang": "en",
-    "summary": "ACEN Australia secures approval for its 100-turbine Robbins Island wind farm in Tasmania after the Federal Court dismisses legal opposition and appeal."
-   },
-   {
-    "id": "b52952dbe4",
-    "title": "Pacific Hydro, Worley face safety charges over Cape Nelson South wind farm fire",
-    "link": "https://tradersunion.com/news/regulators/show/4498751-cape-nelson-wind-farm-safety-charges/",
-    "source": "tradersunion",
-    "site": "tradersunion.com",
-    "date": "2026-12-01T16:00:00+00:00",
-    "lang": "en",
-    "summary": "Pacific Hydro and Worley face criminal charges over alleged turbine safety defects after a fire at Cape Nelson South Wind Farm in Victoria."
-   },
-   {
-    "id": "515cf0055c",
-    "title": "Meridian green lights Mt Munro wind farm",
-    "link": "https://www.nbr.co.nz/investment/meridian-green-lights-mt-munro-wind-farm/",
-    "source": "National Business Review",
-    "site": "www.nbr.co.nz",
-    "date": "2026-12-01T16:00:00+00:00",
-    "lang": "en",
-    "summary": "Electricity generator and retailer Meridian has pressed go on its 84MW Mt Munro wind farm project in the Wairarapa, with construction set to start this month. In a statement to the NZX, Meridian said ..."
-   },
-   {
-    "id": "c2a633217d",
-    "title": "Refinery - When will fuel switching to hydrogen make economic sense: S. Bharathan, Director – Refineries, HPCL",
-    "link": "https://www.indianchemicalnews.com/opinion/refinery-when-will-fuel-switching-to-hydrogen-make-economic-sense-s-bharathan-director-refineries-hpcl-32871",
-    "source": "Indian Chemical News",
-    "site": "www.indianchemicalnews.com",
-    "date": "2026-12-01T16:00:00+00:00",
-    "lang": "en",
-    "summary": "While oil refining is the second-largest consumer of hydrogen globally, the transition to green hydrogen remains in its early stages due to significant technological and cost challenges . This article ..."
-   },
-   {
-    "id": "688cdc6e74",
-    "title": "Cypark secures RM250mil solar EPCC contract",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/02/cypark-secures-rm250mil-solar-epcc-contract",
+    "id": "aed6b4d626",
+    "title": "Solarvest inks 20-year deal for 114MW solar project",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/02/solarvest-inks-20-year-deal-for-114mw-solar-project",
     "source": "The Star",
     "site": "www.thestar.com.my",
-    "date": "2026-12-01T15:01:00+00:00",
+    "date": "2026-12-02T10:35:00+00:00",
     "lang": "en",
-    "summary": "Cypark Resources Bhd has secured a RM250mil contract to build a 99.99-megawatt alternating current (MWac) solar photovoltaic power plant in Pasir Panjang, Port Dickson, Negri Sembilan."
+    "summary": "Solarvest Holdings Bhd is partnering with a US-based multinational technology company to develop a 114MWac solar power facility in Negeri Sembilan under a 20-year power purchase agreement (PPA)."
    },
    {
-    "id": "a1af748a80",
-    "title": "Dominion Energy proposes more solar, storage projects in Virginia",
-    "link": "https://virginiabusiness.com/dominion-energy-proposes-2-8-gw-solar-storage-virginia/",
-    "source": "Virginia Business",
-    "site": "virginiabusiness.com",
-    "date": "2026-12-01T13:34:00+00:00",
+    "id": "f1c9003c4b",
+    "title": "EcoWorld, Ditrolic Energy partner to explore renewable electricity supply to industrial parks",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/02/ecoworld-ditrolic-energy-partner-to-explore-renewable-electricity-supply-to-industrial-parks",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-02T10:20:00+00:00",
     "lang": "en",
-    "summary": "Dominion Energy proposed solar and energy storage projects totaling 2,800 megawatts in Virginia, including eight company-owned facilities."
+    "summary": "Eco World Development Group Bhd (EcoWorld) has entered into a collaboration agreement with Ditrolic Energy Holdings Sdn Bhd to explore the supply of renewable electricity to corporate customers at its ..."
    },
    {
-    "id": "9b75641491",
-    "title": "Marathon County wind farm plan faces pushback from local groups",
-    "link": "https://www.wkow.com/news/marathon-county-wind-farm-plan-faces-pushback-from-local-groups/article_7e78c739-c430-4c8f-a794-7e70d049432f.html",
-    "source": "WKOW",
-    "site": "www.wkow.com",
-    "date": "2026-12-01T13:20:00+00:00",
+    "id": "b9807ebcd3",
+    "title": "Green energy developers press PM to slash red tape on major renewable projects",
+    "link": "https://www.theaustralian.com.au/business/renewable-energy-economy/green-energy-developers-press-pm-to-slash-red-tape-on-major-renewable-projects/news-story/1624e1940a15146737af42666327abda",
+    "source": "The Australian",
+    "site": "www.theaustralian.com.au",
+    "date": "2026-12-02T10:00:00+00:00",
     "lang": "en",
-    "summary": "A proposal to build dozens of wind turbines in southwest Marathon County is drawing organized opposition from local groups and county officials."
+    "summary": "One of Australia’s biggest renewables developers has challenged federal Labor to develop a new strategy to fast-track big solar and wind projects amid concern the country will fall short of its 2030 ..."
    },
    {
-    "id": "c9041e8a8f",
-    "title": "What Does Site Mobilisation Mean for Frontier Energy (ASX:FHE) and the Waroona Project?",
-    "link": "https://kalkine.com.au/news/growth-stocks/what-does-site-mobilisation-mean-for-frontier-energy-asxfhe-and-the-waroona-project",
-    "source": "kalkine",
-    "site": "kalkine.com.au",
-    "date": "2026-12-01T13:12:00+00:00",
+    "id": "25ef22ff7f",
+    "title": "IPC signs MoU with Karnataka for Rs 91,000 crore investment in data centres, green hydrogen",
+    "link": "https://www.msn.com/en-in/money/other/ipc-signs-mou-with-karnataka-for-rs-91-000-crore-investment-in-data-centres-green-hydrogen/ar-AA2iHftR",
+    "source": "Press Trust of India",
+    "site": "www.msn.com",
+    "date": "2026-12-02T09:18:17+00:00",
     "lang": "en",
-    "summary": "Frontier Energy Ltd is an Australian renewable energy developer focused on advancing its flagship Waroona Renewable Energy Project in Western Australia. Shares in ASX:FHE closed at A$0.20, unchanged ..."
+    "summary": "Bengaluru, Dec 2 (PTI) Innovation Platform Capital, a Luxembourg-headquartered global investment platform, has signed an MoU with the Karnataka government for proposed investments of about Rs 91,000 ..."
+   },
+   {
+    "id": "03ae025917",
+    "title": "EcoWorld teams up with Ditrolic Energy to supply renewable power to industrial park clients",
+    "link": "https://www.klsescreener.com/v2/news/view/1838634/EcoWorld_teams_up_with_Ditrolic_Energy_to_supply_renewable_power_to_industrial_park_clients",
+    "source": "KLSE Screener",
+    "site": "www.klsescreener.com",
+    "date": "2026-12-02T08:54:00+00:00",
+    "lang": "en",
+    "summary": "Eco World Development Group Bhd (KL:ECOWLD) has signed a collaboration agreement with Ditrolic Energy Holdings Sdn Bhd to explore supplying renewable electricity to corporate customers across its ..."
    }
   ]
  },
  "markets": {
-  "updated": "2026-12-02T10:45+08:00",
+  "updated": "2026-12-03T10:28+08:00",
   "items": {
    "klci": {
-    "value": 1599.21,
-    "asof": "2026-12-02T10:30:00+08:00",
-    "change": -9.16,
-    "pct": -0.57
+    "value": 1601.38,
+    "asof": "2026-12-03T10:12:15+08:00",
+    "change": -6.99,
+    "pct": -0.43
    },
    "usdmyr": {
-    "value": 4.155,
-    "asof": "2026-12-02T10:41:40+08:00",
-    "change": 0.0324,
-    "pct": 0.79
+    "value": 4.168,
+    "asof": "2026-12-03T10:20:33+08:00",
+    "change": 0.0355,
+    "pct": 0.86
    },
    "brent": {
-    "value": 92.34,
-    "asof": "2026-12-02T10:35:14+08:00",
-    "change": -3.32,
-    "pct": -3.47
+    "value": 92.6,
+    "asof": "2026-12-03T10:16:06+08:00",
+    "change": -2.19,
+    "pct": -2.31
    },
    "spx": {
-    "value": 7404.2,
-    "asof": "2026-12-02T05:50:35+08:00",
-    "change": 59.47,
-    "pct": 0.81
+    "value": 7401.26,
+    "asof": "2026-12-03T05:29:45+08:00",
+    "change": -2.94,
+    "pct": -0.04
    },
    "ndx": {
-    "value": 24800.05,
-    "asof": "2026-12-02T06:15:59+08:00",
-    "change": 320.84,
-    "pct": 1.31
+    "value": 24689.01,
+    "asof": "2026-12-03T06:15:59+08:00",
+    "change": -111.04,
+    "pct": -0.45
    },
    "dji": {
-    "value": 50935.33,
-    "asof": "2026-12-02T05:50:31+08:00",
-    "change": 111.6,
-    "pct": 0.22
+    "value": 51257.32,
+    "asof": "2026-12-03T05:30:11+08:00",
+    "change": 321.99,
+    "pct": 0.63
    },
    "us10y": {
-    "value": 5.05,
-    "asof": "2026-12-02T03:59:55+08:00",
-    "change": 0.13,
-    "pct": 2.66
+    "value": 5.08,
+    "asof": "2026-12-03T03:59:54+08:00",
+    "change": 0.02,
+    "pct": 0.44
    },
    "dxy": {
-    "value": 104.75,
-    "asof": "2026-12-02T10:35:31+08:00",
-    "change": 0.03,
-    "pct": 0.03
+    "value": 104.95,
+    "asof": "2026-12-03T10:17:55+08:00",
+    "change": 0.23,
+    "pct": 0.22
    },
    "vix": {
-    "value": 19.26,
-    "asof": "2026-12-02T05:15:01+08:00",
-    "change": -2.7,
-    "pct": -12.3
+    "value": 18.38,
+    "asof": "2026-12-03T05:15:01+08:00",
+    "change": -0.88,
+    "pct": -4.57
    },
    "opr": {
     "value": 2.75,
@@ -1977,7 +1849,7 @@
    "fed": {
     "low": 3.75,
     "high": 4.0,
-    "asof": "2026-11-30"
+    "asof": "2026-12-01"
    },
    "cpi": {
     "value": null,
