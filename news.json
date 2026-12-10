@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:10:36+00:00",
+ "updated": "2026-12-10T09:44:47+00:00",
  "categories": {
   "ipo": [
    {
@@ -23,6 +23,18 @@
      "why": "",
      "title_zh": ""
     }
+   },
+   {
+    "id": "fca947d9e7",
+    "title": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/10/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-09T23:10:00+00:00",
+    "lang": "en",
+    "summary": "NVIDIA filed its delayed quarterly report with the US securities regulator on Wednesday, meeting an extended deadline days after disclosing weaknesses in its financial reporting controls uncovered ...",
+    "src": "star",
+    "src_name": "The Star Business"
    },
    {
     "id": "ed45190463",
@@ -61,138 +73,160 @@
     "src_name": "The Star Business"
    },
    {
-    "id": "fbfc9e38fb",
-    "title": "SCA Solutions eyes larger engineering contracts after ACE Market debut",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/09/sca-solutions-eyes-larger-engineering-contracts-after-ace-market-debut",
+    "id": "98c83741a5",
+    "title": "SCA Solutions’ IPO oversubscribed",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/01/sca-solutions-ipo-oversubscribed",
     "source": "The Star",
     "site": "www.thestar.com.my",
-    "date": "2026-12-09T03:57:00+00:00",
+    "date": "2026-11-30T16:00:00+00:00",
     "lang": "en",
-    "summary": "Mechanical and electrical engineering provider SCA Solutions Bhd is pursuing larger contracts across high-specification developments, following its debut on Bursa Malaysia's ACE Market today.",
+    "summary": "SCA Solutions Bhd's initial public offering (IPO) has been oversubscribed by 2.67 times ahead of its listing on the ACE Market of Bursa Malaysia on Dec 9.",
+    "src": "star",
+    "src_name": "The Star Business"
+   },
+   {
+    "id": "4be69da734",
+    "title": "Dangote mega IPO offers blueprint for African firms",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/01/dangote-mega-ipo-offers-blueprint-for-african-firms",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-11-30T14:17:00+00:00",
+    "lang": "en",
+    "summary": "LAGOS: The listing of billionaire Aliko Dangote's mega oil refinery is expected to provide a template for companies seeking to tap the continent's wealth to finance growth.",
     "src": "star",
     "src_name": "The Star Business"
    }
   ],
   "finance": [
    {
-    "id": "719f04b253",
-    "title": "【南视界】企业都数字化了！为什么做生意还是这么“卡”？",
-    "link": "https://www.enanyang.my/news/20261120/Finance/1456119",
+    "id": "d576b8e105",
+    "title": "美科技巨头斥资逾16亿令吉 奥特斯大马居林中国重庆扩产",
+    "link": "https://www.enanyang.my/news/20261210/Finance/1481355",
     "source": "南洋商报",
     "site": "www.enanyang.my",
-    "date": "2026-11-20T12:00:00+00:00",
+    "date": "2026-12-09T17:50:00+00:00",
     "lang": "zh",
-    "summary": "电脑有了、网络有了，连做生意都搬到线上了，为什么企业做一笔跨境订单，还是可能卡在一堆资料和文件里？ 大马企业数字化程度持续提高，2025年贸易总额更首次突破3兆令吉，企业电子商务交易额也超过1兆2000亿令吉。根据统计，97.2%的企业使用电脑，95.3%拥有网络。 问题在于，企业拥有数字系统，不代表数据已经真正互通。一笔跨境订单可能涉及出口商、银行、物流、船务、保险及政府部门。如果各自使用不同系 ...",
+    "summary": "（吉隆坡10日讯）美国科技巨头出资扩大芯片载板产能，并作出长达7年的采购承诺，马来西亚居林成为这项长期合作协议的两大扩产基地之一。 据彭博社报道，奥地利科技企业奥特斯（AT&S）宣布，已与全球其中一家最大的美国超大规模云端服务供应商签署长期合作协议。 该客户将投资逾4亿美元（约16亿5300万令吉），扩大奥特斯在我国居林及中国重庆的先进集成电路（IC）载板生产能力。 制造商奥特斯（取自官网） 根据 ...",
     "src": "nanyang",
-    "src_name": "南洋商报",
-    "ai": {
-     "summary": "文章指出，大马企业数字化程度持续提高，97.2%的企业使用电脑，95.3%拥有网络，2025年贸易总额首次突破3兆令吉。但企业有数字系统，不代表数据真正互通。一笔跨境订单往往牵涉出口商、银行、物流、船务、保险和政府部门，若各自用不同系统，资料就容易卡住。",
-     "points": [
-      "2025年大马贸易总额首次突破3兆令吉",
-      "企业电子商务交易额超过1兆2000亿令吉",
-      "97.2%企业使用电脑，95.3%拥有网络"
-     ],
-     "why": "对企业主而言，跨境生意涉及的单位多，若各方资料不互通，可能增加文件处理的时间与人手成本，值得留意内部与合作方系统的衔接。",
-     "title_zh": ""
-    }
+    "src_name": "南洋商报"
    },
    {
-    "id": "649d46b381",
-    "title": "TWL控股2600万购办公楼 料享5.5%租金回酬率",
-    "link": "https://www.enanyang.my/news/20261120/Finance/1457139",
+    "id": "49e65ba750",
+    "title": "伊朗全国放假一天节省燃料 美国:经济正加速崩溃",
+    "link": "https://www.enanyang.my/news/20261210/Finance/1481173",
     "source": "南洋商报",
     "site": "www.enanyang.my",
-    "date": "2026-11-20T11:48:00+00:00",
+    "date": "2026-12-09T16:30:00+00:00",
     "lang": "zh",
-    "summary": "（吉隆坡20日讯）TWL控股（TWL，7079，主板产业股）计划斥资2600万令吉，向大股东收购一栋已有超过50年历史的办公楼。集团指出，这项投资预计每年可带来143万令吉租金收入，潜在租金回酬率达5.5%，比银行定期存款更具吸引力。 TWL控股是在回复大马交易所针对这项关联方交易的质询时，作出上述解释。 TWL控股拟斥资2600万令吉收购逾50年历史办公楼，预计每年带来143万令吉租金收入，回酬 ...",
+    "summary": "（伊朗10日讯）伊朗政府宣布9日全国放假一天，以节省燃料，显示伊朗能源供应因美国挑起的战事，而日益吃紧。 报道指伊朗9日临时实施的全国假日，除了政府机关及公共设施关闭，民间企业也适用，各级学校则改为远距教学。 不过，首都德黑兰仍有部分咖啡馆、商店及杂货店营业。伊朗过去几年冬季也曾因类似原因临时宣布放假。 伊朗虽是天然气生产大国，却长期面临供应短缺问题。 伊朗官员日前才警告，目前每天的天然气供应缺口 ...",
     "src": "nanyang",
-    "src_name": "南洋商报",
-    "ai": {
-     "summary": "TWL控股计划以2600万令吉，向大股东收购一栋超过50年历史的办公楼。公司预计这项投资每年可带来约143万令吉租金收入，租金回酬率约5.5%。这是公司在回应大马交易所关于这宗关联方交易的质询时作出的解释。",
-     "points": [
-      "收购金额为2600万令吉，对象是大股东",
-      "办公楼已有逾50年历史，预计每年租金收入143万令吉",
-      "潜在租金回酬率5.5%，集团称比银行定期存款更具吸引力"
-     ],
-     "why": "这类关联方交易通常需要向交易所作出解释，对中小企业主来说，关注公司资产与租金回报的计算方式，有助于了解类似交易的一般做法。",
-     "title_zh": ""
-    }
+    "src_name": "南洋商报"
    },
    {
-    "id": "9747692746",
-    "title": "Anthropic首日盘后股价回吐约5% 亚洲AI股现恐慌抛售",
-    "link": "https://www.enanyang.my/news/20261120/Finance/1457005",
+    "id": "51afa5def7",
+    "title": "美国芯片管制拖慢数据中心融资 中小企房贷撑起银行贷款增长",
+    "link": "https://www.enanyang.my/news/20261210/Finance/1481059",
     "source": "南洋商报",
     "site": "www.enanyang.my",
-    "date": "2026-11-20T10:38:00+00:00",
+    "date": "2026-12-09T13:13:00+00:00",
     "lang": "zh",
-    "summary": "（纽约20日讯）在星期四（11月19日）首日交易大涨17%之后，人工智能（AI）公司Anthropic的股价盘后回吐约5%，这家改写全球首次公开售股集资规模历史纪录的公司，在大盘败跌的情况下以此总结了首日股价的表现。 随后，华尔街人工智能相关股的抛售，于星期五（20日）在亚洲演变成恐慌出逃，Anthropic第二个交易日的表现恐怕不容乐观。 Anthropic公司首次公开售股筹得高达1073亿美元 ...",
+    "summary": "（吉隆坡10日讯）美国芯片管制或拖慢大马数据中心融资，但中小企业及房屋贷款有望接棒，撑起银行明年的贷款增长。 根据国家银行最新数据，10月份银行贷款按年增长6.2%，预计2027年仍能保持良好增长势头，主要受惠于2027年财政预算案措施带动中小企业及房屋贷款需求。 美国新一轮芯片出口管制，可能拖慢人工智能（AI）及数据中心融资；若美国明年初落实对大马商品征收高达18%的拟议关税，与贸易相关的贷款需 ...",
     "src": "nanyang",
-    "src_name": "南洋商报",
-    "ai": {
-     "summary": "AI公司Anthropic的股票在首个交易日大涨17%之后，盘后回吐约5%。随后，华尔街AI相关股在亚洲引发恐慌抛售，市场担心Anthropic第二个交易日的表现不理想。",
-     "points": [
-      "Anthropic首次公开售股（IPO）集资规模创下全球纪录，高达1073亿美元",
-      "首个交易日（11月19日）股价大涨17%，盘后回吐约5%",
-      "AI相关股星期五（20日）在亚洲出现恐慌出逃"
-     ],
-     "why": "",
-     "title_zh": ""
-    }
+    "src_name": "南洋商报"
    },
    {
-    "id": "20240e20aa",
-    "title": "Pensonic主席连续两天增持 斥资7万令吉买入20万股",
-    "link": "https://www.enanyang.my/news/20261120/Finance/1456953",
+    "id": "6490e3bccc",
+    "title": "【南视界】不只买公寓！大马学生宿舍也成投资新机会",
+    "link": "https://www.enanyang.my/news/20261207/Finance/1475192",
     "source": "南洋商报",
     "site": "www.enanyang.my",
-    "date": "2026-11-20T09:56:00+00:00",
+    "date": "2026-12-07T12:00:00+00:00",
     "lang": "zh",
-    "summary": "（吉隆坡20日讯）大马老牌家电品牌遍视利（PENSONIC，9997，主板工业产品股）集团执行主席拿督斯里周荣吉连续两天增持公司股票，合计买入20万股，斥资7万2550令吉。 根据该公司今日向马来西亚交易所提交的公告，周荣吉于11月18日及19日，分3笔交易买入公司股票，进一步增加直接持股。 其中，他于18日分两次各买入5万股，成交价分别为每股36仙及36.1仙，涉及3万6050令吉。 隔日，他再 ...",
+    "summary": "房地产投资不只看住宅和商业单位，学生专用宿舍也逐渐成为机构投资者关注的新兴资产类别。 大马仲量联行（JLL）指出，大马凭借地理位置、英语教育体系及相对具竞争力的成本，加上国际学生人数持续增加、学生住宿供应有限，正逐渐受到寻求亚太投资机会的机构投资者关注。 截至2025年12月31日，我国公私立高等教育机构共有约126万名学生，其中15万9138人为国际学生，占12.6%。国际学生申请人数也从202 ...",
     "src": "nanyang",
-    "src_name": "南洋商报",
-    "ai": {
-     "summary": "马国老牌家电品牌遍视利（PENSONIC）的执行主席周荣吉，连续两天增持公司股票，两天合计买入20万股。按公司向交易所提交的公告，他在11月18日和19日分批买入，总共花了约7万2550令吉。",
-     "points": [
-      "买入股数合计20万股，总金额约7万2550令吉",
-      "11月18日分两笔买入，每股价格约36仙至36.1仙",
-      "交易发生在11月18日至19日，公告于近日向马来西亚交易所提交"
-     ],
-     "why": "",
-     "title_zh": ""
-    }
+    "src_name": "南洋商报"
    },
    {
-    "id": "a354f15033",
-    "title": "AI热潮退烧冲击亚洲货币 令吉走弱 印度卢比逆势反弹",
-    "link": "https://www.enanyang.my/news/20261120/Finance/1456354",
-    "source": "南洋商报",
-    "site": "www.enanyang.my",
-    "date": "2026-11-20T02:00:00+00:00",
-    "lang": "zh",
-    "summary": "（吉隆坡20日讯）人工智能（AI）投资热潮降温，加上国际油价本月下跌约20%，亚洲货币走势出现大逆转，而曾受惠于数据中心投资热潮的马币令吉，本周表现落后于亚洲其他货币，美国最新芯片限制措施更引发市场担忧，马来西亚出口恐受到冲击。 彭博社报道，今年首9个月，AI投资热潮带动科技出口国货币走强，包括令吉、台币及韩元，但随着投资者减少AI相关投资，原本受追捧的货币开始承压。 其中，台币兑美元汇率逼近10 ...",
-    "src": "nanyang",
-    "src_name": "南洋商报",
-    "ai": {
-     "summary": "人工智能投资热潮降温，加上国际油价本月下跌约20%，亚洲货币走势出现逆转。过去受惠于数据中心投资热的令吉，本周表现落后于其他亚洲货币；美国最新的芯片限制措施也引发市场担忧，担心马来西亚出口会受冲击。",
-     "points": [
-      "国际油价本月下跌约20%",
-      "今年首9个月，AI投资热带动令吉、台币和韩元走强",
-      "美国最新芯片限制措施引发市场对马来西亚出口的担忧"
-     ],
-     "why": "如果出口受影响，相关制造和科技供应链的企业可能面对订单与汇率波动，需要留意成本和收入的变化。",
-     "title_zh": ""
-    }
-   },
-   {
-    "id": "f9ab97b4b7",
-    "title": "Pos Malaysia expects RM150mil allocation to be disbursed soon",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/09/pos-malaysia-expects-rm150mil-allocation-to-be-disbursed-soon",
+    "id": "84c691ff4f",
+    "title": "Ringgit opens higher vs US$ on longer-term Fed policy outlook",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/10/ringgit-opens-higher-vs-us-on-longer-term-fed-policy-outlook",
     "source": "The Star",
     "site": "www.thestar.com.my",
-    "date": "2026-12-09T13:00:00+00:00",
+    "date": "2026-12-10T00:50:00+00:00",
     "lang": "en",
-    "summary": "Pos Malaysia Bhd expects an additional RM150mil in government funding to be disbursed soon but said it has yet to receive any formal notification regarding a RM200mil advance sought by Barisan ...",
+    "summary": "The ringgit opened higher against the US dollar on Thursday as sentiment shifted towards the Federal Reserve's (Fed) longer-term monetary policy outlook following its latest interest rate hike.",
+    "src": "star",
+    "src_name": "The Star Business"
+   },
+   {
+    "id": "12e9ff8857",
+    "title": "CIMB PLEDGES RM150MIL TO UPLIFT 150,000 BENEFICIARIES",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/10/cimb-pledges-rm150mil-to-uplift-150000-beneficiaries",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-10T00:33:00+00:00",
+    "lang": "en",
+    "summary": "CIMB announced that it will pledge RM150mil for its social impact programme over five years, which is said to benefit over 150,000 beneficiaries in Malaysia through 2030, empowering underserved ...",
+    "src": "star",
+    "src_name": "The Star Business"
+   },
+   {
+    "id": "3a4ec593c1",
+    "title": "Malaysia's semiconductor investment reaches RM98.9bil under NSS as of June 2026 - Miti",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/10/malaysia039s-semiconductor-investment-reaches-rm989bil-under-nss-as-of-june-2026---miti",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-09T23:53:00+00:00",
+    "lang": "en",
+    "summary": "Investments in the country's semiconductor industry reached RM98.9 billion as of June 2026 through the implementation of the National Semiconductor Strategy (NSS), which continues to show consistent ...",
+    "src": "star",
+    "src_name": "The Star Business"
+   },
+   {
+    "id": "c0d2e8a266",
+    "title": "Boost disburses more than RM7bil in financing across Malaysia, Indonesia in 2026",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/10/boost-disburses-more-than-rm7bil-in-financing-across-malaysia-indonesia-in-2026",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-09T19:11:00+00:00",
+    "lang": "en",
+    "summary": "Regional fintech and digital bank Boost has disbursed more than RM7 billion in cumulative financing across Malaysia and Indonesia in 2026, as it moved beyond banking services and payments to become a ...",
+    "src": "star",
+    "src_name": "The Star Business"
+   },
+   {
+    "id": "7ce582abc2",
+    "title": "CPO prices expected at RM4,350-RM4,750 a tonne in 2027 - MARC Ratings",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/10/cpo-prices-expected-at-rm4350-rm4750-a-tonne-in-2027---marc-ratings",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-09T19:07:00+00:00",
+    "lang": "en",
+    "summary": "Crude palm oil (CPO) prices are expected to firm in 2027, ranging from RM4,350 to RM4,750 per tonne, said Malaysian Rating Corporation Bhd (MARC Ratings).",
+    "src": "star",
+    "src_name": "The Star Business"
+   },
+   {
+    "id": "de8e8980ee",
+    "title": "ARTELIA champions holistic living and finer details at TEPEA",
+    "link": "https://theedgemalaysia.com/edge-tv-detail?id=node/829218",
+    "source": "The Edge Malaysia",
+    "site": "theedgemalaysia.com",
+    "date": "2026-12-09T18:02:00+00:00",
+    "lang": "en",
+    "summary": "ARTELIA Managing Director Alex Toh shares how craftsmanship, everyday liveability, and thoughtful design shape modern homes—qualities celebrated at The Edge Malaysia Property Excellence Awards.",
+    "src": "edge",
+    "src_name": "The Edge"
+   },
+   {
+    "id": "c78e1ce9e7",
+    "title": "Bursa Malaysia remains lower at midday on persistent selling",
+    "link": "https://www.thestar.com.my/business/2026/12/10/bursa-malaysia-remains-lower-at-midday-on-persistent-selling",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-09T15:22:00+00:00",
+    "lang": "en",
+    "summary": "Bursa Malaysia remained lower at midday, weighed down by persistent selling activities in selected heavyweights, led by the industrial products and services, healthcare, as well as telecommunications ...",
     "src": "star",
     "src_name": "The Star Business"
    },
@@ -212,73 +246,13 @@
     "id": "9c8c926986",
     "title": "NEWS: Mida unaware of claims regarding Nvidia inspectors",
     "link": "https://theedgemalaysia.com/edge-tv-detail?id=node/829074",
-    "source": "The Edge Malaysia",
+    "source": "theedgemalaysia",
     "site": "theedgemalaysia.com",
     "date": "2026-12-09T12:27:00+00:00",
     "lang": "en",
     "summary": "Mida chairman Tengku Datuk Seri Zafrul Abdul Aziz says the agency has no knowledge of allegations made before the US Congress that Nvidia Corp inspectors were denied access to check US-made shipping ...",
     "src": "edge",
     "src_name": "The Edge"
-   },
-   {
-    "id": "402ae2a109",
-    "title": "Sime Darby Property unveils second sculpture at Elmina outdoor museum",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/09/sime-darby-property-unveils-second-sculpture-at-elmina-outdoor-museum",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-12-09T11:15:00+00:00",
-    "lang": "en",
-    "summary": "Sime Darby Property Bhd has unveiled the second sculpture at the Elmina Outdoor Sculpture Museum (EOSM), Tanah Ngangas, by Malaysian contemporary artist Anniketyni Madian, alongside an exhibition by ...",
-    "src": "star",
-    "src_name": "The Star Business"
-   },
-   {
-    "id": "cb8109f812",
-    "title": "Ringgit ends higher against US dollar ahead of Fed decision",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/09/ringgit-ends-higher-against-us-dollar-ahead-of-fed-decision",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-12-09T11:02:00+00:00",
-    "lang": "en",
-    "summary": "The ringgit ended higher against the US dollar on Wednesday as market participants awaited the outcome of the Federal Open Market Committee (FOMC) meeting, amid uncertainty over the US interest rate ...",
-    "src": "star",
-    "src_name": "The Star Business"
-   },
-   {
-    "id": "96a88b8f29",
-    "title": "Amir Hamzah to exit Cabinet as senatorship ends on Dec 11",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/09/amir-hamzah-to-exit-cabinet-as-senatorship-ends-on-dec-11",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-12-09T10:39:00+00:00",
-    "lang": "en",
-    "summary": "Malaysia's Second Finance Minister Datuk Seri Amir Hamzah Azizan, a key architect of the country's fiscal reforms, is set to leave the cabinet on Dec. 11 when his term as senator ends, according to a ...",
-    "src": "star",
-    "src_name": "The Star Business"
-   },
-   {
-    "id": "de3788aba5",
-    "title": "LB Aluminium appoints Leow Vinzie as CEO",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/09/lb-aluminium-appoints-leow-vinzie-as-ceo",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-12-09T10:31:00+00:00",
-    "lang": "en",
-    "summary": "KUALA LUMPUR: LB Aluminium Bhd has appointed Leow Vinzie as its chief executive officer (CEO), effective Dec 9, 2026. In a filing with Bursa Malaysia, the aluminium extrusion manufacturer said Leow, ...",
-    "src": "star",
-    "src_name": "The Star Business"
-   },
-   {
-    "id": "fdaca9e81e",
-    "title": "Auto Bavaria, Performance Motors host regional BMW golf event",
-    "link": "https://www.thestar.com.my/business/business-news/2026/12/09/auto-bavaria-performance-motors-host-regional-bmw-golf-event",
-    "source": "The Star",
-    "site": "www.thestar.com.my",
-    "date": "2026-12-09T10:16:00+00:00",
-    "lang": "en",
-    "summary": "Auto Bavaria and Performance Motors Malaysia recently hosted a golf event at the Kuala Lumpur Golf & Country Club (KLGCC), bringing together more than 60 guests from Malaysia, Singapore, Thailand and ...",
-    "src": "star",
-    "src_name": "The Star Business"
    },
    {
     "id": "f677dacdd8",
@@ -293,9 +267,9 @@
     "src_name": "The Edge"
    },
    {
-    "id": "eca5079af7",
+    "id": "e2837f2b35",
     "title": "Success is no guarantee of lasting prosperity, says The Edge chairman",
-    "link": "https://theedgemalaysia.com/edge-tv-detail?id=node/829071",
+    "link": "https://theedgemalaysia.com/edge-tv-detail?id=node/829079",
     "source": "The Edge Malaysia",
     "site": "theedgemalaysia.com",
     "date": "2026-12-08T16:01:00+00:00",
@@ -305,9 +279,9 @@
     "src_name": "The Edge"
    },
    {
-    "id": "203a2e6c20",
+    "id": "5abd5681f3",
     "title": "EVENING 5: FGV returns to profit in 2QFY20",
-    "link": "https://theedgemalaysia.com/edge-tv-detail?id=content/evening-5-fgv-returns-profit-2qfy20-0",
+    "link": "https://theedgemalaysia.com/edge-tv-detail?id=content/evening-5-fgv-returns-profit-2qfy20",
     "source": "The Edge Malaysia",
     "site": "theedgemalaysia.com",
     "date": "2026-12-08T16:01:00+00:00",
@@ -315,30 +289,6 @@
     "summary": "In today’s edition of Evening 5, FGV swings to a profit in 2Q; condom maker Karex jumps on the glove bandwagon; and TalentCorp and TH Hotel & Residence have unsatisfactory levels of governance, ...",
     "src": "edge",
     "src_name": "The Edge"
-   },
-   {
-    "id": "ef1eefe611",
-    "title": "EVENING 5: Top Glove eyes condom business",
-    "link": "https://theedgemalaysia.com/edge-tv-detail?id=content/evening-5-top-glove-eyes-condom-business-0",
-    "source": "The Edge Malaysia",
-    "site": "theedgemalaysia.com",
-    "date": "2026-12-08T16:01:00+00:00",
-    "lang": "en",
-    "summary": "Top Glove is looking to diversify into the condom business by next year; Bursa Malaysia reprimands Lay Hong and fines its eight directors a total of RM750,000; and construction works for the RM8 bil ...",
-    "src": "edge",
-    "src_name": "The Edge"
-   },
-   {
-    "id": "5b3fbf9b9d",
-    "title": "European stocks log second-straight weekly gain on AI rotation",
-    "link": "https://www.reuters.com/markets/europe/european-shares-slip-tech-weakness-set-weekly-gain-2026-12-04/",
-    "source": "Reuters",
-    "site": "www.reuters.com",
-    "date": "2026-12-04T10:44:00+00:00",
-    "lang": "en",
-    "summary": "European shares opened lower on Friday after ‌six straight sessions of gains, with technology stocks under pressure following a report that OpenAI was falling short of its fourth-quarter ​revenue ...",
-    "src": "reuters",
-    "src_name": "Reuters Markets"
    },
    {
     "id": "6e7c20d386",
@@ -363,9 +313,33 @@
     "summary": "The Canadian dollar strengthened to a three-week high against its US counterpart on Friday, as domestic employment data bolstered expectations ​the Bank of Canada would raise interest rates next week ...",
     "src": "reuters",
     "src_name": "Reuters Markets"
+   },
+   {
+    "id": "5380776186",
+    "title": "TSX futures little changed as markets await key jobs data",
+    "link": "https://www.reuters.com/markets/europe/tsx-futures-little-changed-markets-await-key-jobs-data-2026-12-04/",
+    "source": "Reuters",
+    "site": "www.reuters.com",
+    "date": "2026-12-04T03:32:00+00:00",
+    "lang": "en",
+    "summary": "Futures tracking Canada's blue-chip stocks were subdued on Friday as retreating commodity prices weighed on sentiment, while investors await key ​US and domestic jobs data that could shed more ‌light ...",
+    "src": "reuters",
+    "src_name": "Reuters Markets"
    }
   ],
   "policy": [
+   {
+    "id": "0e6f8f1407",
+    "title": "美国升息或已到终点 大马明年首季反升息",
+    "link": "https://www.klsescreener.com/v2/news/view/1841500/%E7%BE%8E%E5%9B%BD%E5%8D%87%E6%81%AF%E6%88%96%E5%B7%B2%E5%88%B0%E7%BB%88%E7%82%B9-%E5%A4%A7%E9%A9%AC%E6%98%8E%E5%B9%B4%E9%A6%96%E5%AD%A3%E5%8F%8D%E5%8D%87%E6%81%AF",
+    "source": "KLSE Screener",
+    "site": "www.klsescreener.com",
+    "date": "2026-12-09T13:05:00+00:00",
+    "lang": "zh",
+    "summary": "（吉隆坡10日讯） 美国 今年两度 升息 ， 利率 攀至4.00%至4.25%， 升息 周期或已接近尾声，反观大马，肯纳格投行预计，国家银行将在明年首季 升息 25个基点至3%，令吉也有望在明年底走强至3.90。",
+    "src": "bnm",
+    "src_name": "BNM"
+   },
    {
     "id": "d114955a13",
     "title": "福布斯上榜优企 重获公积金局青睐",
@@ -375,18 +349,6 @@
     "date": "2026-12-08T16:01:00+00:00",
     "lang": "zh",
     "summary": "（吉隆坡9日讯）随著雇员公积金局（EPF）增持伟特科技（VITROX，0097，主板科技股）股票，持股比例超出5%，再次成为其大股东。今年8月入选《福布斯》亚洲10亿美元以下最佳企业的伟特科技，通过文告公布最新的大股东股权变动。公积金局于12月3日买进该公司28万零300股股票，持股比例提高至5.005%或9485万股。伟特科技股价在过去12个月大幅上升，于10月创下11.24令吉的闭市历史新高， ...",
-    "src": "kwsp",
-    "src_name": "KWSP / EPF"
-   },
-   {
-    "id": "b2cb0937af",
-    "title": "基本储蓄最少30万 EPF明年落实5大措施",
-    "link": "https://www.klsescreener.com/v2/news/view/1841023/%E5%9F%BA%E6%9C%AC%E5%82%A8%E8%93%84%E6%9C%80%E5%B0%9130%E4%B8%87_EPF%E6%98%8E%E5%B9%B4%E8%90%BD%E5%AE%9E5%E5%A4%A7%E6%8E%AA%E6%96%BD",
-    "source": "KLSE Screener",
-    "site": "www.klsescreener.com",
-    "date": "2026-12-08T15:15:00+00:00",
-    "lang": "zh",
-    "summary": "（吉隆坡8日讯）雇员公积金局（EPF）2027年将落实5项新措施，除了调高超额储蓄提款门槛至120万令吉，60岁会员的基本储蓄基准也将提高至30万令吉，雇员与打工一族应加以关注。值得注意的是，针对市场不时传出延迟提款年龄的揣测，政府已表明维持现有制度不变，提款年龄也不会调高至65岁。此外，2027年法定缴纳率，以及三个户头分配比例——即退休户头75%、安康户头15%与灵活户头10%，均维持现状。雇 ...",
     "src": "kwsp",
     "src_name": "KWSP / EPF"
    },
@@ -439,14 +401,38 @@
     "src_name": "SC Malaysia"
    },
    {
-    "id": "32808ed583",
-    "title": "税收征管法案二读 境外电商明年起须开电子发票",
-    "link": "https://www.orientaldaily.com.my/news/nation/2026/11/30/866955",
+    "id": "acfc3f073a",
+    "title": "六大官联投资机构带头加薪！ 19万大马员工料受惠",
+    "link": "https://www.orientaldaily.com.my/news/business/2026/12/04/867832",
     "source": "东方网",
     "site": "www.orientaldaily.com.my",
-    "date": "2026-11-30T01:59:00+00:00",
+    "date": "2026-12-03T18:31:00+00:00",
     "lang": "zh",
-    "summary": "（吉隆坡30日讯）财政部副部长刘镇东今日在国会下议院提呈《2026年税收征收、管理及执法措施法案》二读，寻求修正7项现有税务法令，以完善税收征收程序、扩大电子平台的使用及加强税务执法，其中包括规定境外电子商务平台自明年1月1日起，须自行开具电子发票（self-billed e-Invoice）。他指出，这项法案共分为8章，涵盖51项条文，涉及修正《1967年所得税法令》、《1976年产业盈利税法令 ...",
+    "summary": "（吉隆坡4日讯）大马6大官联投资机构（GLIC）宣布，采纳每月3400令吉的最新生活工资（Living Wage）基准，较2025年5月推行的3100令吉基准调高300令吉或9.7%，预计惠及旗下约19万名大马籍永久员工。这6大官联投资机构分别为国民投资机构（PNB）、国库控股（Khazanah）、雇员公积金局（EPF）、公务员退休基金局（KWAP）、武装部队基金局（LTAT）及朝圣基金局（TH） ...",
+    "src": "kwsp",
+    "src_name": "KWSP / EPF"
+   },
+   {
+    "id": "a16825aa59",
+    "title": "5 payroll checks Malaysian HR teams should run before June 2027",
+    "link": "https://www.hcamag.com/asia/specialisation/payroll/5-payroll-checks-malaysian-hr-teams-should-run-before-june-2027/600566",
+    "source": "HRD America",
+    "site": "www.hcamag.com",
+    "date": "2026-12-09T16:00:00+00:00",
+    "lang": "en",
+    "summary": "The minimum wage is rising, foreign workers now contribute to EPF, and SOCSO has a new deduction. Here is a short checklist for HR and payroll teams ...",
+    "src": "kwsp",
+    "src_name": "KWSP / EPF"
+   },
+   {
+    "id": "ab19720420",
+    "title": "LHDN gets RM45.9mil summary judgment against firm, director",
+    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/10/lhdn-gets-rm45-9mil-summary-judgment-against-firm-director",
+    "source": "Free Malaysia Today",
+    "site": "www.freemalaysiatoday.com",
+    "date": "2026-12-09T14:29:00+00:00",
+    "lang": "en",
+    "summary": "High Court says taxpayers disputing the Inland Revenue Board's tax assessment should seek a stay order from the court instead.",
     "src": "lhdn",
     "src_name": "LHDN"
    },
@@ -511,14 +497,26 @@
     "src_name": "LHDN"
    },
    {
-    "id": "f1d7b6201e",
-    "title": "Bank Negara reiterates directive to BigPay to resolve customers' fund withdrawal issues",
-    "link": "https://www.klsescreener.com/v2/news/view/1840107/bank-negara-reiterates-directive-to-bigpay-to-resolve-customers-fund-withdrawal-issues",
+    "id": "cddac3c804",
+    "title": "BNM proposes two categories for financial advisers, sets different rules for online platforms",
+    "link": "https://www.klsescreener.com/v2/news/view/1840153/bnm-proposes-two-categories-for-financial-advisers-sets-different-rules-for-online-platforms",
     "source": "KLSE Screener",
     "site": "www.klsescreener.com",
-    "date": "2026-12-07T12:33:00+00:00",
+    "date": "2026-12-07T15:11:00+00:00",
     "lang": "en",
-    "summary": "Bank Negara Malaysia has reiterated its directive to BigPay to resolve an issue affecting customers who are unable to transfer or withdraw their funds.",
+    "summary": "Bank Negara Malaysia (BNM) is proposing to divide financial advisers into two categories, separating those who recommend insurance and takaful products from online platforms that only compare them.",
+    "src": "bnm",
+    "src_name": "BNM"
+   },
+   {
+    "id": "87d641bc2e",
+    "title": "Bank Negara reiterates directive to BigPay to resolve customers' fund withdrawal issues",
+    "link": "https://www.thestar.com.my/business/business-news/2026/12/07/bank-negara-reiterates-directive-to-bigpay-to-resolve-customers039-fund-withdrawal-issues",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-07T11:08:00+00:00",
+    "lang": "en",
+    "summary": "Bank Negara Malaysia (BNM) has reiterated its directive to BigPay to resolve an issue affecting customers who are unable to transfer or withdraw their funds.",
     "src": "bnm",
     "src_name": "BNM"
    },
@@ -535,18 +533,6 @@
     "src_name": "BNM"
    },
    {
-    "id": "c58ac37f66",
-    "title": "bank negara malaysia",
-    "link": "https://legal.economictimes.indiatimes.com/tag/bank+negara+malaysia",
-    "source": "ET LegalWorld",
-    "site": "legal.economictimes.indiatimes.com",
-    "date": "2026-12-06T22:57:00+00:00",
-    "lang": "en",
-    "summary": "View news and articles tagged \"bank+negara+malaysia\" on legal.",
-    "src": "bnm",
-    "src_name": "BNM"
-   },
-   {
     "id": "73085a6bc6",
     "title": "LHDN confirms tax relief for STEM tuition fees paid to unregistered tutors",
     "link": "https://www.klsescreener.com/v2/news/view/1839597/lhdn-confirms-tax-relief-for-stem-tuition-fees-paid-to-unregistered-tutors",
@@ -555,18 +541,6 @@
     "date": "2026-12-05T00:00:00+00:00",
     "lang": "en",
     "summary": "Parents who engage private home tutors or online tutors for their children’s science, technology, engineering and mathematics (STEM) lessons can claim up to RM2,000 in tax relief from next year, even ...",
-    "src": "lhdn",
-    "src_name": "LHDN"
-   },
-   {
-    "id": "76e6dbe742",
-    "title": "Finance Ministry tax undersecretary returns to IRB, bringing tax policy and digital experience",
-    "link": "https://www.malaymail.com/news/malaysia/2026/12/04/finance-ministry-tax-undersecretary-returns-to-irb-bringing-tax-policy-and-digital-experience/245916",
-    "source": "Malay Mail",
-    "site": "www.malaymail.com",
-    "date": "2026-12-04T06:25:00+00:00",
-    "lang": "en",
-    "summary": "Tax Division Undersecretary Ma Sivanesan Marimuthu @ Muthiah has been appointed as a member of the Inland Revenue Board ...",
     "src": "lhdn",
     "src_name": "LHDN"
    },
@@ -617,41 +591,9 @@
     "summary": "The number of Employees Provident Fund (EPF) members meeting the fund's Basic Savings benchmark rose to 40.7% as of September this year, up from 25.9% in 2022, says Finance Minister II Datuk Seri Amir ...",
     "src": "kwsp",
     "src_name": "KWSP / EPF"
-   },
-   {
-    "id": "e1c87cb386",
-    "title": "Kerajaan teliti guna simpanan KWSP Akaun 2 untuk caruman MediAsas - Amir Hamzah",
-    "link": "https://www.astroawani.com/berita-malaysia/kerajaan-teliti-guna-simpanan-kwsp-akaun-2-untuk-caruman-mediasas-amir-hamzah",
-    "source": "Astro AWANI",
-    "site": "www.astroawani.com",
-    "date": "2026-12-02T04:00:00+00:00",
-    "lang": "en",
-    "summary": "Kerajaan teliti cadangan penggunaan Akaun 2 KWSP untuk caruman MediAsas, bagi memperluas perlindungan kesihatan terutama golongan berpendapatan rendah dan warga emas.",
-    "src": "kwsp",
-    "src_name": "KWSP / EPF"
    }
   ],
   "insurance": [
-   {
-    "id": "d1cba866c6",
-    "title": "男子狮城转机突发心脏病 保险拒赔与院方达致还款协议 | 新加坡 | 国际",
-    "link": "https://www.orientaldaily.com.my/news/spr/2026/12/08/868889",
-    "source": "马来西亚东方日报",
-    "site": "www.orientaldaily.com.my",
-    "date": "2026-12-08T08:35:00+00:00",
-    "lang": "zh",
-    "summary": "（新加坡8日讯）68岁英国男子在新加坡转机时突发心脏病，保险公司以他患了既有疾病为由，拒绝理赔，欠下逾6万新元（约19万2095令吉22）医疗费，至今仅偿还一小部分，最终与医院商讨后，双方达成还款协议。这名英国男子是长期居住在香港的兰福德（68岁）。他于2023年10月27日搭乘新加坡航空班机从伦敦返回香港，原定在新加坡转机。不过，他途中突然全身疼痛及出现呼吸困难的症状，抵新后被紧急送往樟宜综合医 ..."
-   },
-   {
-    "id": "d1cba866c6",
-    "title": "男子狮城转机突发心脏病 保险拒赔与院方达致还款协议",
-    "link": "https://www.orientaldaily.com.my/news/spr/2026/12/08/868889",
-    "source": "东方网",
-    "site": "www.orientaldaily.com.my",
-    "date": "2026-12-08T00:35:00+00:00",
-    "lang": "zh",
-    "summary": "（新加坡8日讯）68岁英国男子在新加坡转机时突发心脏病，保险公司以他患了既有疾病为由，拒绝理赔，欠下逾6万新元（约19万2095令吉22）医疗费，至今仅偿还一小部分，最终与医院商讨后，双方达成还款协议。这名英国男子是长期居住在香港的兰福德（68岁）。他于2023年10月27日搭乘新加坡航空班机从伦敦返回香港，原定在新加坡转机。不过，他途中突然全身疼痛及出现呼吸困难的症状，抵新后被紧急送往樟宜综合医 ..."
-   },
    {
     "id": "781db715cb",
     "title": "明明规定2人才能开，SPM考卷保险室却被爆「1个人就能进」！",
@@ -743,6 +685,16 @@
     "summary": "Malaysian Reinsurance Bhd (Malaysian Re), a wholly owned subsidiary of MNRB Holdings Bhd (MNRB), has introduced the Malaysia Flood Exposure Assessment initiative, an industry-focused programme aimed ..."
    },
    {
+    "id": "16116266f4",
+    "title": "OMODA C7 launched in Malaysia, fashion forward, 1.6T FWD C-Segment SUV priced from RM129,000",
+    "link": "https://www.zigwheels.my/car-news/omoda-c7-launched-in-malaysia-fashion-forward-1-6t-fwd-c-segment-suv-priced-from-rm129000",
+    "source": "Zigwheels Malaysia",
+    "site": "www.zigwheels.my",
+    "date": "2026-12-04T11:49:00+00:00",
+    "lang": "en",
+    "summary": "The OMODA C7 1.6T FWD is priced at RM140,000, with a launch price of RM129,000 for the first 1,000 deliveries by 31 December 2026."
+   },
+   {
     "id": "cd3ffb9292",
     "title": "MediAsas: What Malaysians need to know about premiums, coverage and hospital bills",
     "link": "https://www.sinardaily.my/article/744509/focus/national/mediasas-what-malaysians-need-to-know-about-premiums-coverage-and-hospital-bills",
@@ -781,19 +733,29 @@
     "date": "2026-12-01T16:00:00+00:00",
     "lang": "en",
     "summary": "Two comprehensive quotes can cover different things. Compare cover levels, excess, NCD, add-ons and claims support before you pay."
-   },
-   {
-    "id": "a052bb4481",
-    "title": "Takaful Malaysia reports highest quarterly profit in five years",
-    "link": "https://www.businessinsurance.com/takaful-malaysia-reports-highest-quarterly-profit-in-five-years/",
-    "source": "Business Insurance",
-    "site": "www.businessinsurance.com",
-    "date": "2026-11-30T06:16:00+00:00",
-    "lang": "en",
-    "summary": "Syarikat Takaful Malaysia Keluarga Berhad’s third-quarter net profit rose 12% year on year to 129 million Malaysian ringgit ($31 million), its highest quarterly profit in five ..."
    }
   ],
   "health": [
+   {
+    "id": "1217b8f603",
+    "title": "大道 The Great Way丨 在马来西亚 找一颗重庆胶囊",
+    "link": "https://feng.ifeng.com/c/8yjiDSgdEbM",
+    "source": "feng.ifeng.com",
+    "site": "feng.ifeng.com",
+    "date": "2026-12-10T01:16:00+00:00",
+    "lang": "zh",
+    "summary": "通过陆海新通道，不少医疗设备走进了东盟国家。在高效流动的物流通道之下，还有一条合作之道。重庆广电第1眼大型跨国探访节目《大道》，今天去看看重庆的原创技术，如何与3000多公里外的马来西亚医院同频。 在马来西亚采访时，我们有个意外的发现：在社交平台上，刷到了马来西亚广播电视台脱口秀节目Fresh Brew，里面谈论的，居然正好是我们“重庆造”的金山胶囊。 在节目里，马来西亚KPJ医疗集团达曼萨拉专科 ..."
+   },
+   {
+    "id": "3f1b1db1ed",
+    "title": "MediAsas明年1月推行 刘亚强：细节仍不明朗是否仓促",
+    "link": "https://www.orientaldaily.com.my/news/nation/2026/12/10/869354",
+    "source": "东方网",
+    "site": "www.orientaldaily.com.my",
+    "date": "2026-12-09T16:00:00+00:00",
+    "lang": "zh",
+    "summary": "（吉隆坡10日讯）马华副总会长拿督刘亚强表示，政府计划于2027年1月底全国推行MediAsas医疗保险计划，但距离落实日期已经不远，至今仍有多项关键细节未充分公布，甚至连部分保险业者对计划的实际运作仍存有疑问，令人质疑政府是否已经做好全面推行的准备。他指出，政府不能一再采取先落实政策，之后才根据实际情况修改和调整的做法。BUDI95汽油补贴配额课题就是一个例子，副财政部长刘镇东曾谈及不同汽油配额 ..."
+   },
    {
     "id": "a1ef25f19c",
     "title": "到柔佛诊断扫描可用保健储蓄 哪些医疗集团面对竞争？",
@@ -825,16 +787,6 @@
     "summary": "首相拿督斯里安华指出，虽然我国奉行自由开放的经济制度，允许私人医院营运，惟政府不能放任私人医院赚取过高利润，导致医疗费用不断飙升。 安华今天（7日）出席卫生部常月集会时说，过高的利润推高医疗成本，必须解决相关问题。 他强调，已指示卫生部长拿督斯里祖基菲里，继续监督私人医院，并寻找公平合理的解决方案，以减轻病患的负担。 “卫生部不仅要照顾政府医院的病患，也必须关注全国病患的利益。” 他指出，经过审视 ..."
    },
    {
-    "id": "a1157ce90f",
-    "title": "合约医生问题须年前解决 首相:再拖卫部高官没假休",
-    "link": "https://www.8tvnews.my/localnews/heyueyishengwentixunianqianjiejue-shouxiangzaituoweibugaoguanmeijiaxiu/",
-    "source": "8TV新闻",
-    "site": "www.8tvnews.my",
-    "date": "2026-12-06T20:01:00+00:00",
-    "lang": "zh",
-    "summary": "随着政府宣布在2027年财政预算案中，将为超过9000名合约医生转正，首相拿督斯里安华如今下最后通牒，指示卫生部必须在今年年底解决合约医生问题，不能一拖再拖！ “我们听取了各方的投诉和意见，在团结政府上台执政之初，我们听到许多合约医生的心声。不过，当时无论是财政资源，还是公共服务体系方面都存在一定限制，因此我们只能分阶段采取行动。” “必须确保这件事在今年底之前完成，否则，卫生部所有高级官员的休假 ..."
-   },
-   {
     "id": "01b96d69da",
     "title": "回应安华私人医院盈利过高指控 协会：过去两年已积极配合政府",
     "link": "https://www.orientaldaily.com.my/news/nation/2026/12/07/868598",
@@ -843,16 +795,6 @@
     "date": "2026-12-06T16:00:00+00:00",
     "lang": "zh",
     "summary": "（吉隆坡7日讯）大马私人医院协会（APHM）表示，该会过去两年一直与政府紧密合作，以控制医疗成本，并已主动向政府提供大量私立医院的相关数据，包括投保患者与自费患者的收费差异。大马私立医院协会主席拿督古吉星医生今日发文告，回应首相拿督斯里安华有关私立医院收费的言论时称，该协会全力支持政府的努力，以确保所有大马人都能负担优质的医疗服务。他说，该协会作为私人医疗成本跨部门联合委员会（JBMKKS）的谘询 ..."
-   },
-   {
-    "id": "8ed25b7d1e",
-    "title": "mySalam健保计划惠及188万人 · 法米：累计赔付达14.23亿令吉",
-    "link": "https://www.bernama.com/man/news.php?id=2567829",
-    "source": "BERNAMA",
-    "site": "www.bernama.com",
-    "date": "2026-12-06T10:05:00+00:00",
-    "lang": "zh",
-    "summary": "（吉隆坡12日马新社讯）截至2025年12月31日，财政部管理的社会健康保障计划mySalam已惠及188万名国人，累计赔付金额达14亿2300万令吉。 通讯部长拿督法米指出，这项于2019年推出，总资金规模达23亿7000万令吉的计划，目前为符合资格的慈悯援助金（STR）受惠者及其配偶提供保障，受保年龄至65岁。"
    },
    {
     "id": "0d1c67f44c",
@@ -875,14 +817,14 @@
     "summary": "国会下议院于12月3日（周四）通过《2026年自雇人士社会保险（修正）法案》，允许在海外工作的大马公民自愿投保社险。超过48万名在新加坡工作的大马公民，如今可享有社会保险机构的社会安全保障。 在新加坡工作的大马客工对此表示欢迎，形容这是他们期盼已久的措施，尤其对每天往返新柔长堤与马新第二通道的通勤族而言，意义重大。 在新加坡快餐店工作的阿克马沙米尔（30岁）表示，他两年前到新加坡工作起就一直盼着社 ..."
    },
    {
-    "id": "b30125affe",
-    "title": "否认非法收取BMS费用指控 大马驻尼泊尔使馆：未曾收费或从中获利",
-    "link": "https://www.orientaldaily.com.my/news/nation/2026/12/05/868219",
+    "id": "ea8c829dc5",
+    "title": "父不满2月大婴儿两度求诊指正常 转私诊确诊A流 柔卫生局严正看待",
+    "link": "https://www.orientaldaily.com.my/news/south/2026/12/06/868315",
     "source": "东方网",
     "site": "www.orientaldaily.com.my",
-    "date": "2026-12-05T01:41:00+00:00",
+    "date": "2026-12-05T16:01:00+00:00",
     "lang": "zh",
-    "summary": "（吉隆坡5日讯）马来西亚驻加德满都大使馆强烈否认任何有关当局参与欺诈活动、非法向尼泊尔籍劳工收取生物医药系统（BMS）费用的暗示或猜测。驻加德满都大使馆今日发文告强调，当局从未收取过任何有关BMS费用，也没有从中牟利。文告澄清，BMS是马来西亚政府于2015年6月推出的一项医疗筛查规定，适用于拟赴马来西亚就业的外籍劳工，其中100令吉的服务费由马来西亚政府所设定，适用于包括尼泊尔在内的所有劳务输出 ..."
+    "summary": "（居銮6日讯）一名父亲日前在社交媒体发帖，申诉其两个月大的婴儿出现发烧及久咳症状，先后带往政府诊所及居銮中央医院急诊部求诊时，却被医护人员指“情况正常”，直到前往私人诊所检验才确诊感染A型流感；该贴文引发网民热议，居銮中央医院已针对此事展开内部调查，以厘清事件始末。据了解，这名网民“Jemie Jj”两天前在面子书发帖并标签卫生部及柔佛州卫生及环境行政议员林添顺，质问政府医疗单位处理婴儿发烧及咳嗽 ..."
    },
    {
     "id": "f37cd52011",
@@ -915,14 +857,24 @@
     "summary": "政府正在研究建议，以允许存户动用雇员公积金安康户头（第二户头）的存款，支付国家基本医疗及健康保险与伊斯兰保险计划MediAsas的保费。 阿米尔韩沙今日在国会下议院问答环节回答国盟巴西富地国会议员聂莫哈末扎瓦威的附加提问时说，MediAsas计划预定于2027年1月底在全国推行，旨在让医疗保障延续至60岁以后，并通过扩大投保人群，降低保费。"
    },
    {
-    "id": "e173997733",
-    "title": "从大马到新加坡 Adnex全力拼5亿营收",
-    "link": "https://www.orientaldaily.com.my/news/business/2026/12/02/867461",
-    "source": "东方网",
-    "site": "www.orientaldaily.com.my",
-    "date": "2026-12-02T01:11:00+00:00",
-    "lang": "zh",
-    "summary": "（吉隆坡2日讯）Adnex集团放眼未来5年营收逐年增加1亿令吉，从目前约1亿令吉的水平，逐步推高至5亿令吉，并将医疗保健、酒店及教育领域，以及东南亚市场列为主要增长动力。Adnex集团董事经理简宇轩指出，公司计划持续推动横向扩张，除了进一步深化现有企业办公室装修业务，也将积极开拓医疗保健、酒店及款待业及教育等专业装修市场。他表示，公司希望未来5年每年增加约1亿令吉营收，即首年从目前约1亿令吉增至2 ..."
+    "id": "d5be29c2cf",
+    "title": "KPJ Healthcare opens first cancer centre in Johor Bahru",
+    "link": "https://vir.com.vn/kpj-healthcare-opens-first-cancer-centre-in-johor-bahru-166873.html",
+    "source": "Vietnam Investment Review",
+    "site": "vir.com.vn",
+    "date": "2026-12-09T17:39:00+00:00",
+    "lang": "en",
+    "summary": "KPJ Healthcare launched its first Cancer Centre of Excellence at Johor Specialist Hospital on 8 December 2026 as Malaysia’s first private academic health system."
+   },
+   {
+    "id": "c74ff9823d",
+    "title": "UiTM’s UNLOCK Summit Pushes Young Malaysian Innovators to Leverage AI to Tackle Industry Challenges in Manufacturing, Healthcare and SMEs",
+    "link": "https://techent.tv/2026/12/10/uitm-unlock-ai-innovators/",
+    "source": "techENT",
+    "site": "techent.tv",
+    "date": "2026-12-09T16:00:00+00:00",
+    "lang": "en",
+    "summary": "AI isn’t just a Silicon Valley talking point anymore – it’s rapidly reshaping what Malaysian graduates will walk into on day one at work. Looking to bridge that ..."
    },
    {
     "id": "b94f288039",
@@ -930,19 +882,19 @@
     "link": "https://www.thestar.com.my/Business/Marketwatch/Stocks?qcounter=KPJ",
     "source": "The Star",
     "site": "www.thestar.com.my",
-    "date": "2026-12-09T10:03:00+00:00",
+    "date": "2026-12-09T13:53:00+00:00",
     "lang": "en",
     "summary": "Stock overview for KPJ HEALTHCARE BHD (KPJ, 5878) on Bursa Malaysia including stock price, stock chart, shareholding changes, company news, key ratios, and fundamentals."
    },
    {
-    "id": "9ed70132b0",
-    "title": "KPJ Healthcare opens first cancer CoE at Johor Specialist Hospital in Malaysia",
-    "link": "https://www.biospectrumasia.com/news/30/28770/kpj-healthcare-opens-first-cancer-coe-at-johor-specialist-hospital-in-malaysia.html",
-    "source": "biospectrumasia.com",
-    "site": "www.biospectrumasia.com",
-    "date": "2026-12-08T16:01:00+00:00",
+    "id": "b35c3b7741",
+    "title": "COMMENT | Private hospitals profit, public suffers",
+    "link": "https://www.malaysiakini.com/columns/890727-comment-private-hospitals-profit-public-suffers",
+    "source": "Malaysiakini",
+    "site": "www.malaysiakini.com",
+    "date": "2026-12-08T05:01:00+00:00",
     "lang": "en",
-    "summary": "Cancer CoE will contribute to the development of an integrated oncology service line across KPJ Healthcare's network of 29 hospitals KPJ Healthcare Berhad, Malaysia's largest private hospital network ..."
+    "summary": "Middle-class folks who don’t want to be impoverished by private healthcare go to overloaded government hospitals. But these are underfunded, leading to a shortage of doctors and longer waiting times."
    },
    {
     "id": "d48525f2f3",
@@ -1000,7 +952,7 @@
     "link": "https://www.businesstoday.com.my/2026/12/07/prime-minister-instructs-moh-to-monitor-private-healthcare-charges-amid-rising-medical-costs/",
     "source": "BusinessToday",
     "site": "www.businesstoday.com.my",
-    "date": "2026-12-06T16:00:00+00:00",
+    "date": "2026-12-06T18:27:00+00:00",
     "lang": "en",
     "summary": "Prime Minister Datuk Seri Anwar Ibrahim has instructed the Ministry of Health (MOH) to closely monitor medical fees charged by private healthcare service providers, ..."
    },
@@ -1043,348 +995,438 @@
     "date": "2026-12-02T04:01:00+00:00",
     "lang": "en",
     "summary": "Second Finance Minister Datuk Seri Amir Hamzah Azizan says Putrajaya is acting on Public Accounts Committee recommendations to curb rising medical costs, while also studying EPF Akaun Sejahtera withdr ..."
-   },
-   {
-    "id": "849b1b1564",
-    "title": "Healthcare gets more expensive",
-    "link": "https://www.klsescreener.com/v2/news/view/1838129/healthcare-gets-more-expensive",
-    "source": "KLSE Screener",
-    "site": "www.klsescreener.com",
-    "date": "2026-12-01T04:11:00+00:00",
-    "lang": "en",
-    "summary": "Medical insurance costs in Malaysia are projected to surge 14.7% in 2027, more than seven times the expected general inflation rate."
-   },
-   {
-    "id": "be9d54e937",
-    "title": "Malaysia’s medical benefit costs set to rise 14.7% in 2027 as healthcare use drives claims growth",
-    "link": "https://hrsea.economictimes.indiatimes.com/news/employee-experience/malaysias-medical-benefit-costs-set-to-rise-14-7-in-2027-as-healthcare-use-drives-claims-growth/136307021",
-    "source": "ET HRSEA",
-    "site": "hrsea.economictimes.indiatimes.com",
-    "date": "2026-11-30T15:30:00+00:00",
-    "lang": "en",
-    "summary": "Explore the expected 14.7% rise in medical benefit costs in Malaysia by 2027, driven by increased healthcare utilization and chronic diseases. Discover insights into the challenges for employers and ..."
-   },
-   {
-    "id": "683856393f",
-    "title": "Malaysia faces 14.7pct medical cost surge as healthcare claims climb",
-    "link": "https://www.klsescreener.com/v2/news/view/1837676/Malaysia_faces_14_7pct_medical_cost_surge_as_healthcare_claims_climb",
-    "source": "KLSE Screener",
-    "site": "www.klsescreener.com",
-    "date": "2026-11-30T03:19:00+00:00",
-    "lang": "en",
-    "summary": "Malaysia’s cost of medical health benefits is projected to increase by 14.7 per cent in 2027, up from 14.3 per cent this year, as rising healthcare utilisation, chronic diseases and private healthcare ..."
    }
   ],
   "energy": [
    {
-    "id": "1f099964de",
-    "title": "SpaceX星链移动获低频谱 三大运营商联手阻挠",
-    "link": "https://cfi.net.cn/p20261209001610.html",
-    "source": "中财网",
-    "site": "cfi.net.cn",
-    "date": "2026-12-09T11:11:00+00:00",
+    "id": "41455fec33",
+    "title": "马斯克一周4次为梁杰财发声，总募款已超1000万美元",
+    "link": "https://news.ifeng.com/c/8yjglKEsLn7",
+    "source": "凤凰网资讯频道",
+    "site": "news.ifeng.com",
+    "date": "2026-12-10T01:05:00+00:00",
     "lang": "zh",
-    "summary": "特别提示：近日有不法分子假借中财网的名义并伪造来电号码进行'荐股分成'、'合作炒股'、'老师指导'、'私募基金'等诈骗活动，中财网从未开展此类业务，也从未设立异地分公司，请广大用户提高警惕，防止受骗。在购买、续费任何中财网产品时，请务必致电中财网核实。中财网官方唯一总机：027-8576-8600 ..."
+    "summary": "美国福克斯新闻报道，目前已有超13万笔、1000万美元的资金涌入为梁杰财（Jacky Liang）家人设立的GoFundMe筹款平台，奥运冠军谷爱凌、演员杨紫琼等多位名人参与捐款。 10日，马斯克再次转发梁杰财相关报道，为梁杰财发声。报道指出“他们试图将谋杀案变成在地铁多加几个警察的故事”，马斯克评价：“说得好。” ..."
    },
    {
-    "id": "3cbcdcc418",
-    "title": "马斯克的千亿芯片梦，正迎来最艰难时刻",
-    "link": "https://m.36kr.com/p/4104824295982852",
-    "source": "36氪",
-    "site": "m.36kr.com",
-    "date": "2026-12-09T10:31:00+00:00",
-    "lang": "zh",
-    "summary": "造芯的摊子越铺越大，资金和产能却越来越难凑齐。 12月3日，马斯克在特斯拉年度股东大会上重申了超级晶圆厂Terafab的远期规划。Terafab由特斯拉与SpaceX在今年3月联合发起，目标是2032年后实现每月100万片12英寸晶圆产能，长期总投入超过1000亿美元。仅仅四天后的12月7日，两家公司分别向美国证券交易委员会提交8-K文件，宣布终止合并谈判。当天特斯拉股价下跌10.36%，市值缩水 ..."
-   },
-   {
-    "id": "1b25b884ec",
-    "title": "马斯克一个月4次点赞中国，刺痛了谁？",
-    "link": "https://k.sina.com.cn/article_3214158792_bf942bc801903o6ic.html",
-    "source": "k",
-    "site": "k.sina.com.cn",
-    "date": "2026-12-09T10:30:00+00:00",
-    "lang": "zh",
-    "summary": "“中国真的很了不起！”12月9日，马斯克在社交平台转发了一条有关中美太阳能发展对比数据的帖文，称赞中国太阳能发电装机容量的增长，呼吁美国也加快发展步伐。这已经是马斯克在最近的一个月内，第4次公开点赞中国。就像他在深圳APEC期间所说，他是 ..."
-   },
-   {
-    "id": "08a5dd8214",
-    "title": "马斯克也谈不成生意！特斯拉与SpaceX合并告吹",
-    "link": "https://www.sohu.com/a/1112485346_115318",
-    "source": "搜狐",
-    "site": "www.sohu.com",
-    "date": "2026-12-09T09:13:00+00:00",
-    "lang": "zh",
-    "summary": "这次，马斯克也没能把自己的两家公司撮合到一起。 12月8日消息，特斯拉与SpaceX已正式终止潜在合并谈判。当地时间12月7日，两家公司分别向美国证券交易委员会（SEC）提交文件，确认双方未能就估值及其他交易条款达成一致。 持续近两个月的合并谈判，最后卡在线上，为此次交易设立的董事会特别委员会也随之解散，双方聘请的顾问团队停止相关工作。 消息公布后，特斯拉股价应声下跌。当地时间12月7日，特斯拉收 ..."
-   },
-   {
-    "id": "dad279ddf4",
+    "id": "8e5154b23d",
     "title": "马斯克的世纪合并，死在自己人手里",
-    "link": "https://finance.sina.cn/2026-12-09/detail-inkcpici6371500.d.html?vt=4",
+    "link": "https://finance.sina.com.cn/tech/csj/2026-12-10/doc-inkcqzns9705375.shtml",
     "source": "新浪财经",
-    "site": "finance.sina.cn",
-    "date": "2026-12-09T08:31:00+00:00",
+    "site": "finance.sina.com.cn",
+    "date": "2026-12-09T23:30:00+00:00",
     "lang": "zh",
-    "summary": "原标题：马斯克的世纪合并，死在自己人手里特斯拉向SEC提交了一份8-K文件。文件声明，特斯拉与SpaceX的潜在业务合并谈判终止，董事会特别委员会解散，外部顾问聘用结束。当天特斯拉股价暴跌超过11%，SpaceX 却一度逆势上涨3.5%，随后回落。如果合并成功 ..."
+    "summary": "特斯拉向SEC提交了一份8-K文件。文件声明，特斯拉与SpaceX的潜在业务合并谈判终止，董事会特别委员会解散，外部顾问聘用结束。 当天特斯拉股价暴跌超过11%，SpaceX 却一度逆势上涨3.5%，随后回落。 如果合并成功，那这将是人类企业史上最大的一笔并购，但是现在一切都是空谈。 这场合并的本质，是马斯克想照着巴菲特的伯克希尔，给自己打造一个控股帝国。 他看中的是巴菲特那套以小博大的杠杆玩法， ..."
    },
    {
-    "id": "009b6b2be6",
-    "title": "马斯克称中国太阳能发展令人惊叹、喊话美国加把劲：特斯拉、SpaceX ...",
-    "link": "https://www.ithome.com/1/039/204.htm",
-    "source": "IT之家",
-    "site": "www.ithome.com",
-    "date": "2026-12-09T07:49:00+00:00",
+    "id": "49af6043ba",
+    "title": "马斯克一周4次为梁杰财发声",
+    "link": "https://www.cls.cn/detail/2558342",
+    "source": "财联社",
+    "site": "www.cls.cn",
+    "date": "2026-12-09T20:37:00+00:00",
     "lang": "zh",
-    "summary": "IT之家12 月 9 日消息，特斯拉 CEO 埃隆 · 马斯克今日在 X 上转发一则关于中美太阳能发展对比数据的帖子时称中国“令人惊叹”，美国需要在多个领域加快追赶，其中太阳能尤为关键。 马斯克表示，特斯拉和 SpaceX 正分别朝着每年 100GW 的太阳能产能目标推进。虽然这一规模与中国约 1500GW 的太阳能产能相比仍有较大差距，但他认为这是美国朝正确方向迈出的重要一步。 原帖用户 @XF ..."
+    "summary": "12月10日，马斯克再次转发梁杰财相关报道，为梁杰财发声。报道指出“他们试图将谋杀案变成在地铁多加几个警察的故事”，马斯克评价：“说得好。”据东西问，这已是马斯克一周以来第四次为梁杰财发声。 美国纽约华人厨师梁杰财在地铁被殴打身亡后，其家属发起的网络募款活动持续获得国际社会关注。美国福克斯新闻报道，目前已有超13万笔、1000万美元的资金涌入为梁杰财（Jacky Liang）家人设立的GoFund ..."
    },
    {
-    "id": "32a90f4eb9",
-    "title": "价值3.5万亿美元！SpaceX和特斯拉合并告吹，马斯克也束手无策",
-    "link": "https://news.qq.com/rain/a/20261209A0BDUP00",
-    "source": "腾讯网",
-    "site": "news.qq.com",
-    "date": "2026-12-09T07:01:00+00:00",
+    "id": "51c8b8fe0a",
+    "title": "合并谈崩了，xAI和特斯拉的AI合作会受影响吗？",
+    "link": "https://cj.sina.com.cn/articles/view/9024031781/219dfcc25072029pcu",
+    "source": "cj",
+    "site": "cj.sina.com.cn",
+    "date": "2026-12-09T19:42:00+00:00",
     "lang": "zh",
-    "summary": "12月7日，特斯拉和SpaceX分别向美国证券交易委员会提交文件，确认了一件事，即两家公司就潜在合并进行了一个多月的讨论，最终终止。双方给出的理由很直接，就是估值以及其他的交易条款没有谈拢。特斯拉为这件事成立的特别委员会随即解散，相关顾问也停止受聘；SpaceX同样结束评估，并表示将继续执行独立发展战略。 这就意味着，马斯克旗下两家明星企业还没有合并、换股或者资产整合。市场之前所说的3.5万亿美元 ..."
+    "summary": "合并谈崩的消息出来后，很多人第一反应是：那xAI和特斯拉的AI合作会不会跟着黄？其实这个担心有点把“资本层面的合并”和“业务层面的合作”混为一谈了。先理清楚基本关系：xAI是今年2月被SpaceX收购的，现在属于SpaceX旗下的AI业务板块。"
    },
    {
-    "id": "866c2c5462",
-    "title": "都在马斯克旗下，“史上最大合并案”告吹",
-    "link": "https://mil.sina.cn/2026-12-09/detail-inkcpiaq5631859.d.html?vt=4",
-    "source": "新浪军事",
-    "site": "mil.sina.cn",
-    "date": "2026-12-09T06:48:00+00:00",
-    "lang": "zh",
-    "summary": "美国亿万富翁马斯克旗下两大巨头——特斯拉公司与太空探索技术公司（SpaceX）已终止合并谈判。美国《华尔街日报》7日报道称，这笔交易若达成，将成为史上规模最大的合并案。马斯克10月对外透露，两家公司的董事会正在探讨合并事宜。从表面业务看，SpaceX和特斯拉似 ..."
-   },
-   {
-    "id": "4c359f7d95",
-    "title": "看完中美太阳能数据，马斯克喊话美国：该加把劲了",
-    "link": "https://tech.ifeng.com/c/8yiOywtAdYS",
+    "id": "053701c01e",
+    "title": "段永平：大家都是普通人，除了马斯克",
+    "link": "https://tech.ifeng.com/c/8yk24pqwnR7",
     "source": "凤凰网科技",
     "site": "tech.ifeng.com",
-    "date": "2026-12-09T06:44:00+00:00",
+    "date": "2026-12-09T16:17:00+00:00",
     "lang": "zh",
-    "summary": "凤凰网科技讯 12月9日，特斯拉CEO埃隆·马斯克在社交平台X转发中美太阳能发展数据时表示，中国“确实令人惊叹”，美国需要在多个领域加快追赶，其中太阳能尤其关键。 马斯克称，特斯拉与SpaceX正分别朝着每年100吉瓦的产能目标推进。与他提到的中国每年约1500吉瓦产能相比，这一规模仍存在较大差距，但已是朝正确方向迈出的重要一步。"
+    "summary": "凤凰网科技讯（编辑/云飞） 12月10日，段永平在社交平台回复网友提问时表示，在i茅台上买茅台的未必就是所谓的“有钱人”。段永平认为这类群体绝大部分都是中产，足够有钱但未必就是所谓的“有钱人”。 随后有网友把这类消费者称为\"有点钱的普通人\"。段永平回应：“其实大家都是普通人，除了马斯克。” 据了解，这场讨论源于一位网友的提问：“哪个有钱人不想搞点茅台？或者说随着收入的增长，搞点茅台哪怕不喝，也是一 ..."
    },
    {
-    "id": "18c9913293",
-    "title": "特斯拉与SpaceX终止合并谈判，马斯克当日账面浮亏约3882亿元，分析师 ...",
-    "link": "https://news.qq.com/rain/a/20261209A0B43800",
-    "source": "腾讯网",
-    "site": "news.qq.com",
-    "date": "2026-12-09T06:41:00+00:00",
+    "id": "413d0a7eac",
+    "title": "马斯克再点赞中国光伏：真了很不起！",
+    "link": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcqvet3764886.shtml",
+    "source": "新浪财经",
+    "site": "finance.sina.com.cn",
+    "date": "2026-12-09T16:00:00+00:00",
     "lang": "zh",
-    "summary": "美东时间12月7日收盘，特斯拉（TSLA.O）与SpaceX（SPCX）双双收跌。 其中，特斯拉（TSLA.O）放量大跌10.36%至368.12美元，市值降至1.46万亿美元，单日市值缩水约1681亿美元（约合人民币1.12万亿元，汇率按照6.67计算，下同）。SpaceX同样跌2.89%，收报128.2美元，其总市值降至1.74万亿美元，缩水约517亿美元（约合人民币3448亿元）。 一夜之间 ..."
+    "summary": "当地时间12月8日，埃隆·马斯克在社交平台X转发中美太阳能装机对比帖文并配文点评，“中国真的很了不起！ 我们需要在美国的很多领域奋起直追，太阳能尤其关键。 特斯拉和 SpaceX 各自正朝着每年 100GW 的产能目标建设。这仍远低于中国约每年1500GW 的产能，但这是朝着正确方向迈出的重要一步。” 通过马斯克转发的原帖数据显示，2026年前9个月中国新增光伏装机约为美国5倍，累计装机约为美国5 ..."
    },
    {
-    "id": "b723bf36f5",
-    "title": "特斯拉与SpaceX酝酿史上最大合并！马斯克被逼卖掉上海超级工厂？",
-    "link": "https://news.qq.com/rain/a/20261209A0AD3M00",
-    "source": "腾讯网",
-    "site": "news.qq.com",
-    "date": "2026-12-09T05:47:00+00:00",
+    "id": "b788d32f9b",
+    "title": "SpaceX首席财务官谈终止合并：核心卡在估值，2029年要往太空搬算力",
+    "link": "https://finance.sina.com.cn/stock/t/2026-12-09/doc-inkcqeie6812271.shtml",
+    "source": "新浪财经",
+    "site": "finance.sina.com.cn",
+    "date": "2026-12-09T15:50:00+00:00",
     "lang": "zh",
-    "summary": "12月7日，马斯克旗下两家公司的世纪合并计划突然踩下了刹车。特斯拉和SpaceX分别向美国证券交易委员会提交文件，正式确认双方已经终止潜在合并谈判。此前还在讨论如何把电动汽车、人工智能、火箭和卫星通信整合到一起，如今却连交易价格都没能谈拢。 这件事最值得关注的，不是两家巨头没有合并，而是一个原本被推到聚光灯下的问题，即特斯拉在中国的上海超级工厂是否会因此受到出售压力呢？现在谈判已经结束，该怎样看待 ..."
+    "summary": "SpaceX正在加速从火箭发射和卫星通信公司，向覆盖AI算力、太空数据中心和无线网络的综合基础设施运营商转型。随着星舰复用和算力建设提速，太空基础设施正成为公司下一阶段的重要增长方向。 当地时间12月8日下午，富国银行第10届TMT峰会在加州兰乔帕洛斯弗迪斯举行。SpaceX首席财务官兼秘书布雷特·约翰逊（Bret Johnsen）出席主题对谈，回顾公司上市半年来的战略进展，并谈及与特斯拉终止合并 ..."
    },
    {
-    "id": "0620fb81ee",
-    "title": "SpaceX终止与特斯拉合并评估 估值分歧成关键",
-    "link": "https://www.sohu.com/a/1112650167_362225",
+    "id": "3aeb739013",
+    "title": "马斯克商业帝国合并黄了，特斯拉压力更大，得证明自己单干也能行",
+    "link": "https://www.sohu.com/a/1112871600_122660428",
     "source": "搜狐",
     "site": "www.sohu.com",
-    "date": "2026-12-09T04:12:00+00:00",
+    "date": "2026-12-09T15:15:00+00:00",
     "lang": "zh",
-    "summary": "当地时间12月8日下午，富国银行第10届TMT峰会在加州兰乔帕洛斯弗迪斯举行。SpaceX首席财务官兼秘书布雷特·约翰逊出席主题对谈，回顾公司上市半年来的战略进展，并回应与特斯拉终止合并评估、星舰复用和AI算力布局等话题。 围绕与特斯拉终止潜在合并评估，约翰逊确认，双方未能就估值弥合分歧，是评估结束的核心原因。但他表示，这不会影响两家公司的合作，未来仍可能在Starlink与Cybercab结合、 ..."
+    "summary": "据纽约邮报12月9日报道，传出数月的太空探索技术公司与特斯拉合并谈判，已于12月7日正式宣告终止。据华尔街日报报道，这场本将成为史上最大规模的公司合并，最终卡在估值分歧上， 叫停交易的并非监管者，而是特斯拉股东的要价。 特斯拉当天向美国证券交易委员会提交的文件显示，两家由埃隆·马斯克执掌的公司“在估值等方面”未能达成协议。特斯拉表示， 负责评估合并的特别委员会已经解散，顾问团队的聘用合同也已终止。"
    },
    {
-    "id": "ff283b755f",
-    "title": "马斯克表示将向梁杰财捐款；15岁女嫌疑人面带微笑出庭，向旁听席 ...",
-    "link": "https://news.qq.com/rain/a/20261209A088FJ00",
-    "source": "腾讯网",
-    "site": "news.qq.com",
-    "date": "2026-12-09T03:12:00+00:00",
-    "lang": "zh",
-    "summary": "当地时间12月7日，中国公民梁杰财在美遇袭身亡案中的13岁和15岁嫌疑人在布鲁克林家庭法院出庭。据现场旁听记者描述，其中15岁女嫌疑人进入法庭时面带微笑，并向旁听席上的家人挥手，包括她的母亲、姐妹和表亲，而另一名13岁男嫌疑人的家人没有出现在旁听席上，但其兄弟通过电话连线听取了庭审过程。当地时间12月7日，美国纽 ..."
-   },
-   {
-    "id": "5815aedae7",
-    "title": "马斯克称AI奇点已到来：未来10年有望迎来“全民极致高收入”",
-    "link": "https://news.zhibo8.com/game/2026-12-09/6b18c27d01ad7native.htm",
-    "source": "直播吧新闻频道",
-    "site": "news.zhibo8.com",
-    "date": "2026-12-09T02:52:00+00:00",
-    "lang": "zh",
-    "summary": "特斯拉和SpaceX首席执行官马斯克在近日接受采访时，围绕人工智能(AI)、机器人、美国财政、自动驾驶、太空探索等话题发表了一系列颇具争议的观点。 马斯克认为，人类实际上已经进入AI奇点时代，未来10至15年全球机器人数量可能达到数十亿，AI的智能水平也将远超人类总和。他甚至预测，得益于AI和机器人技术的发展，未来5至10年人类有望迎来所谓的“全民极致高收入”。 不过，在描绘技术革命带来的富足前景 ..."
-   },
-   {
-    "id": "6423e2c555",
-    "title": "马斯克一个月4次公开点赞中国：中国真是太棒了，美国需要在很多 ...",
-    "link": "https://www.sohu.com/a/1112298504_121300363",
+    "id": "91a639dda6",
+    "title": "特斯拉FSD入华这张“饼”，马斯克还得“画”下去",
+    "link": "https://www.sohu.com/a/1112837012_123041922",
     "source": "搜狐",
     "site": "www.sohu.com",
-    "date": "2026-12-09T02:41:00+00:00",
+    "date": "2026-12-09T13:54:00+00:00",
     "lang": "zh",
-    "summary": "据中国新闻社东西问报道，当地时间8日，埃隆·马斯克在社交媒体平台发帖点赞中国，直言“中国真是太棒了”，并称美国需要“在很多领域迎头赶上”，而太阳能“尤其关键”。马斯克转发了一则帖文，帖文内容介绍道：“尽管今年中国太阳能装机量大幅放缓，但2026年前九个月，中国新增太阳能发电装机容量几乎是美国的5倍。” 这已是马斯克近期多次公开称赞中国。 据此前报道，12月4日，马斯克在公司2026年度股东大会提问 ..."
+    "summary": "又到岁末，特斯拉FSD入华这件反复被提起的事，再次走到台前。当地时间12月3日，特斯拉在奥斯汀召开年度股东大会。 谈及欧盟市场，马斯克给出相对明确的预期，认为FSD有望在当月拿到全境批准。说到中国市场，他只用了“希望”这个说法。多数媒体转述时也注意到，其表态带有巨大的不确定性。 熟悉这件事的老车主并不陌生，特斯拉此前多次给出时间预期。去年股东大会提到“（2026年）二三月”，今年1月达沃斯论坛曾给 ..."
    },
    {
-    "id": "5434ea38f4",
-    "title": "SpaceX-Tesla merger talks end, Democrats threaten Musk investigations",
-    "link": "https://cryptobriefing.com/spacex-tesla-merger-talks-end-democrats-threaten-musk-investigations/",
-    "source": "Crypto Briefing",
-    "site": "cryptobriefing.com",
-    "date": "2026-12-09T12:01:00+00:00",
-    "lang": "en",
-    "summary": "The formal end of merger talks and the specter of political investigations appear consistent with scenarios where the merger is further delayed or abandoned altogether. The announcement of ..."
+    "id": "fbeb862e40",
+    "title": "马斯克呼吁废除欧盟，鲁比奥：针对美国网民的审查时代结束了",
+    "link": "https://www.sohu.com/a/1112836025_122986145",
+    "source": "搜狐",
+    "site": "www.sohu.com",
+    "date": "2026-12-09T13:53:00+00:00",
+    "lang": "zh",
+    "summary": "12月5日，马斯克在社交平台X上公开呼吁“废除欧盟”。次日，美国国务卿鲁比奥对此作出回应，他的原话是：“针对美国网民的网络审查时代已经结束了。” 这番表态的直接导火索，是12月初欧盟依据《数字服务法》对X平台开出的1.2亿欧元罚单，理由是违反内容审核与透明度义务。马斯克那句“废除欧盟”更多是情绪宣泄，毕竟一个企业家无权解散27国联盟，但这句狠话精准踩中了美国科技巨头长期被欧洲规则卡脖子的怨气。 鲁 ..."
    },
    {
-    "id": "4ffe09d9cb",
-    "title": "Musk Says Bill Gates Is Still Shorting Tesla: What He Said and What We Know",
-    "link": "https://aroundprague.cz/en/news/economy/musk-says-bill-gates-is-still-shorting-tesla-what-he-said-and-what-we-know",
-    "source": "Around Prague",
-    "site": "aroundprague.cz",
-    "date": "2026-12-09T11:53:00+00:00",
-    "lang": "en",
-    "summary": "Musk confirmed leaked 2022 texts about Bill Gates's Tesla short on X. What was said, Gates's response, how shorting works, and what remains unverified."
+    "id": "3fbe0d6a43",
+    "title": "马斯克旗下AI数据中心临时发电污染，太空卫星都测到了",
+    "link": "https://tech.ifeng.com/c/8yjs0YWgdsp",
+    "source": "凤凰网科技",
+    "site": "tech.ifeng.com",
+    "date": "2026-12-09T13:49:00+00:00",
+    "lang": "zh",
+    "summary": "SpaceXSI 表示，已将厂址接入田纳西河谷管理局电网，并开始向配备现代排放控制装置的永久涡轮机过渡，但临时涡轮机仍在提供多少电力尚不明确。南哈文市长称，现场正陆续关停临时涡轮机，仅保留 21 台，到 12 月底只有约 12 台移动涡轮机运行。"
    },
    {
-    "id": "879418c775",
-    "title": "Elon Musk controls too much | Letter",
-    "link": "https://www.pressherald.com/2026/12/09/elon-musk-controls-too-much-letter/",
-    "source": "The Portland Press Herald",
-    "site": "www.pressherald.com",
-    "date": "2026-12-09T11:32:00+00:00",
-    "lang": "en",
-    "summary": "There is a comedic script where people are trapped between two automatic doors and cannot find their way out. People stand around watching, not taking action to help the conundrum. As a country, we ..."
+    "id": "b093c1b2db",
+    "title": "马斯克造火箭真是一点不怕抄，星舰裸装直接公路转运，不藏图纸",
+    "link": "https://www.sohu.com/a/1112829433_122381950",
+    "source": "搜狐",
+    "site": "www.sohu.com",
+    "date": "2026-12-09T13:41:00+00:00",
+    "lang": "zh",
+    "summary": "高科技领域，保密如同金库般森严，任何细节都可能被视为核心机密。然而，SpaceX的星舰助推器却横空出世，以一种近乎坦荡的姿态，毫无遮掩地在路上转运，结构接口清晰可见，仿佛在宣告着一种全新的航天游戏规则。 这种反差，引人深思，也让我们不得不重新审视传统航天企业奉行的严密保卫战略。 作为星舰第三代超重型助推器B24的一部分，它被小心翼翼地装载在专门的运输船上，前往佛罗里达。大约一周后，这艘助推器将抵达 ..."
    },
    {
-    "id": "5ab4ee5bc9",
-    "title": "Elon Musk Makes a Promise to Family of Slain NYC Subway Victim",
-    "link": "https://www.yahoo.com/news/us/articles/elon-musk-makes-promise-family-193028358.html",
-    "source": "Yahoo",
-    "site": "www.yahoo.com",
-    "date": "2026-12-09T11:30:00+00:00",
-    "lang": "en",
-    "summary": "Elon Musk has pledged to support the family of Liang Jie Cai, known as Jacky, a 42-year-old New York City chef who died following a Brooklyn subway attack. The billionaire responded to a fundraising ..."
+    "id": "3bcf54cdf0",
+    "title": "[中国新闻]马斯克转发中美太阳能发展对比帖文 称“中国很了不起”",
+    "link": "https://tv.cctv.com/2026/12/09/VIDEnQFbODpfk0YsyFD73tf9261209.shtml",
+    "source": "央视网",
+    "site": "tv.cctv.com",
+    "date": "2026-12-09T13:30:00+00:00",
+    "lang": "zh",
+    "summary": "马斯克转发中美太阳能发展对比帖文，称“中国很了不起”。"
    },
    {
-    "id": "9567372981",
-    "title": "Tesla adds Grok to Intel Model 3 and Model Y; requests run on xAI cloud servers, not car chips",
-    "link": "https://www.msn.com/en-us/technology/tech-companies/tesla-adds-grok-to-intel-model-3-and-model-y-requests-run-on-xai-cloud-servers-not-car-chips/ar-AA2jde0F",
-    "source": "Tech Times",
-    "site": "www.msn.com",
-    "date": "2026-12-09T11:25:19+00:00",
-    "lang": "en",
-    "summary": "Tesla Grok on Intel Model 3 and Model Y is coming in the 2026 Holiday Update that Tesla announced December 8. Grok sends requests to xAI cloud servers, so the Intel chip is not running the language ..."
+    "id": "8ac9ec03ec",
+    "title": "马斯克一周4次为梁杰财发声，美媒指出：他们试图将谋杀案变成在 ...",
+    "link": "https://www.163.com/news/article/LDPK3GAS0001899O.html",
+    "source": "网易",
+    "site": "www.163.com",
+    "date": "2026-12-09T13:24:00+00:00",
+    "lang": "zh",
+    "summary": "马斯克一周4次为梁杰财发声，美媒指出：他们试图将谋杀案变成在地铁多加几个警察的故事，马斯克评价“说得好”,马斯克,梁杰,梁杰财,谋杀案,说得好,杨紫琼 ..."
    },
    {
-    "id": "a8bd2641c1",
-    "title": "Lewis Hamilton Hits Back at Elon Musk for Calling Him a ‘Hypocrite’ Over Gaza Comments",
-    "link": "https://people.com/lewis-hamilton-hits-back-at-elon-musk-for-calling-him-a-hypocrite-12360719",
-    "source": "People",
-    "site": "people.com",
-    "date": "2026-12-09T11:07:00+00:00",
-    "lang": "en",
-    "summary": "The race car driver first alluded to the billionaire in comments he made to the media last week ahead of the Formula 1 season finale Max Cisotti/Dave Benett/Getty; Kevin Mazur/MG22/Getty Lewis ..."
+    "id": "3828137e99",
+    "title": "马斯克升级AI愿景，未来人人都能过得比现在亿万富翁还好",
+    "link": "https://www.sohu.com/a/1112816485_114760",
+    "source": "搜狐",
+    "site": "www.sohu.com",
+    "date": "2026-12-09T13:13:00+00:00",
+    "lang": "zh",
+    "summary": "IT之家 12 月 10 日消息，科技媒体 Business Insider 昨日（12 月 9 日）发布博文，报道称全球首富埃隆 · 马斯克（Elon Musk）再度“升级”他对 AI 时代的预测， 称未来将告别“全民高收入”（universal high income），迎来“全民巨额收入”（universal epic income）。"
    },
    {
-    "id": "67c29aaf4a",
-    "title": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)",
-    "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos",
-    "source": "Space.com",
-    "site": "www.space.com",
-    "date": "2026-12-09T11:00:00+00:00",
-    "lang": "en",
-    "summary": "SpaceX is shipping a Super Heavy booster from its Starbase site in South Texas to Florida ahead of the company's first Starship launch from the Space Coast, which is targeted for January 2027. The ..."
-   },
-   {
-    "id": "ea7444190c",
-    "title": "Elon Musk says monarchy is 'starting to look better all the time' after claiming democratic wins may 'end democracy'",
-    "link": "https://www.msn.com/en-ca/news/other/elon-musk-says-monarchy-is-starting-to-look-better-all-the-time-after-claiming-democratic-wins-may-end-democracy/ar-AA2jdHu1",
-    "source": "OK Magazine",
-    "site": "www.msn.com",
-    "date": "2026-12-09T10:55:01+00:00",
-    "lang": "en",
-    "summary": "Elon Musk said in a December podcast interview that monarchy may be the way to go after his October warnings that Democratic election victories would bring \"the end of democracy.\" During an episode of ..."
-   },
-   {
-    "id": "dde583a60e",
-    "title": "Elon Musk revives Bill Gates feud, confirms $500 million Tesla short bet",
-    "link": "https://www.geo.tv/latest/694475-elon-musk-revives-bill-gates-feud-confirms-500-million-tesla-short-bet",
-    "source": "Geo News",
-    "site": "www.geo.tv",
-    "date": "2026-12-09T10:31:00+00:00",
-    "lang": "en",
-    "summary": "Elon Musk is back at odds with Bill Gates, confirming a text conversation that took place in 2022, where the billionaire admitted having a $500 million short position on Tesla.Yep, that's real, wrote ..."
-   },
-   {
-    "id": "aa89649fe8",
-    "title": "SpaceX CFO Calls Major U.S. Carriers a “Cartel” Blocking Starlink Mobile",
-    "link": "https://finance.yahoo.com/technology/articles/spacex-cfo-calls-major-u-183132809.html",
+    "id": "0fc463ada9",
+    "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-says-spacex-may-074236427.html",
     "source": "Yahoo Finance",
     "site": "finance.yahoo.com",
-    "date": "2026-12-09T10:31:00+00:00",
+    "date": "2026-12-10T01:25:00+00:00",
     "lang": "en",
-    "summary": "SpaceX CFO called major U.S. carriers a cartel blocking Starlink Mobile, a planned satellite-terrestrial wireless network targeting launch in early 2028."
+    "summary": "Jonas said rebuilding the lead could take years, though just over half the clients he spoke with saw a possible deal within 12 months."
    },
    {
-    "id": "d81690add1",
-    "title": "SpaceX Starship SN11 completes static fire before test flight",
-    "link": "https://www.msn.com/en-us/news/other/spacex-starship-sn11-completes-static-fire-before-test-flight/vi-AA2jdEBu",
-    "source": "Marcus House",
+    "id": "99d53e2342",
+    "title": "Obama Says Musk, Altman Really Fear AI Could Really Destroy Humanity",
+    "link": "https://www.ndtv.com/world-news/obama-says-musk-altman-really-fear-ai-could-really-destroy-humanity-12444164",
+    "source": "NDTV",
+    "site": "www.ndtv.com",
+    "date": "2026-12-10T01:07:00+00:00",
+    "lang": "en",
+    "summary": "Obama said Musk was not the only tech leader who warned him about dangers of AI. OpenAI CEO Sam Altman too met Obama, he recalled, after he left office in 2016."
+   },
+   {
+    "id": "6e6f804553",
+    "title": "Elon Musk has a serious warning for all Americans on the economy",
+    "link": "https://www.thestreet.com/economy/elon-musk-serious-economic-warning-for-americans",
+    "source": "TheStreet",
+    "site": "www.thestreet.com",
+    "date": "2026-12-10T01:03:00+00:00",
+    "lang": "en",
+    "summary": "Elon Musk has spent much of the year warning that the U.S. is heading for bankruptcy. Now he says the fallout could go well beyond a financial crisis, warning of a “total societal collapse” unless ..."
+   },
+   {
+    "id": "e5ee4f0839",
+    "title": "Barack Obama recalls Elon Musk’s 2015 AI warning. 'It will destroy humanity'",
+    "link": "https://www.msn.com/en-in/money/general/barack-obama-recalls-elon-musk-s-2015-ai-warning-it-will-destroy-humanity/ar-AA2jfeYE",
+    "source": "The Print",
     "site": "www.msn.com",
-    "date": "2026-12-09T10:11:29+00:00",
+    "date": "2026-12-09T23:07:03+00:00",
     "lang": "en",
-    "summary": "This video checks progress at SpaceX's Boca Chica site, showing Starship SN11's successful static fire, the installation of flight termination system hardware, and a Raptor engine swap ahead of a ..."
+    "summary": "New Delhi: More than a decade before artificial intelligence became a global race involving technology companies and governments, Elon Musk warned former United States president Barack Obama that the ..."
    },
    {
-    "id": "1fa5bb1f75",
-    "title": "Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/muslim-activist-sues-elon-musks-xai-over-deepfakes-removing-hijab",
-    "source": "Al Jazeera",
-    "site": "www.aljazeera.com",
-    "date": "2026-12-09T10:02:00+00:00",
+    "id": "89b26d0af0",
+    "title": "What I learned about tasks to delegate to AI and tasks that are impossible after paying $6.75 to have Grok Bot conduct one investigation",
+    "link": "https://note.com/kakumitsu/n/n2d4650a885c9?hl=en",
+    "source": "note",
+    "site": "note.com",
+    "date": "2026-12-09T23:00:00+00:00",
     "lang": "en",
-    "summary": "Activist Amani Al-Khatahtbeh is suing Elon Musk’s xAI and X Corp after Grok generated deepfakes of her without hijab."
+    "summary": "Note: This article is based on information as of August 2026.The night I thought, 'Maybe I can put everything on this'This is crazy, crazy, crazy.The moment I touched Grok Bot, I seriously thought ..."
    },
    {
-    "id": "56e6380fc4",
-    "title": "Musk confirms Bill Gates really held a $500 million short against Tesla",
-    "link": "https://www.msn.com/en-us/money/general/musk-confirms-bill-gates-really-held-a-500-million-short-against-tesla/ar-AA2jdn0W",
-    "source": "Idaho Learning News",
+    "id": "5a1de86e7d",
+    "title": "Elon Musk’s SpaceX-Tesla merger runs into $1 trillion wall as Adam Jonas flags 2028 election risk",
+    "link": "https://www.msn.com/en-us/news/other/elon-musk-s-spacex-tesla-merger-runs-into-1-trillion-wall-as-adam-jonas-flags-2028-election-risk/ar-AA2jeTUw",
+    "source": "Benzinga",
     "site": "www.msn.com",
-    "date": "2026-12-09T09:50:50+00:00",
+    "date": "2026-12-09T21:27:34+00:00",
     "lang": "en",
-    "summary": "Elon Musk said a resurfaced 2022 exchange with Bill Gates was real, renewing attention on Gates’s reported $500 million short position against Tesla."
+    "summary": "Morgan Stanley analyst Adam Jonas said in a new investor note on Wednesday that the failed merger between Space Exploration Technologies Corp. (NASDAQ:SPCX) and Tesla Inc. (NASDAQ:TSLA) faces ..."
    },
    {
-    "id": "b30ec74948",
-    "title": "Obama calls out stark AI warnings of 'pre-MAGA, pre-DOGE' Elon Musk",
-    "link": "https://www.msn.com/en-nz/money/general/obama-calls-out-stark-ai-warnings-of-pre-maga-pre-doge-elon-musk/ar-AA2jcO9x",
+    "id": "2bd1197721",
+    "title": "Zelensky suggests Musk was behind Starlink slowdown",
+    "link": "https://www.msn.com/en-za/news/other/zelensky-suggests-musk-was-behind-starlink-slowdown/ar-AA2jbunC",
     "source": "The Independent",
     "site": "www.msn.com",
-    "date": "2026-12-09T09:31:33+00:00",
+    "date": "2026-12-09T20:58:49+00:00",
     "lang": "en",
-    "summary": "Obama calls out the stark AI warnings of ‘pre-MAGA, pre-DOGE’ Elon Musk - Former President Obama says he received warning from several tech leaders regarding the rise of artificial intelligence ..."
+    "summary": "Musk was behind Starlink slowdown that let Russia breach our air defences, suggests Zelensky - Ukrainian president said restrictions and the lack of clarity around who caused the slowdown is ‘very dan ..."
    },
    {
-    "id": "25efff79ce",
-    "title": "Tesla Model Y L: Up close with the six-seater Musk says could replace the Model Y",
-    "link": "https://topelectricsuv.com/news/tesla/tesla-model-y-l-long-range-awd/",
-    "source": "TopElectricSUV.com",
-    "site": "topelectricsuv.com",
-    "date": "2026-12-09T08:59:00+00:00",
+    "id": "3d6942a30d",
+    "title": "Elon Musk Admits He Rushed Cybercab Deliveries Just to Win Bet Against YouTuber: 'I Hate Losing'",
+    "link": "https://www.ndtv.com/feature/elon-musk-admits-he-rushed-cybercab-deliveries-just-to-win-bet-against-youtuber-i-hate-losing-12442949",
+    "source": "NDTV",
+    "site": "www.ndtv.com",
+    "date": "2026-12-09T20:45:00+00:00",
     "lang": "en",
-    "summary": "The six-seat Tesla Model Y L could become the only Model Y Tesla builds, and we got up close with a Model Y L Premium Long Range AWD in Pearl White Multi-Coat."
+    "summary": "Musk unveiled the Roadster in 2017 amid much fanfare as a performance-oriented EV. The company claimed that the Roadster could accelerate from 0 to 96 kmph in 1.9 seconds with a top speed of 402 kmph ..."
    },
    {
-    "id": "85605b39f5",
-    "title": "湖北下发第三批4.6GW风、光指标：华润、国家能源集团、国家电投等领衔",
-    "link": "https://www.sohu.com/a/1112575272_703050",
-    "source": "搜狐",
-    "site": "www.sohu.com",
-    "date": "2026-12-09T13:03:00+00:00",
+    "id": "401da62126",
+    "title": "SpaceX Starship expected to arrive on Florida's Space Coast this weekend as KSC prepares for launch",
+    "link": "https://www.msn.com/en-us/technology/space-exploration/spacex-starship-expected-to-arrive-on-florida-s-space-coast-this-weekend-as-ksc-prepares-for-launch/ar-AA2jeUT1",
+    "source": "FOX 35 Orlando",
+    "site": "www.msn.com",
+    "date": "2026-12-09T18:23:31+00:00",
+    "lang": "en",
+    "summary": "Florida's Space Coast is preparing for the arrival of SpaceX's Starship, the world's largest rocket, as plans move forward for a potential Florida launch next month."
+   },
+   {
+    "id": "1a53b0b318",
+    "title": "Roughly 1,000 Starlink satellites are headed for the open ocean",
+    "link": "https://www.msn.com/en-gb/technology/general/roughly-1-000-starlink-satellites-are-headed-for-the-open-ocean/ar-AA2jfi3a",
+    "source": "TechRadar",
+    "site": "www.msn.com",
+    "date": "2026-12-09T16:20:00+00:00",
+    "lang": "en",
+    "summary": "SpaceX just introduced a strict continuous ground-contact rule for Starlink — forcing about 1,000 old satellites out of orbit without naming which models failed ..."
+   },
+   {
+    "id": "013818900b",
+    "title": "Elon Musk Calls Bill Gates a 'Scumbag' Over Foreign Aid Criticism and Tesla Short Position",
+    "link": "https://www.yahoo.com/news/politics/articles/elon-musk-calls-bill-gates-001838183.html",
+    "source": "Yahoo",
+    "site": "www.yahoo.com",
+    "date": "2026-12-09T16:00:00+00:00",
+    "lang": "en",
+    "summary": "Gates called that claim \"a horrendous lie\" and said the cuts had blocked access to HIV medication. He also alleged that the wider aid reductions had caused \"hundreds of thousands of deaths\"—a figure ..."
+   },
+   {
+    "id": "1685dad486",
+    "title": "Fact Check: Elon Musk Did NOT Say He Would Give Jacky Liang's Son A Fully Funded College Scholarship And SpaceX Job",
+    "link": "https://www.yahoo.com/news/us/articles/fact-check-elon-musk-did-024342793.html",
+    "source": "Yahoo",
+    "site": "www.yahoo.com",
+    "date": "2026-12-09T16:00:00+00:00",
+    "lang": "en",
+    "summary": "Does a real statement from Elon Musk say he would give Jacky Liang's son a fully funded college scholarship and a job at SpaceX? No, that's not true: There is no evidence Musk made such an offer."
+   },
+   {
+    "id": "67773ceeb6",
+    "title": "Lewis Hamilton addresses Elon Musk feud: ‘That should be the headline’",
+    "link": "https://www.thenews.com.pk/latest/1427060-lewis-hamilton-addresses-elon-musk-feud-that-should-be-the-headline",
+    "source": "The News International",
+    "site": "www.thenews.com.pk",
+    "date": "2026-12-09T16:00:00+00:00",
+    "lang": "en",
+    "summary": "Lewis Hamilton has hi back after Elon Musk called him a “hypocrite” over his comments about child poverty.The debate started after the Formula One driver, 41, spoke about poverty at ..."
+   },
+   {
+    "id": "de6e384a1b",
+    "title": "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035",
+    "link": "https://www.aol.com/articles/heres-5-000-spacex-5-002501000.html",
+    "source": "AOL",
+    "site": "www.aol.com",
+    "date": "2026-12-09T16:00:00+00:00",
+    "lang": "en",
+    "summary": "SpaceX is growing revenue fast while Tesla pushes into robotaxis and energy storage. See how an equal stake in each could grow by the mid-2030s."
+   },
+   {
+    "id": "ac00d3cbeb",
+    "title": "Starlink internet now 50% off – is it time to ditch the NBN?",
+    "link": "https://www.canstar.com.au/news/starlink-half-price-time-to-ditch-the-nbn/",
+    "source": "Canstar",
+    "site": "www.canstar.com.au",
+    "date": "2026-12-09T16:00:00+00:00",
+    "lang": "en",
+    "summary": "If faster, low-lag broadband is at the top of your Christmas wish list, Starlink is currently offering a festive 50% off the monthly price of its satellite internet plans. New customers can score half ..."
+   },
+   {
+    "id": "573276061f",
+    "title": "华电阳江三山岛六海上风电项目今日全容量并网",
+    "link": "https://www.msn.cn/zh-cn/money/%E9%80%9A%E7%94%A8/%E5%8D%8E%E7%94%B5%E9%98%B3%E6%B1%9F%E4%B8%89%E5%B1%B1%E5%B2%9B%E5%85%AD%E6%B5%B7%E4%B8%8A%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E4%BB%8A%E6%97%A5%E5%85%A8%E5%AE%B9%E9%87%8F%E5%B9%B6%E7%BD%91/ar-AA2jfHkq",
+    "source": "北青网",
+    "site": "www.msn.cn",
+    "date": "2026-12-09T22:08:34+00:00",
     "lang": "zh",
-    "summary": "近日，湖北省能源局下发2026年度第三批新能源发电项目指标，规模总计4.6GW。 其中，风电项目47个，规模4.3GW（含新能源百万千瓦基地项目16个，150万千瓦）；光伏项目5个，规模0.3GW（含新能源百万千瓦基地项目1个，10万千瓦）。 业主方面，华润获得风光指标1060MW，排名第一；国家能源集团获得风电指标580MW，排名第二；国家电投获得风电指标500MW。 需要指出的是2025年10 ..."
+    "summary": "今天（10日），华电阳江三山岛六海上风电项目实现全容量并网发电。风场最远端离岸89公里，成为我国当前已并网离岸距离最远的海上风电项目，为我国清洁能源高质量发展注入强劲动能。 项目总装机容量50万千瓦，创新采用全国首个钢混夹层塔筒，搭载16.2兆瓦海上风电机组与直径266米的超大风轮，单台机组风能利用率可达92%以上。同时，依托大数据智能引擎，实现风机智能感知、故障研判与运维协同，推动发电量提升1% ..."
+   },
+   {
+    "id": "e60b731588",
+    "title": "华电阳江三山岛六海上风电项目全容量并网",
+    "link": "https://wap.cj.sina.cn/pc/7x24/5269832",
+    "source": "wap.cj",
+    "site": "wap.cj.sina.cn",
+    "date": "2026-12-09T18:07:00+00:00",
+    "lang": "zh",
+    "summary": "今天（10日），华电阳江三山岛六海上风电项目实现全容量并网发电。风场最远端离岸89公里，成为我国当前已并网离岸距离最远的海上风电项目。项目总装机容量50万千瓦，创新采用全国首个钢混夹层塔筒，搭载16.2兆瓦海上风电机组与直径266米的超大风轮，单台机组风能利用率可达92%以上。华电阳江公司负责人李祥：项目投产后，每年可提供约16亿度绿电，覆盖约70万户家庭全年用电，相当于节约标煤超过50万吨、减排 ..."
+   },
+   {
+    "id": "9e3ba93603",
+    "title": "长丰150兆瓦风电项目完成首次并网发电",
+    "link": "https://news.qq.com/rain/a/20261210A0B7KM00",
+    "source": "腾讯网",
+    "site": "news.qq.com",
+    "date": "2026-12-09T17:56:00+00:00",
+    "lang": "zh",
+    "summary": "12月9日，由省能源集团皖丰长能公司投资建设的长丰风电项目顺利完成首次并网发电。该项目是安徽省2026年度重点工程，也是省能源集团“新能源项目落地攻坚年”重点推进项目。项目总装机150兆瓦，风机采用钢塔、混塔两种塔型，轮毂高度120~140米，叶轮直径200米。项目配套新建1座220千伏升压站，新建61公里集电线路，配套送出 ..."
+   },
+   {
+    "id": "49873403b4",
+    "title": "世界首个350兆瓦级压缩空气储能电站“能储一号”并网发电",
+    "link": "https://news.bjd.com.cn/2026/12/10/12062272.shtml",
+    "source": "news.bjd",
+    "site": "news.bjd.com.cn",
+    "date": "2026-12-09T17:22:00+00:00",
+    "lang": "zh",
+    "summary": "记者从中国能建获悉，世界首个350兆瓦级压缩空气储能电站——“能储一号”山东泰安项目首次并网成功，标志着350兆瓦压缩空气储能全套技术路线成功打通，为我国长时储能工程化、规模化应用提供了工程样本。 压缩空气储能电站可简单理解为给电网建一个“地下储能空间”。用电低谷时，电力驱动压缩机将空气压缩后送入地下盐穴，同时回收压缩过程中产生的热量，并通过储热系统保存起来。用电高峰时，高压空气从盐穴释放，经储热 ..."
+   },
+   {
+    "id": "38894c89b2",
+    "title": "世界首个 350 兆瓦压缩空气储能电站“能储一号”山东泰安并网发电",
+    "link": "https://www.ithome.com/1/039/858.htm",
+    "source": "IT之家",
+    "site": "www.ithome.com",
+    "date": "2026-12-09T17:02:00+00:00",
+    "lang": "zh",
+    "summary": "IT之家 12 月 10 日消息，据央视新闻今日报道，记者从中国能建获悉，世界首个 350 兆瓦级 压缩空气储能电站 ——“能储一号”山东泰安项目首次并网成功，标志着 350 兆瓦压缩空气储能全套技术路线成功打通，为我国长时储能工程化、规模化应用提供了工程样本。"
+   },
+   {
+    "id": "2057e2ce9c",
+    "title": "世界首个350兆瓦压缩空气储能电站“能储一号”并网发电",
+    "link": "https://feng.ifeng.com/c/8yk5UvkoV33",
+    "source": "feng.ifeng.com",
+    "site": "feng.ifeng.com",
+    "date": "2026-12-09T16:54:00+00:00",
+    "lang": "zh",
+    "summary": "金吾财讯 | 据央视新闻报道，记者从中国能建获悉，世界首个350兆瓦级压缩空气储能电站——“能储一号”山东泰安项目首次并网成功，标志着350兆瓦压缩空气储能全套技术路线成功打通，为我国长时储能工程化、规模化应用提供了工程样本。 压缩空气储能电站可简单理解为给电网建一个“地下储能空间”。用电低谷时，电力驱动压缩机将空气压缩后送入地下盐穴，同时回收压缩过程中产生的热量，并通过储热系统保存起来。用电高峰 ..."
+   },
+   {
+    "id": "c48264dab5",
+    "title": "顺应欧洲储能加速浪潮：格林新能与卫蓝新能源共拓匈牙利“光伏+储 ...",
+    "link": "https://news.bjd.com.cn/2026/12/10/12062086.shtml",
+    "source": "news.bjd",
+    "site": "news.bjd.com.cn",
+    "date": "2026-12-09T16:28:00+00:00",
+    "lang": "zh",
+    "summary": "2026年12月9日，格林新能（香港）科技有限公司（以下简称“格林新能”）与北京卫蓝新能源科技股份有限公司（以下简称“卫蓝新能源”）在北京举行战略合作签约仪式。双方将发挥资本与技术的协同优势，以匈牙利存量强制上网电价（KAT）光伏电站加装电池储能系统（BESS）作为战略合作的首个落地方向，首期目标装机规模10MW至20MW，后续合作目标规模达50MW至100MW。 图1：格林新能与卫蓝新能源进行现 ..."
+   },
+   {
+    "id": "5e3a370795",
+    "title": "5MW/10MWh！华能新能源蒙东分公司宝力根花光伏配储试点项目成功并网",
+    "link": "https://news.bjx.com.cn/html/20261210/1523552.shtml",
+    "source": "北极星电力网新闻",
+    "site": "news.bjx.com.cn",
+    "date": "2026-12-09T16:00:00+00:00",
+    "lang": "zh",
+    "summary": "北极星储能网讯：12月9日，华能新能源蒙东分公司宝力根花光伏5MW/10MWh存量配储试点项目成功并网。该项目是集团公司首个存量光伏配储改造项目。 项目自开工至投产仅用时不到 40 天，较原计划提前 23 天实现并网。面对新能源市场化改革持续深化、现货电价波动加剧、限电压力增大等多重挑战，蒙东分公司提前谋划、主动破局，以宝力根花光伏电站为试点，配套建设5MW/10MWh磷酸铁锂储能系统。项目投运后 ..."
+   },
+   {
+    "id": "0530823e1a",
+    "title": "四川绵竹抽水蓄能电站主副厂房Ⅰ-1层开挖完成",
+    "link": "https://chuneng.in-en.com/html/chunengy-60729.shtml",
+    "source": "chuneng.in-en",
+    "site": "chuneng.in-en.com",
+    "date": "2026-12-09T16:00:00+00:00",
+    "lang": "zh",
+    "summary": "主副厂房Ⅰ-1层开挖于今年6月1日启动，采用“中导洞先行、上下错距跟进扩挖”的施工方案。10月6日中导洞率先贯通，为上下游边墙扩挖打开作业面；12月5日上下游边墙开挖完成，历时约6个月实现Ⅰ-1层全面贯通。主副厂房洞长180米，最大开挖宽度26.5米、高59.5米，是电站地下洞室群的核心。该洞室具有跨度大、地质条件复杂、施工难度大、安全质量管控要求高等特点。施工过程中，绵竹抽蓄公司统筹协调各参建单 ..."
+   },
+   {
+    "id": "83f805afc8",
+    "title": "高聚（海辰）储能阿拉善高新区阿日善300兆瓦/1200兆瓦时独立储能 ...",
+    "link": "https://news.qq.com/rain/a/20261210A08SMW00",
+    "source": "腾讯网",
+    "site": "news.qq.com",
+    "date": "2026-12-09T14:49:00+00:00",
+    "lang": "zh",
+    "summary": "12月9日，作为自治区获批的电网侧储能电站项目，高聚（海辰）储能阿拉善高新区阿日善300兆瓦/1200兆瓦时独立储能电站项目成功并网运行。该项目投运，为阿拉善盟构建新型电力系统、提升区域新能源消纳能力提供有力支撑。 据了解，该项目坐落于阿拉善高新技术产业开发区，总投资11.7亿元，于2026年5月完成项目备案。项目新建300兆瓦/1200兆瓦时独立储能电站，配套建设220千伏变电站、构网型储能系统 ..."
+   },
+   {
+    "id": "638816ec7b",
+    "title": "最新 | 天津征收3片土地！建设风电项目！",
+    "link": "https://cj.sina.com.cn/articles/view/3314280193/c58be70102001k87x",
+    "source": "cj",
+    "site": "cj.sina.com.cn",
+    "date": "2026-12-09T14:22:00+00:00",
+    "lang": "zh",
+    "summary": "本次征收土地补偿费和安置补助费标准按照《天津市征地区片综合地价标准》执行，为88.50万元/公顷，计3.90285万元。土地补偿费和安置补助费采取货币补偿，支付给被征地的农村集体经济组织。"
+   },
+   {
+    "id": "22922adb46",
+    "title": "天津征收3片土地！建设风电项目",
+    "link": "https://feng.ifeng.com/c/8yjv233KxHQ",
+    "source": "feng.ifeng.com",
+    "site": "feng.ifeng.com",
+    "date": "2026-12-09T14:22:00+00:00",
+    "lang": "zh",
+    "summary": "日前，天津市规划资源局滨海分局发布3则征收土地公告，涉及茶淀街道崔兴沽村、茶淀街道后沽村、茶淀街道前沽村，征收土地用途为供电用地，建设项目为天津云扬滨海茶淀56.25兆瓦风电项目。 茶淀街道崔兴沽村征收土地公告 2026年11月20日，天津市人民政府以《市规划资源局关于天津云扬滨海茶淀56.25兆瓦风电项目农用地转用土地征收的批复》（津规资源准函〔2026〕163号）批准征收土地0.7344公顷， ..."
+   },
+   {
+    "id": "8ec852b9ba",
+    "title": "从新型储能到具身智能 四川新兴产业发展涌现新场景",
+    "link": "https://www.sc.chinanews.com.cn/cjbd/2026-12-09/253313.html",
+    "source": "中国新闻网",
+    "site": "www.sc.chinanews.com.cn",
+    "date": "2026-12-09T13:36:00+00:00",
+    "lang": "zh",
+    "summary": "中新网四川新闻12月9日电 (轩瑾婉)9日，“万千气象看四川·产业向新 民生向暖”主题采访活动走进乐山、宜宾，采访团深入产业项目一线，探访当地在新型储能、具身智能等领域的发展实践。 上午，采访团来到乐山市市中区土主镇，走进乐山100MW/400MWh全钒液流电池储能电站。四川伟力得能源股份有限公司副总经理朱晓星一边带领采访团参观设备，一边讲解电站运行原理，并通过离子的运动过程，对比介绍全钒液流电池 ..."
    },
    {
     "id": "a70b1fe9bf",
@@ -1407,313 +1449,193 @@
     "summary": "日前，由南都电源参建的西澳100MW/200MWh储能电站成功并网。项目位于澳大利亚西部的珀斯，是为当地某电厂配套的大型电网级储能项目。 本文来自大风号，仅代表大风号自媒体观点。"
    },
    {
-    "id": "6973b3fdd2",
-    "title": "远景田庆军：大电芯技术带动储能行业持续繁荣",
-    "link": "https://app.xinhuanet.com/news/article.html?articleId=202612091751e9bd6e07402caa2b7c6293d26717",
-    "source": "新华网客户端",
-    "site": "app.xinhuanet.com",
-    "date": "2026-12-09T09:06:00+00:00",
-    "lang": "zh",
-    "summary": "12月8日，以“绿色碳生态·智储创时代”为主题的2026 EESA储能峰会在上海举行。远景高级副总裁田庆军出席并发表开幕致辞。他判断，“十五五”期间，新型储能年均新增装机将超过2亿千瓦时。 支撑这一判断的，是新能源持续扩张带来的调节需求。未来5至10年，风光年均新增装机预计超过2亿千瓦；三北特高压基地、深远海风电、西南风光水，以及零碳园区、绿电直连等场景加快落地，将开启新一轮风光大开发；到2030 ..."
-   },
-   {
-    "id": "813103ce41",
-    "title": "PriceSeek提醒：国科能源兰州30GWh新能源电池项目一期投产",
-    "link": "https://www.100ppi.com/news/detail-20261209-6612977.html",
-    "source": "生意社",
-    "site": "www.100ppi.com",
-    "date": "2026-12-09T07:30:00+00:00",
-    "lang": "zh",
-    "summary": "生意社12月09日讯 集邦光储观察获悉，12月6日，国科能源兰州新区30GWh新能源电池项目（一期）投产下线仪式在兰州基地举行。资料显示，国科能源兰州基地项目总投资约90亿元，三期总规划年产能达30GWh。当前，一期已投产产能为10GWh。 PriceSeek评析 多晶硅，多空评分：0.5 本次国科能源兰州10GWh新能源电池一期项目投产，储能电池产能释放将强化光储联动配套能力，长期利好光伏装机需 ..."
-   },
-   {
-    "id": "54ffd6a9b5",
-    "title": "停牌前涨了67%，复牌后跌了38%，同一个壳里装的是一块已经并网的光伏",
-    "link": "https://news.qq.com/rain/a/20261209A0BNF600",
-    "source": "腾讯网",
-    "site": "news.qq.com",
-    "date": "2026-12-09T07:20:00+00:00",
-    "lang": "zh",
-    "summary": "英力特近期披露两笔资本运作：宝丰集团拟以9.74亿元受让39.41%股份，同时筹划向宝丰发行股份购买宝丰光伏100%股权，前者指向控制权，后者指向资产注入。 11月24日复牌之后英力特一字跌停，之后3个交易日继续下跌；截至12月4日收于6.8元，比停牌前的11元下跌了大约38%，此前控制权变更预期阶段曾上涨过67%。 2026年前三季度，英力特营收10.79亿元，归母净亏损4.25亿元，销售毛利率 ..."
-   },
-   {
-    "id": "fdd9f40847",
-    "title": "绿电不只发电，还能产粮：隆基李振国谈光伏改写粮食安全的路径",
-    "link": "https://www.caiwennews.com/article/1741206.shtml",
-    "source": "caiwennews",
-    "site": "www.caiwennews.com",
-    "date": "2026-12-09T05:52:00+00:00",
-    "lang": "zh",
-    "summary": "李振国判断，过去二十年国内光伏同仁推动了全球技术降本，使光伏成为多数国家和地区最经济的电力能源，但渗透率越高，并网消纳矛盾越突出，电源侧必须与储能深度耦合。近两三年储能技术进步和成本下降均超预期，让光储结合具备可执行性。"
-   },
-   {
-    "id": "4977865a00",
-    "title": "2027广州太阳能光伏储能博览会聚力储能安全，筑牢光储产业发展根基",
-    "link": "https://www.sohu.com/a/1111029527_99951134",
-    "source": "搜狐",
-    "site": "www.sohu.com",
-    "date": "2026-12-09T03:38:00+00:00",
-    "lang": "zh",
-    "summary": "2027 世界太阳能光伏暨储能产业博览会专门设置储能安全技术展示专区，集中展示安全型储能电芯、液冷储能舱、热失控预警系统、储能专用消防装备、绝缘检测设备、BMS ..."
-   },
-   {
-    "id": "6f14c7a27c",
-    "title": "H2ornbill、H2biscus两大项目受挫 砂拉越不言退续推氢能布局 强化本土 ...",
-    "link": "https://www.orientaldaily.com.my/news/east-malaysia/2026/12/09/869206",
-    "source": "东方网",
-    "site": "www.orientaldaily.com.my",
-    "date": "2026-12-09T02:54:00+00:00",
-    "lang": "zh",
-    "summary": "（古晋9日讯）尽管“H2ornbill”与“H2biscus”项目面对挫折，砂拉越仍持续探索氢能发展雄心，通过强化能源转型政策框架及拓展本地应用，稳步朝长期氢能目标迈进。砂经济发展机构能源私人有限公司今日发文告指出，在配合国家能源转型政策的同时，砂拉越凭借《砂拉越氢能路线图》及《砂拉越能源转型政策》等框架，为长远氢能发展奠定更稳固的基础。由于在本地生产与利用清洁氢能依然可行，投资者对砂拉越的大规模 ..."
-   },
-   {
-    "id": "78463a46fd",
-    "title": "天顺京山三期100MW风电项目全容并网发电",
-    "link": "https://www.china5e.com/news/news-1213082-1.html",
-    "source": "中国能源网",
-    "site": "www.china5e.com",
-    "date": "2026-12-09T01:36:00+00:00",
-    "lang": "zh",
-    "summary": "近日，天顺风能发布《关于湖北风电场并网的自愿性公告》，公告显示，近日其控股子公司京山天京新能源开发有限公司所持有的位于湖北省荆门市京山市的天顺京山三期100MW风电项目已全容并网发电。 截至目前，公司累计在运营风电场并网容量 2383.4MW，已核准待开工风电场 230MW，已开工 330MW。"
-   },
-   {
-    "id": "90c793e2c0",
-    "title": "明年6月底前完成核准！青海黄南州200MW风电项目启动竞配",
-    "link": "https://news.bjx.com.cn/html/20261209/1523315.shtml",
-    "source": "北极星电力网新闻",
-    "site": "news.bjx.com.cn",
-    "date": "2026-12-09T01:18:00+00:00",
-    "lang": "zh",
-    "summary": "12月2日，青海黄南州2026年20万千瓦风电项目启动竞配，公告显示，该项目建设地点位于黄南州泽库县、河南县境内；项目建设规模为20万千瓦。中标项目纳入青海省2026年度全省电力行业重点项目开发建设方案。项目应于2027年6月底前完成核准，2028年12月底前建成全容量并网。对于建设进度滞后的，暂缓安排后续新能源项目。经营期根据国家政策及相关技术标准确定，经营期满项目处置应按国家相关法律法规及政策 ..."
-   },
-   {
-    "id": "408fa45965",
-    "title": "全国电力储能标委会年会：6项国标通过阶段评审",
-    "link": "https://news.bjx.com.cn/html/20261209/1523316.shtml",
-    "source": "北极星电力网新闻",
-    "site": "news.bjx.com.cn",
-    "date": "2026-12-09T01:18:00+00:00",
-    "lang": "zh",
-    "summary": "北极星储能网讯：12月3日至4日，全国电力储能标准化领域的年度重要会议，全国电力储能标准化技术委员会2026年工作会议暨标准送审稿审查会议在合肥召开。会议由中国电力科学研究院有限公司主办、阳光电源股份有限公司承办。会上，标委会委员以及来自中国电科院、相关企业、高校和科研机构的专家参会，围绕标准体系建设、2027年国行标申报等议题深入研讨，并审查通过6项电力储能领域国家标准送审稿。 本次审查通过的6 ..."
-   },
-   {
-    "id": "aec506fd8c",
-    "title": "连收两封业主表扬信！佳洁能熔盐阀护航精河100MW光热电站并网投运",
-    "link": "https://www.sohu.com/a/1112211722_120253635",
-    "source": "搜狐",
-    "site": "www.sohu.com",
-    "date": "2026-12-09T00:33:00+00:00",
-    "lang": "zh",
-    "summary": "12月1日，CSPPLAZA平台会员单位——北京佳洁能新节能技术有限公司（简称“佳洁能”）收到精河新华新能源有限公司发来的表扬信，信中对其为精河“光热储能新能源”一体化基地项目提供的全系列熔盐阀产品与现场服务给予高度评价。这也是继今年7月博州10万千瓦光热项目之后，佳洁能再度获得光热电站业主的书面肯定。 博州200万千瓦“光热＋光伏”基地全面建成 11月22日，新疆精河10万千瓦熔盐塔式光热项目一 ..."
-   },
-   {
-    "id": "db4c56d3e5",
-    "title": "风电企业订单集中落地",
-    "link": "http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261209_3324388.shtml",
-    "source": "中国经济网",
-    "site": "www.ce.cn",
-    "date": "2026-12-08T23:42:00+00:00",
-    "lang": "zh",
-    "summary": "对于近期风电订单集中落地，丁臻宇认为，一方面，《可再生能源发展“十五五”规划》明确，“十五五”期间，全国海上风电新增开工规模1亿千瓦左右，叠加国企集采释放，打开了行业长期增长空间；另一方面，我国风电产业链凭借成熟配套，承接了大量海外需求缺口。此外，风机价格止跌回升，行业从“拼价格”转向“抢交付”，进一步刺激了订单的集中释放。"
-   },
-   {
-    "id": "58ee0890a4",
-    "title": "北汽福田印尼新能源工厂竣工投产，树立绿色智造新标杆",
-    "link": "https://www.msn.cn/zh-cn/autos/%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6/%E5%8C%97%E6%B1%BD%E7%A6%8F%E7%94%B0%E5%8D%B0%E5%B0%BC%E6%96%B0%E8%83%BD%E6%BA%90%E5%B7%A5%E5%8E%82%E7%AB%A3%E5%B7%A5%E6%8A%95%E4%BA%A7-%E6%A0%91%E7%AB%8B%E7%BB%BF%E8%89%B2%E6%99%BA%E9%80%A0%E6%96%B0%E6%A0%87%E6%9D%86/ar-AA2jap5o",
-    "source": "雪球",
-    "site": "www.msn.cn",
-    "date": "2026-12-08T22:03:53+00:00",
-    "lang": "zh",
-    "summary": "12月8日，北汽福田广青汽车新能源工厂竣工暨电动重卡下线仪式在印度尼西亚纬达贝工业园举行。"
-   },
-   {
-    "id": "a37abc7f2b",
-    "title": "AboitizPower unit switches on Cebu battery storage project",
-    "link": "https://manilastandard.net/business/314828802/aboitizpower-unit-switches-on-cebu-battery-storage-project.html",
-    "source": "Manila Standard",
-    "site": "manilastandard.net",
-    "date": "2026-12-09T13:06:00+00:00",
+    "id": "028b031ab7",
+    "title": "Red stripes on wind turbine blades cut bird deaths, SA study finds",
+    "link": "https://www.bizcommunity.com/article/red-stripes-on-wind-turbine-blades-cut-bird-deaths-sa-study-finds-960224a",
+    "source": "Bizcommunity",
+    "site": "www.bizcommunity.com",
+    "date": "2026-12-10T01:29:00+00:00",
     "lang": "en",
-    "summary": "Aboitiz Power Corp., through its subsidiary East Asia Utilities Corp., has switched on its standalone 13-megawatt battery energy storage system in ..."
+    "summary": "A three-year field test at a wind farm in Hopefield, Western Cape, has shown that painting broad red patterns on wind turbine blades reduces fatal bird strikes by as much as 87%. Raptors are most at ..."
    },
    {
-    "id": "b4a86dbf3d",
-    "title": "State leases for Pronghorn, other wind projects reinstated",
-    "link": "https://www.codyenterprise.com/news/local/article_94b449b6-ae2d-4bf2-ade9-ddc5ab81ed68.html",
-    "source": "Cody Enterprise",
-    "site": "www.codyenterprise.com",
-    "date": "2026-12-09T13:00:00+00:00",
+    "id": "a54ec62094",
+    "title": "Apple Forays into Offshore Wind Power with New Offtake Agreement in Germany",
+    "link": "https://www.offshorewind.biz/2026/12/10/apple-forays-into-offshore-wind-power-with-new-offtake-agreement-in-germany",
+    "source": "OffshoreWIND.biz",
+    "site": "www.offshorewind.biz",
+    "date": "2026-12-10T01:23:00+00:00",
     "lang": "en",
-    "summary": "Following the Wyoming Supreme Court’s ruling in November that state leases for two controversial wind farm projects should not have been cancelled, the Wyoming State Loan and Investment ..."
+    "summary": "Tech giant Apple has signed a long-term agreement with EnBW to purchase 100 MW of wind capacity from the He Dreiht offshore wind farm in the German North Sea."
    },
    {
-    "id": "9814751f79",
-    "title": "Battery Storage Is Repurposing a Third of UK Coal Power Plants",
-    "link": "https://www.yahoo.com/news/world/articles/battery-storage-repurposing-third-uk-200000972.html",
+    "id": "1ee0dd5607",
+    "title": "Energy Vault Achieves R2 Milestone For 200 MW Australian BESS",
+    "link": "https://taiyangnews.info/technology/energy-vault-achieves-r2-milestone-for-200-mw-australian-bess",
+    "source": "taiyangnews",
+    "site": "taiyangnews.info",
+    "date": "2026-12-10T01:05:00+00:00",
+    "lang": "en",
+    "summary": "Energy Vault, an engineering, procurement, and construction (EPC) and energy storage technology company based in California, has recently completed a 200 MW bat ..."
+   },
+   {
+    "id": "e5780b441a",
+    "title": "Death at wind farm after crane falls off mountain ridge",
+    "link": "https://www.rechargenews.com/accidents-and-casualties/death-at-wind-farm-after-crane-falls-off-mountain-ridge/2-1-2086777",
+    "source": "Recharge",
+    "site": "www.rechargenews.com",
+    "date": "2026-12-10T00:50:00+00:00",
+    "lang": "en",
+    "summary": "Incident happened during campaign to repair blades on 15 wind turbines at site over a kilometre above sea level ..."
+   },
+   {
+    "id": "f253b8903c",
+    "title": "East Coast states are searching for the way forward on offshore wind",
+    "link": "https://www.yahoo.com/news/us/articles/east-coast-states-searching-way-083000137.html",
     "source": "Yahoo",
     "site": "www.yahoo.com",
-    "date": "2026-12-09T12:01:00+00:00",
+    "date": "2026-12-10T00:30:00+00:00",
     "lang": "en",
-    "summary": "Planned battery projects at former coal sites could add 5.9 GW, boosting Britain’s total battery storage capacity by 66% to 14.8 GW."
+    "summary": "At the tail end of 2016, America’s first commercial offshore wind farm started spinning near the Rhode Island coast. The five-turbine Block Island project was heralded as a symbol of a cleaner future ..."
    },
    {
-    "id": "0dbdc18f6c",
-    "title": "Battery storage becomes key to Azerbaijan's renewable energy strategy",
-    "link": "https://www.azernews.az/analysis/268880.html",
-    "source": "AzerNews",
-    "site": "www.azernews.az",
-    "date": "2026-12-09T11:18:00+00:00",
+    "id": "e1366b0641",
+    "title": "International Packaging Films’ subsidiary to invest Rs365 million in battery energy storage system",
+    "link": "https://profit.pakistantoday.com.pk/2026/12/10/international-packaging-films-subsidiary-to-invest-rs365-million-in-battery-energy-storage-system",
+    "source": "Profit by Pakistan Today",
+    "site": "profit.pakistantoday.com.pk",
+    "date": "2026-12-10T00:11:00+00:00",
     "lang": "en",
-    "summary": "Azerbaijan's decision to launch construction of two additional Battery Energy Storage Systems (BESS) in Navahi and Nakhchivan represents an important step in the country's evolving energy strategy, ..."
+    "summary": "Petpak Films approves acquisition of a 5MW battery system with 10MWh storage capacity to reduce energy costs and utilise stored solar power during non-solar and peak hours; project expected to become ..."
    },
    {
-    "id": "c033a1de9d",
-    "title": "Zambia Pursues Private Investment in 300 MW Floating Solar Plant to Reduce Reliance on Hydropower",
-    "link": "https://www.ecofinagency.com/news-industry/0912-61679-zambia-pursues-private-investment-in-300-mw-floating-solar-plant-to-reduce-reliance-on-hydropower",
-    "source": "Ecofin Agency",
-    "site": "www.ecofinagency.com",
-    "date": "2026-12-09T10:17:00+00:00",
-    "lang": "en",
-    "summary": "Zambia has held talks with Chinese company Renesola over the development of a 300 MW floating solar plant on Lake Kariba. The facility represents the first phase of a larger 1,200 MWp floating solar ..."
-   },
-   {
-    "id": "30efbbcf2e",
-    "title": "Canadian Power-to-X Partners’ Sarnia green hydrogen project awarded funding",
-    "link": "https://www.chemengonline.com/canadian-power-to-x-partners-sarnia-green-hydrogen-project-awarded-funding/",
-    "source": "Chemical Engineering",
-    "site": "www.chemengonline.com",
-    "date": "2026-12-09T10:08:00+00:00",
-    "lang": "en",
-    "summary": "Canadian Power-to-X Partners Inc. (CPXP) announced that its Sarnia 100 MW Green Hydrogen Development Project has been awarded funding through the Ontario ..."
-   },
-   {
-    "id": "1962262ca6",
-    "title": "Oklahoma land agency apologizes over Panhandle wind farm leases",
-    "link": "https://journalrecord.com/2026/12/09/oklahoma-cimarron-county-google-wind-farm-land-leases/",
-    "source": "The Journal Record",
-    "site": "journalrecord.com",
-    "date": "2026-12-09T09:55:00+00:00",
-    "lang": "en",
-    "summary": "Oklahoma land officials apologize to Cimarron County residents over the process for leasing 170,000 acres to a Google-backed wind farm."
-   },
-   {
-    "id": "30dbc9613f",
-    "title": "Feds pledge $3B in loans to HECO for energy projects",
-    "link": "https://finance.yahoo.com/energy/articles/feds-pledge-3b-loans-heco-170700758.html",
-    "source": "Yahoo Finance",
-    "site": "finance.yahoo.com",
-    "date": "2026-12-09T09:07:00+00:00",
-    "lang": "en",
-    "summary": "The federal government has pledged $3 billion in low-interest loans to Hawaiian Electric Co. for statewide energy infrastructure projects, including the Waiau Repower Project and a battery storage ..."
-   },
-   {
-    "id": "9b34e623b4",
-    "title": "Renalfa officially opens Oslomej solar-BESS plant in North Macedonia",
-    "link": "https://balkangreenenergynews.com/renalfa-officially-opens-oslomej-solar-bess-plant-in-north-macedonia/",
-    "source": "Balkan Green Energy News",
-    "site": "balkangreenenergynews.com",
-    "date": "2026-12-09T09:02:00+00:00",
-    "lang": "en",
-    "summary": "Austria-based developer and independent power producer Renalfa IPP has installed a 50 MW / 200 MWh BESS at its solar power plant at Oslomej ..."
-   },
-   {
-    "id": "ec84332a51",
-    "title": "EarthEn Energy Raises $4.2 Million in Seed Funding Led by Transition VC to Scale Thermal Energy Storage",
-    "link": "https://www.indianstartuptimes.com/news/earthen-energy-raises-4-2-million-in-seed-funding-led-by-transition-vc-to-scale-thermal-energy-storage/",
-    "source": "indianstartuptimes",
-    "site": "www.indianstartuptimes.com",
-    "date": "2026-12-09T08:20:00+00:00",
-    "lang": "en",
-    "summary": "Indian energy storage startup EarthEn Energy has raised $4.2 million in a seed funding round led by Transition VC, with participation from industrial families ..."
-   },
-   {
-    "id": "0c73d50cf4",
-    "title": "Coal India bags Rs 8,000-cr order for 975-MW solar project with battery storage in Rajasthan",
-    "link": "https://www.moneycontrol.com/news/business/coal-india-bags-rs-8-000-cr-order-for-975-mw-solar-project-with-battery-storage-in-rajasthan-14100148.html",
-    "source": "Moneycontrol",
-    "site": "www.moneycontrol.com",
-    "date": "2026-12-09T08:07:00+00:00",
-    "lang": "en",
-    "summary": "Coal India has received letters of award for a 975-MW solar project integrated with 2,540 MWh of battery storage at Rajasthan's Pugal Solar Park ..."
-   },
-   {
-    "id": "6e243d2d9d",
-    "title": "Government not encouraging solar power - MP Bandara",
-    "link": "https://www.msn.com/en-xl/news/other/government-not-encouraging-solar-power-mp-bandara/ar-AA2jbp8J",
-    "source": "Daily News",
+    "id": "27c20c2928",
+    "title": "Masdar secures agreement for 400MW floating solar project in Malaysia",
+    "link": "https://www.msn.com/en-ae/money/general/masdar-secures-agreement-for-400mw-floating-solar-project-in-malaysia/ar-AA2jfQK7",
+    "source": "Emirates News Agency",
     "site": "www.msn.com",
-    "date": "2026-12-09T07:54:28+00:00",
+    "date": "2026-12-10T00:07:50+00:00",
     "lang": "en",
-    "summary": "Sri Lanka, Dec. 9 -- Samagi Jana Balawegaya (SJB) Kurunegala District MP Nalin Bandara told Parliament that the current government is acting to discourage solar power systems, rather than promoting ..."
+    "summary": "ABU DHABI, 10th December, 2026 (WAM) -- Abu Dhabi Future Energy Company PJSC – Masdar has secured a power purchase agreement (PPA) to develop a 400-megawatt (MW) floating solar photovoltaic (PV) plant ..."
    },
    {
-    "id": "e226e741d6",
-    "title": "Coal India wins ₹8,000 crore solar-plus-storage project in Rajasthan",
-    "link": "https://www.cnbctv18.com/energy/coal-india-wins-rs-8000-crore-solar-plus-storage-project-in-rajasthan-20051671.htm",
-    "source": "CNBCTV18",
-    "site": "www.cnbctv18.com",
-    "date": "2026-12-09T07:21:00+00:00",
+    "id": "60821572f7",
+    "title": "NTPC explores commercial availability of ammonia-fired engines and hydrogen fuel cells for stationary power generation in India",
+    "link": "https://www.pv-magazine-india.com/2026/12/10/ntpc-explores-commercial-availability-of-ammonia-fired-engines-and-hydrogen-fuel-cells-for-stationary-power-generation-in-india/",
+    "source": "pv magazine India",
+    "site": "www.pv-magazine-india.com",
+    "date": "2026-12-10T00:07:00+00:00",
     "lang": "en",
-    "summary": "Coal India has received a Letter of Award from Rajasthan Solar Park Development Company for a 975 MW solar and battery storage project in Rajasthan."
+    "summary": "NTPC Ltd has invited expressions of interest (EoIs) to assess the commercial availability of ammonia-fired engines and hydrogen fuel cell-based power generation systems for stationary applications in ..."
    },
    {
-    "id": "242a2f36f5",
-    "title": "JAKSON Green, Spirare Infinity to Focus on Electrolyser Manufacturing and Green Hydrogen",
-    "link": "https://www.energetica-india.net/news/jakson-green-spirare-infinity-to-focus-on-electrolyser-manufacturing-and-green-hydrogen",
-    "source": "Energetica India",
-    "site": "www.energetica-india.net",
-    "date": "2026-12-09T07:12:00+00:00",
+    "id": "84c00fe2d8",
+    "title": "German firm offers support for battery storage projects in LESCO, MEPCO to tackle surplus solar power, grid constraints",
+    "link": "https://profit.pakistantoday.com.pk/2026/12/10/german-firm-offers-support-for-battery-storage-projects-in-lesco-mepco-to-tackle-surplus-solar-power-grid-constraints",
+    "source": "Profit by Pakistan Today",
+    "site": "profit.pakistantoday.com.pk",
+    "date": "2026-12-09T23:46:00+00:00",
     "lang": "en",
-    "summary": "JAKSON Green, a green energy transition platform, announced that it has entered into a joint venture agreement with Spirare Energy, a hydrogen generation solutions provider, to establish Spirare ..."
+    "summary": "LESCO and MEPCO nominated for grid-scale battery storage studies to absorb surplus solar generation, ease network constraints and improve electricity supply reliability ..."
    },
    {
-    "id": "88dddcbabe",
-    "title": "Seabird protections factor in Scotland's floating wind farm consent",
-    "link": "https://oceanographicmagazine.com/news/seabird-protections-factor-in-scotlands-floating-wind-farm-consent/",
-    "source": "Oceanographic Magazine",
-    "site": "oceanographicmagazine.com",
-    "date": "2026-12-09T06:52:00+00:00",
+    "id": "aa7d13d383",
+    "title": "Bihar invites EoIs for green hydrogen electrolyser manufacturing",
+    "link": "https://renewablewatch.in/news/bihar-invites-eois-for-green-hydrogen-electrolyser-manufacturing-12887968",
+    "source": "Renewable Watch",
+    "site": "renewablewatch.in",
+    "date": "2026-12-09T22:56:00+00:00",
     "lang": "en",
-    "summary": "Ossian gains consent, but fishermen decry that cumulative costs haven't been weighed, while conservationists fear risks to seabird numbers."
+    "summary": "The Bihar Renewable Energy Development Agency has invited expressions of interest (EoI) for setting up new electrolyser manufacturing facilities in Bihar to build a domestic green hydrogen ..."
+   },
+   {
+    "id": "9db14fccba",
+    "title": "SARAWAK: POWERING ASEAN THROUGH RENEWABLE ENERGY",
+    "link": "https://www.thestar.com.my/news/nation/2026/12/10/sarawak-powering-asean-through-renewable-energy",
+    "source": "The Star",
+    "site": "www.thestar.com.my",
+    "date": "2026-12-09T22:48:00+00:00",
+    "lang": "en",
+    "summary": "SARAWAK is positioning itself to become Asean's clean energy hub, with plans to generate 15GW by 2035 with at least 60% from renewable sources."
+   },
+   {
+    "id": "ae549b2ea1",
+    "title": "Angola and Oman’s OQ plan 500 MW renewables project with battery storage",
+    "link": "https://www.intellinews.com/angola-and-omans-oq-plan-500-mw-renewables-project-with-battery-storage/",
+    "source": "bne IntelliNews",
+    "site": "www.intellinews.com",
+    "date": "2026-12-09T22:19:00+00:00",
+    "lang": "en",
+    "summary": "Angola and Oman’s OQ plan to begin development procedures in January 2027 for a proposed 500 MW renewable energy project incorporating battery storage, following the signing of an MoU to advance ..."
+   },
+   {
+    "id": "a71140e78a",
+    "title": "Council rejects plan to use caravan park to house wind farm workers as public meeting looms",
+    "link": "https://reneweconomy.com.au/council-rejects-plan-to-use-caravan-park-to-house-wind-farm-workers-as-public-meeting-looms/",
+    "source": "RenewEconomy",
+    "site": "reneweconomy.com.au",
+    "date": "2026-12-09T22:04:00+00:00",
+    "lang": "en",
+    "summary": "Scene is set for a potentially acrimonious two-day hearing next week in the New England town. This week, a plan to use a caravan park to house workers was rejected."
+   },
+   {
+    "id": "82c528c82c",
+    "title": "EBRD Weighs Romania Bet on Energy Storage and AI Infrastructure",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/ebrd-weighs-romania-bet-on-energy-storage-and-ai-infrastructure",
+    "source": "Bloomberg",
+    "site": "www.bloomberg.com",
+    "date": "2026-12-09T22:00:00+00:00",
+    "lang": "en",
+    "summary": "The EBRD is considering investing a couple of hundred million euros in energy storage projects in Romania and explore backing data centers to help the Black Sea nation leverage its energy resources in ..."
+   },
+   {
+    "id": "89ac98167c",
+    "title": "NTPC Green Energy Signs MoU With Telangana for Renewable Projects of Up to 9 GW",
+    "link": "https://www.saurenergy.com/solar-energy-news/ntpc-green-energy-signs-mou-with-telangana-for-renewable-projects-of-up-to-9-gw-12882389",
+    "source": "Saur Energy",
+    "site": "www.saurenergy.com",
+    "date": "2026-12-09T20:00:00+00:00",
+    "lang": "en",
+    "summary": "While the target was announced, the company has not disclosed the proposed investment, project locations, technology mix or implementation timelines."
    }
   ]
  },
  "markets": {
-  "updated": "2026-12-10T05:11+08:00",
+  "updated": "2026-12-10T17:45+08:00",
   "items": {
    "klci": {
-    "value": 1538.79,
-    "asof": "2026-12-09T16:59:44+08:00",
-    "change": -26.61,
-    "pct": -1.7
+    "value": 1536.48,
+    "asof": "2026-12-10T16:59:45+08:00",
+    "change": -2.31,
+    "pct": -0.15
    },
    "usdmyr": {
-    "value": 4.13,
-    "asof": "2026-12-10T04:27:57+08:00",
-    "change": -0.03,
-    "pct": -0.72
+    "value": 4.1395,
+    "asof": "2026-12-10T17:39:57+08:00",
+    "change": -0.004,
+    "pct": -0.1
    },
    "brent": {
-    "value": 88.08,
-    "asof": "2026-12-10T05:00:56+08:00",
-    "change": -2.67,
-    "pct": -2.94
+    "value": 89.89,
+    "asof": "2026-12-10T17:35:08+08:00",
+    "change": 0.19,
+    "pct": 0.21
    },
    "spx": {
     "value": 7258.07,
-    "asof": "2026-12-10T05:11:05+08:00",
+    "asof": "2026-12-10T05:52:42+08:00",
     "change": 0.99,
     "pct": 0.01
    },
    "ndx": {
     "value": 24063.38,
-    "asof": "2026-12-10T05:11:03+08:00",
+    "asof": "2026-12-10T06:15:59+08:00",
     "change": 37.27,
     "pct": 0.16
    },
    "dji": {
     "value": 50735.17,
-    "asof": "2026-12-10T05:11:05+08:00",
+    "asof": "2026-12-10T05:52:59+08:00",
     "change": -3.63,
     "pct": -0.01
    },
@@ -1724,16 +1646,16 @@
     "pct": -1.34
    },
    "dxy": {
-    "value": 104.59,
-    "asof": "2026-12-10T05:01:03+08:00",
-    "change": -0.15,
-    "pct": -0.15
+    "value": 104.83,
+    "asof": "2026-12-10T17:35:12+08:00",
+    "change": 0.18,
+    "pct": 0.17
    },
    "vix": {
-    "value": 21.09,
-    "asof": "2026-12-10T04:56:01+08:00",
-    "change": -0.74,
-    "pct": -3.39
+    "value": 21.43,
+    "asof": "2026-12-10T17:30:01+08:00",
+    "change": 0.7,
+    "pct": 3.38
    },
    "opr": {
     "value": 2.75,
